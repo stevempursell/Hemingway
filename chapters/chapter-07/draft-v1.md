@@ -32,7 +32,7 @@ Anna gets out her notebook.
 
 Maya waits.
 
-"Ripples of a particular size ring at a particular rate," Anna says. "It's like a guitar string. A short string sounds higher than a long one. If you shake a tray of water at a steady speed, the surface makes a pattern of ripples, and the size of the ripples tells you how fast you're shaking it. Anyone who's carried a full bucket on a truck has seen it. It's very old physics. I used to do it for first-years with a loudspeaker and a dish." She taps the drawing. "Ripples this size. On water. That's a few times a second. Something was shaking the whole pool, from underneath, at a few times a second, for half an hour."
+"Standing ripples," Anna says. "Shake a dish of water at a steady speed and the surface goes into squares, and their size tells you how fast you're shaking it. You know this better than I do. I used to do it for first-years with a loudspeaker and a dish." She taps the drawing. "Ripples this size. On water. That's a few times a second. Something was shaking the whole pool, from underneath, at a few times a second, for half an hour."
 
 Maya pulls the laptop toward her and types. Anna watches her face, and sees it go still.
 

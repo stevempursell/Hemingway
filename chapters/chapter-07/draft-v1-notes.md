@@ -46,3 +46,4 @@ The outline's S2 (second pulse) and S3 (the ping) were drafted as one continuous
 ## In-place edits
 From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
 - **R1** "it answered" changed to "it went off" (it doesn't communicate; consistent with the reflex).
+- **R2** Anna no longer explains resonance to an acoustic physicist.
