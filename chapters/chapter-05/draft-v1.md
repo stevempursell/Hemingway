@@ -46,7 +46,7 @@ Nobody in the Kitchen says anything. The radio on the stove is off. Ben can hear
 
 Maya has her headphones on. She's not looking at her own screen. She's looking at the camera feed like everyone else, her mouth a little open, and when Ben says her name she takes the headphones off and holds them out at arm's length, toward him, as if offering him a drink.
 
-Even from across the table he can hear it. The hum is coming out of the little speakers in the headphones loud enough to rattle them, the low swelling note they have been chasing since the first run, not sped up now, not needing to be. Babushka's hydrophone is close enough that it's simply there.
+Even from across the table he can hear the headphones buzz. The hum is coming through the little speakers too low to hear and strong enough to rattle them, the slow swell they have been chasing since the first run, rising and falling in the plastic.
 
 "It's that," Maya says. "It's coming from that." She puts the headphones down on the table and points at the screen with her whole hand, at the pale folded wall and its cells and its seams. "Look at the shape. All those cavities. All those faces at angles. It's a resonator. The whole thing. Whatever else it is, it's a resonator. It's ringing like a bell."
 
