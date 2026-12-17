@@ -51,3 +51,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R4** Pasha is accounted for after the third pulse.
 - **R5** Continuity: Sokolov standing; Kitchen geography; Gleb "went"; no plane.
 - **R6** Orphan ion meter, cat repeat, a corrective pair, and the redundant Zamir line.
+- **R7** "in every drop" reworded so it's the ringing, not the structure (no omnipresence).

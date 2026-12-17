@@ -42,7 +42,7 @@ Anna says it again. Maya does a sum on a scrap of paper, with her lips moving, a
 
 "That's the same," she says. "That's my line. Near enough. That's the same number."
 
-"So it didn't stop," Anna says. "Your machine stopped. The pulse came through and went on ringing. In the water. All the water, from down there to here." She sits back. "Whatever it is, it isn't only in the chamber. It's in every drop that's connected to the chamber. The river's connected to the chamber."
+"So it didn't stop," Anna says. "Your machine stopped. The pulse came through and went on ringing. In the water. All the water, from down there to here." She sits back. "The ringing isn't only in the chamber. It's in all the water connected to it, and the river's connected to it."
 
 For a while neither of them says anything. Somebody across the hangar drops a wrench and people flinch.
 
