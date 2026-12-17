@@ -6,7 +6,7 @@ Anna has crossed out every line of the list in her notebook except the one at th
 
 She's in the hangar with Maya and Dilya, at the end of the workbench, in the middle of the morning, with a pot of the canteen's coffee between them that nobody is drinking. Ben is down in the Kitchen. Zamir went straight from the meeting back up the side valley with the Niva full of crowbars, and a few of Ben's crew in the back of a Deka pickup behind him, and a reel of field wire on the pickup's tailgate paying out behind them up the track.
 
-"Nothing works down there," Dilya says. "Babushka's dead. Kefir's dead. Tolstoy's dead. Every hydrophone we had was on a Lampshell or on the relay."
+"Nothing works past the slab," Dilya says. "Every hydrophone on that side of it was on a Lampshell or on the relay."
 
 Maya looks up.
 
