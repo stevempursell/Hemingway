@@ -48,5 +48,6 @@
 - **Bechdel:** Anna–Eva (the plan), Dilya–Ben. Thin; the chapter is Zamir's.
 
 ## In-place edits
-(none yet)
+Self-applied, 2026-12-17 (knock-ons from the Ch. 5–7 review). One commit per fix.
 - **E1** Cut "He's always been grateful for that." (reads as a hint toward open decision O3).
+- **E2** "the headphones on the plane" changed to "noise-cancelling headphones" (Anna came by train; Ch. 7 fix).

@@ -122,7 +122,7 @@ Ben looks as if he wants to argue, and doesn't. Eva nods slowly, once, and turns
 
 "And you," she says. "Dr. Orlova tells me you think it can be switched off."
 
-Anna closes her notebook on her pencil. She tells them about the waves in the glass tank, and about the headphones on the plane, simply, in words anyone could follow. A wave and its mirror image, meeting, cancel each other out. If you can make the opposite of the pulse, at the right moment, in the right place, you can flatten it.
+Anna closes her notebook on her pencil. She tells them about the waves in the glass tank, and about noise-cancelling headphones, simply, in words anyone could follow. A wave and its mirror image, meeting, cancel each other out. If you can make the opposite of the pulse, at the right moment, in the right place, you can flatten it.
 
 "But it has to be close," she says. "I can't do it from here. By the time it gets to the river it's been through so much rock that it's a different shape. You'd be cancelling the wrong thing. You'd have to make the opposite noise right where it starts." She hesitates. "And I'd need to hear it there first. Properly. I don't have that yet."
 
