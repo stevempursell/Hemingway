@@ -2,7 +2,7 @@
 
 His kitchen table in Nurgali was made by his grandfather out of a single larch board, and it's the biggest flat thing in the house. By midnight it isn't big enough. Zamir has had to bring in the ironing board from the hall and set it up at the end, at its lowest, to take the overflow.
 
-Ben's tape sheets are at one end, squared into a pile, with a river stone on them. Dilya's maps are in the middle. She printed them for him on the hangar's one working printer, sheet by sheet, the whole green tangle of passages the yellow machines drew before they were lost, and taped the sheets together edge to edge in a long ragged strip that runs from the Kitchen at one end down to the chamber at the other. She wrote the scale on it in red pen, and the north arrow, and at the end, beside the chamber, a small cross. He didn't ask her what the cross meant.
+Ben's tape sheets are at one end, squared into a pile, with a river stone on them. Dilya's maps are in the middle. She printed them for him on the hangar's one working printer, sheet by sheet, the whole green tangle of passages the yellow machines drew before they were lost, and taped the sheets together edge to edge in a long ragged strip that runs from the Kitchen at one end down to the chamber at the other. She wrote the scale on it in red pen, and the north arrow.
 
 His own maps are on the ironing board. Under them, in two stacks on the floor, are his father's books.
 
