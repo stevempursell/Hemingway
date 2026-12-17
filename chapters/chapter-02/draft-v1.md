@@ -121,7 +121,7 @@ He shrugs. "On the surface, maybe. I don't know what's gray. I know what's wet."
 
 She nods, as if he's been useful, and walks past him to the edge of the sump. She crouches down on the wet stone at the lip of the black water, takes a battered gray meter out of her jacket pocket, the kind with a probe on a curly cord, the case held together with tape, and puts the probe in. He watches her read the number without a word, frown, then hold the meter closer to her face and read it again from a slight angle, as though the screen were at fault. Then she takes the probe out, rinses it, puts it back in a little to the left, and reads it again.
 
-People look at numbers for as long as it takes to read them. Ben has worked with scientists half his life and he knows this. She's looking at this one the way he looked at that fracture on the deck in the wind.
+People look at numbers for as long as it takes to read them. She's looking at this one the way he looked at that fracture on the deck in the wind.
 
 "Good water?" he says.
 

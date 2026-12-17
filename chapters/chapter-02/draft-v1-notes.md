@@ -23,3 +23,4 @@ Fragment/number sweep run per scene (pattern checker); corrective pair "Not dark
 ## In-place edits
 From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
 - **R1** Cut the narration explaining Eva's flattery (l. 171).
+- **R2** Cut "Ben has worked with scientists half his life and he knows this." (l. 124).
