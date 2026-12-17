@@ -154,7 +154,7 @@ Ben picks up the field phone, the one with the crank.
 
 At night the hangar is lit by a string of work lights on the one live circuit, and most of it is in shadow. Somebody has dragged a camp bed in behind the workbench, and somebody else is asleep on it, a boot sticking out from under a blanket. Ben is sitting on the end of the bench with a mug of tea he hasn't drunk and the sheets from the tape measure spread out in front of him.
 
-The tape measure was his idea. After the first pulse, when the screens in the Kitchen were dead and nobody knew which of them would come back, he got one of the crew to screw a builder's tape to the rock at the edge of the pool, upright, with the zero at the waterline. Since yesterday afternoon somebody has been sitting on a crate beside it and writing down the level every fifteen minutes on a clipboard, in pencil, with the time. It's the simplest instrument on the site. It's also the only one that has worked the whole way through.
+The tape measure was his idea. After the first pulse, when the screens in the Kitchen were dead and nobody knew which of them would come back, he got one of the crew to screw a builder's tape to the rock at the edge of the pool, upright, with its end well down in the water. Since yesterday afternoon somebody has been sitting on a crate beside it and writing down the level every fifteen minutes on a clipboard, in pencil, with the time. It's the simplest instrument on the site. It's also the only one that has worked the whole way through.
 
 He's been looking at it for an hour with the sense that there's a thing in it to see, and he can't see it.
 
@@ -174,9 +174,9 @@ Zamir nods without looking up. He's on the third sheet.
 
 "Here," Zamir says.
 
-He puts his finger on a number, and Ben leans in. It's the level at the time of the first pulse, or just after: the pool jumping up the tape and then, over the next hours, coming slowly back down. Zamir moves his finger. Here's the evening one, the small one, and the level jumps again, and comes back down again. And the one after the sonar, and this morning's, and this afternoon's, when Tolstoy was under the slab.
+He puts his finger on a number, and Ben leans in. It's the first reading, taken while the pool was still high from the first pulse, and then, over the next hours, the level coming slowly back down. Zamir moves his finger. Here's the evening one, the small one, and the level jumps again, and comes back down again. And the one after the sonar, and this morning's, and this afternoon's, when Tolstoy was under the slab.
 
-"It comes down," Zamir says. "Every time. But it doesn't come all the way down. Look. Before the first, the water was here." He touches the zero. "After, it settles here. After the next, here. After the next, a little higher." He runs his finger across the sheets, and Ben sees it now, what he has been looking at for an hour without seeing: under the jumps, a slow line, climbing. A few centimeters, and then a few more. "Every time it pushes, the water has to go somewhere. It can't go out fast enough, so it goes into the rock. Into every crack. Into your tunnel." He takes his finger off the paper. "That's what's bringing your roof down. The shaking starts it, and the water finishes it."
+"It comes down," Zamir says. "Every time. But it doesn't come all the way down. Look. After the first, it settles here." He touches a number. "After the next, here. After the next, a little higher." He runs his finger across the sheets, and Ben sees it now, what he has been looking at for an hour without seeing: under the jumps, a slow line, climbing. A few centimeters, and then a few more. "Every time it pushes, the water has to go somewhere. It can't go out fast enough, so it goes into the rock. Into every crack. Into your tunnel." He takes his finger off the paper. "That's what's bringing your roof down. The shaking starts it, and the water finishes it."
 
 Ben looks at the sheets for a long time.
 
