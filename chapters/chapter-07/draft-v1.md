@@ -68,7 +68,7 @@ He listens to the whole thing and nods as if it's extremely reasonable.
 
 "I understand," he says. "I'd want the same in your place. But I'm afraid the link is for operational traffic for now. There's a great deal of it and there's very little bandwidth." He says it gently, as if he were sorry about the weather. "When things are more settled, I'm sure. Is there anything else I can do?"
 
-There isn't, and she thanks him. He sits back down and picks up his pencil, and when she looks back from the door he's writing in the ledger again, and she sees that he has already written her name.
+There isn't, and she thanks him. He sits back down and picks up his pencil, and when she looks back from the door he's writing in the ledger again.
 
 ***
 
