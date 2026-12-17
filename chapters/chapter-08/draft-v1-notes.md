@@ -43,4 +43,5 @@ Slightly over the 4,000 baseline. The two failed rescues each need their full sh
 - **Bechdel:** Dilya–Maya on the line (thin); Galina–Eva (procedure). Weak this chapter. Flagged.
 
 ## In-place edits
-(none yet)
+Self-applied, 2026-12-17 (knock-ons from the Ch. 5–7 review). One commit per fix.
+- **E1** Reduce the anthropomorphic "breathing" in Ben's narration (Pasha's own word stays).

@@ -22,7 +22,7 @@
 
 Ben stands in the Kitchen with the receiver against his ear and his other hand flat on the table, and looks at the pool.
 
-Yesterday morning it was the clearest water he had ever put a machine into, so clear that the Lampshells' lights went down into it and kept going. Now it's the color of strong tea with the milk just going in, and it moves. It doesn't splash or slosh. Every few minutes the whole surface rises, slowly, a hand's width up the stone at the edge, and holds there for a while, and goes back down, as if the mountain were breathing through it. The cradles where Babushka and Kefir sat are a tangle of bent aluminum at the water's edge. Tolstoy's stands where it stood, dripping, with the tag still on his nose.
+Yesterday morning it was the clearest water he had ever put a machine into, so clear that the Lampshells' lights went down into it and kept going. Now it's the color of strong tea with the milk just going in, and it moves. It doesn't splash or slosh. Every few minutes the whole surface rises, slowly, a hand's width up the stone at the edge, and holds there for a while, and goes back down, slow as a tide. The cradles where Babushka and Kefir sat are a tangle of bent aluminum at the water's edge. Tolstoy's stands where it stood, dripping, with the tag still on his nose.
 
 "Pasha," Ben says. "We're going to have a look at the sump this morning. Me and Dilya. I'm going to go in on a line and see what's in there."
 
@@ -64,7 +64,7 @@ He backs out and tries to get his body into it. His cylinders hit the slab on bo
 
 The line in his left hand jerks three times.
 
-He doesn't argue. He gets his shoulder out and his head out and his cylinder back on, by feel, in the dark, with the water starting to slide him backward, and he follows the line home hand over hand while the mountain breathes out around him. When his head comes up into the light of the Kitchen, Dilya has both hands on the line and her teeth set, and the handset on the table is still talking, Maya's voice, fast and high: *it's climbing, it's climbing, get him out*.
+He doesn't argue. He gets his shoulder out and his head out and his cylinder back on, by feel, in the dark, with the water starting to slide him backward, and he follows the line home hand over hand while the water slides back out around him. When his head comes up into the light of the Kitchen, Dilya has both hands on the line and her teeth set, and the handset on the table is still talking, Maya's voice, fast and high: *it's climbing, it's climbing, get him out*.
 
 They're at the top of the slope by the tables, with Ben still in his suit and his mask pushed up onto his forehead, when the pulse comes. He feels it in his chest, a long hard shove like a door slamming in a house, and the brown pool jumps and comes up over the lip in a slow wave and runs across the floor to their boots, and up the tunnel behind them stones go on falling for a while.
 
