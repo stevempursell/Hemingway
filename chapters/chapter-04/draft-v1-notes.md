@@ -16,3 +16,7 @@ Anna's half-prefab lab (hot water on the left only; the window onto the next uni
 
 ## Self-check
 Pattern sweep per scene ("the way" tic reduced; corrective "isn't a band, it's…" rewritten). Knowledge logic: Maya wasn't at the meeting, so she heard about Anna's questions secondhand. Lay science: "how much of anything is dissolved," the sound picture, "earthquakes don't repeat." Causal checklist: hum observed only; no source, no meaning; purity not linked to anything. Bechdel: Anna–Leena (water, cells), Anna–Maya (the signal).
+
+## In-place edits
+From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
+- **R1** Data path: the reading comes by way of Pasha's relay and the telephone wire (pairs with Ch. 2 R4).
