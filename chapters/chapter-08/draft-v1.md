@@ -42,7 +42,7 @@ Dilya has the line. She's in a drysuit with her hood down, sitting on the stone 
 
 "I'm saying it so you've heard me say it."
 
-Gearing up takes a long time with cold hands. Twin cylinders, mounted on his sides, because the old notes on the sump say it's tight in places, and a mask and a light he doesn't expect to be much use, and a reel of his own, and a knife, and no sonar. Last night, well after midnight, Anna Morozova met him at the top of the adit with her green notebook and showed him a page of times in her small square handwriting, and told him in a flat, polite voice what she thought had happened forty minutes after he swept the sump. He had felt it in the Kitchen, with the water coming up over the lip again. He had listened to her the whole way through and asked a couple of questions and then said *okay*, and that was the end of the sonar.
+Gearing up takes a long time with cold hands. Twin cylinders, mounted on his sides, and a reel of his own, and no sonar. Last night, well after midnight, Anna Morozova met him at the top of the adit with her green notebook and showed him a page of times in her small square handwriting, and told him in a flat, polite voice what she thought had happened forty minutes after he swept the sump. He had felt it in the Kitchen, with the water coming up over the lip again. He had listened to her the whole way through and asked a couple of questions and then said *okay*, and that was the end of the sonar.
 
 He sits on the edge of the pool with his fins in the brown water. It's colder than it looks.
 
