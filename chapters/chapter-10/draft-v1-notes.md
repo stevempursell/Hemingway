@@ -54,3 +54,4 @@ Self-applied, 2026-12-17 (knock-ons from the Ch. 5–7 review). One commit per f
 - **E1** "the brown pool is breathing" changed to "rising and falling" (anthropomorphic drift).
 From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R1** Morning timeline matches Ch. 9 (Zamir goes from the meeting, not at dawn).
+- **R2** Headphones plug into the logger (not across the bare pair).

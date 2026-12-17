@@ -64,7 +64,7 @@ It takes him twenty minutes. He talks the whole time, between breaths, to himsel
 
 "Done. I think. It's done."
 
-Dilya is crouched at the Kitchen end of the line with her own wires bared and her data logger open in her lap, a scuffed yellow box she uses for recording voltages, which was switched off in a drawer when the first pulse came and has worked ever since. She has spliced a pair of headphones onto the line beside it. She looks at Maya, and Maya looks at Anna.
+Dilya is crouched at the Kitchen end of the line with her own wires bared and her data logger open in her lap, a scuffed yellow box she uses for recording voltages, which was switched off in a drawer when the first pulse came and has worked ever since. She has plugged a pair of headphones into it. She looks at Maya, and Maya looks at Anna.
 
 Anna takes the receiver. She has never spoken to him before. "Pasha," she says. "This is Anna. The hydrologist. Thank you."
 
@@ -78,7 +78,7 @@ Dilya takes the line wires off the Kitchen phone and puts them on her logger, an
 
 ***
 
-There's only the one pair of headphones on the line, and after a moment's wordless negotiation Maya takes one earpiece and Anna the other, their heads close together over the yellow box, while Dilya watches the numbers on its screen.
+There's only the one pair of headphones, and after a moment's wordless negotiation Maya takes one earpiece and Anna the other, their heads close together over the yellow box, while Dilya watches the numbers on its screen.
 
 At first there's only hiss, and Anna's heart sinks. Then Dilya turns a knob on the box, and the hiss drops away, and through it, small and close and astonishingly clear, comes the Bell.
 
