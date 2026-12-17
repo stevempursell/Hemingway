@@ -42,7 +42,7 @@ Sonar is only shouting and listening for the echo, and in a concrete box with sq
 
 "Already am." She's sitting on the lip of the tank with the laptop open on her knees.
 
-This is the part of the job Ben loves most, more than the diving or the ships, though he would never say so to anyone who might repeat it: a machine misbehaving for a reason, the reason findable, the fix a matter of patience and a laptop and a few people who know what they're doing standing around in the cold. The karst under this valley is the same problem, only bigger. People talk about it as if it were a mystery. A haunted house, the man from Novosibirsk said at dinner last week, and got a laugh. Ben thinks of it as plumbing, a pipe network older than anything with legs, that nobody ever bothered to draw, with water moving through it by rules that are the same rules everywhere: pressure, gravity, volume, time. The Soviets drove a tunnel into it and stopped. He has machines that can go on where the tunnel stopped, swim the water, and come back with a map. There's nobody else in the world who's done what he is going to do on Thursday. He thinks about that more than he should.
+This is the part of the job Ben loves most, more than the diving or the ships, though he would never say so to anyone who might repeat it: a machine misbehaving for a reason, the reason findable, the fix a matter of patience and a laptop and a few people who know what they're doing standing around in the cold. The karst under this valley is the same problem, only bigger. People talk about it as if it were a mystery. A haunted house, the man from Novosibirsk said at dinner last week, and got a laugh. Ben thinks of it as plumbing, a pipe network older than anything with legs, that nobody ever bothered to draw, with water moving through it by rules that are the same rules everywhere: pressure, gravity, volume, time. The Soviets drove a tunnel into it and stopped. He has machines that can go on where the tunnel stopped, swim the water, and come back with a map. There's nobody else in the world who's done what he is going to do on Thursday.
 
 "Try it now," Dilya says.
 
@@ -91,7 +91,7 @@ She opens it on the workbench. Inside, packed in foam, is a conductivity probe i
 
 "That's a lot of grams."
 
-"It's half a liter of milk."
+"It's less than half a liter of milk."
 
 "I'd notice half a liter of milk." He picks up the probe, turns it over. It's well made. "Where were you thinking of putting it?"
 
@@ -152,7 +152,7 @@ He didn't hear her come in; people usually don't. She's in a dark fleece, her ha
 
 "How is it?" She nods at the board.
 
-He tells her, more than she needs to know, because she asks good questions and listens to the answers, which is rare enough in a boss that it still surprises him. There's the ghost wall in the tank and how Dilya killed it. There's Tolstoy's seal, which is the one thing on the board he doesn't like, and that he'll pull the thruster tonight and look at it with his own eyes before he signs it off. And there's the hydrologist's sensor, which is on Babushka now, plumbed in under the hinge, and which Dilya says is the nicest logger she has seen in a year and which she intends to keep when this is all over.
+He tells her, more than she needs to know, because she asks good questions and listens to the answers, which is rare enough in a boss that it still surprises him. There's Tolstoy's seal, which is the one thing on the board he doesn't like, and that he'll pull the thruster tonight and look at it with his own eyes before he signs it off. And there's the hydrologist's sensor, which is on Babushka now, plumbed in under the hinge, and which Dilya says is the nicest logger she has seen in a year and which she intends to keep when this is all over.
 
 "Dr. Morozova came down herself?"
 
