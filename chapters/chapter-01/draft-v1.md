@@ -175,11 +175,11 @@ At home, as a girl, she used to lie on her stomach on the plank jetties at the e
 
 She crouches on the step, uncoils the probe, rinses it in the current, and holds it down in the water where it runs fastest.
 
-The number comes up, wavers, and settles. She reads it from below the dead pixels. She takes the probe out, rinses it, and does it again, and then a third time a meter downstream, and a fourth from the slack water at the edge of the bar, where it ought to be higher because still water picks up more of whatever is around it.
+The number comes up, wavers, and settles. She reads it from below the dead pixels. She takes the probe out, rinses it, and does it again, and then a third time a meter downstream, and a fourth from the slack water at the edge of the bar.
 
-It comes out no higher, the same near enough, and every one of the readings is lower than anything in the data pack she was shown this morning, and lower than she would expect to get from rain.
+Each time it settles on the same number, near enough, and each time it's lower than anything in the data pack she was shown this morning. There is less of the mountain in this water than there would be in rain.
 
-She sits back on her heels. In her head, unhelpfully, she can see the graphs in Eva Reinhardt's tablet, all those careful clean lines, and the gray cells where the downstream sites should have been. She is standing, she realizes, about as close to the first of those sites as the tape will let her.
+She sits back on her heels. In her head, unhelpfully, she can see the graphs in Eva Reinhardt's tablet, all those careful clean lines, and the gray cells where the downstream sites should have been.
 
 She puts her free hand into the river, because there's nothing else to do with it. The cold goes through her fingers to the bone at once, the honest cold of a mountain river, with nothing strange about it to look at or to touch. If she had not had the meter, she would have drunk it.
 
