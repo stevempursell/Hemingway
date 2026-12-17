@@ -28,9 +28,9 @@ She hears herself say it and is a little embarrassed. It's a line she used on un
 
 "Then you understand everything. All water wants to be bog. You stop pumping and it goes back to being bog." She puts her glasses on and turns back to her microscope. "Five liters. Thank you. I'll bring you a plant."
 
-Anna's notebook is open on her bench beside the meter. It's her own notebook, green, cheap, the kind sold in Minsk kiosks for students, and on the first page, copied out small in pencil, are the four readings from the Yulaev napkin, with the date and the place. The napkin is in the bin. The notebook she keeps on her.
+Anna's notebook is open on her bench beside the meter. It's her own notebook, green, cheap, the kind sold in Minsk kiosks for students, and on the first page, copied out small in pencil, are the four readings from the Yulaev napkin, with the date and the place. The napkin is in the bin.
 
-Folded into the back cover, where it doesn't quite fit, is a strip of printer paper with a pale gray line running along it, and on the line, a little after four in the morning, a run of small, even swells. She didn't decide to keep it. In the meeting it came to her down the table from the man on her left, and she looked at it while Bortnik moved on to the canteen, and when the meeting ended it was still under her hand, and she put it in her notebook, and it has stayed there. She has measured the gaps between the swells with a ruler and written the result in the margin of the strip.
+Folded into the back cover, where it doesn't quite fit, is a strip of printer paper with a pale gray line running along it, and on the line, a little after four in the morning, a run of small, even swells. She didn't decide to keep it; when the meeting ended it was still under her hand. She has measured the gaps between the swells with a ruler and written the result in the margin of the strip.
 
 The answer is eleven minutes, near enough, as he said.
 
