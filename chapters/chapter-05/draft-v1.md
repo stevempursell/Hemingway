@@ -1,6 +1,6 @@
 # CHAPTER FIVE
 
-On the third run they get past the place where Babushka turned around, and an hour after that the cave runs out of walls.
+On the third run they get past the place where Babushka turned around last time, and an hour after that the cave runs out of walls.
 
 Ben sees it first on the sonar, because he's the one watching the sonar. The green tunnel has been growing across the big screen all afternoon, a tight, crooked passage heading southeast and down, sometimes no wider than the machines themselves, Babushka in front and Kefir following behind like a dog on a short leash. Then, between one sweep and the next, the walls on either side of Babushka simply aren't there. The pale green lines that have been hemming her in for three hours stop dead, and beyond them is black, the black the sonar draws when it shouts and nothing shouts back.
 

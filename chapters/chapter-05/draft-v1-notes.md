@@ -28,3 +28,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R5** Thin the simile stack and the goes-up/goes-down triplet.
 - **R6** Line fixes: the smoothness line, the size line, and cut "ringing like a bell" (collides with the Bell).
 - **R7** Fold the one-line tarp button into its paragraph.
+- **R8** Clarify the turnaround: "last time".
