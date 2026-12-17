@@ -105,7 +105,7 @@ Dilya has come over and is looking at the logger with the expression she reserve
 
 "You're making the face you make about the yogurt."
 
-He gives up. "Babushka," he says to Anna. "Leave it with Dilya, she'll have it plumbed by tonight. You'll get your data when we come back up. Fair warning, I don't know how far we'll get. It's a long run, but it's the first."
+He gives up. "Babushka," he says to Anna. "Leave it with Dilya, she'll have it plumbed by tonight. Fair warning, I don't know how far we'll get. It's a long run, but it's the first."
 
 "Where will you go?"
 
