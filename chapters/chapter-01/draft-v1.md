@@ -32,7 +32,7 @@ The boy nods, satisfied, and goes back to his breakfast. Apparently that settles
 
 The honey is ferocious. It tastes of smoke and something bitter underneath, like flowers that grew somewhere difficult, and she eats more of it than she means to while the woman tells her, without being asked, that it comes from her husband's cousin, who keeps hives in the old way, in the trees, up past the reserve where nobody is supposed to go. Anna asks how anyone gets up there, then. The woman shrugs, as if the question doesn't quite apply to cousins.
 
-At eight exactly a horn sounds in the lane. The woman wraps two more pieces of fried bread in a napkin and puts them in Anna's hand before she can protest. At the door, the boy says something else in Bashkir, very seriously, and doesn't translate it himself.
+At eight exactly a horn sounds in the lane. The woman wraps two more pieces of fried bread in a napkin and puts them in Anna's hand before she can protest.
 
 ***
 
