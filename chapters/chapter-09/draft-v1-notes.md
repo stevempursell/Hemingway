@@ -54,3 +54,4 @@ Self-applied, 2026-12-17 (knock-ons from the Ch. 5–7 review). One commit per f
 From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R1** Springs hydrology: the galleries come out behind the springs and take their water (that's why closing them dried the springs).
 - **R2** Fragment run merged.
+- **R3** Remove the remaining O3 pointers (father's books).
