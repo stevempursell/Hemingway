@@ -59,3 +59,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R1** Trim S1: cut the survey-mark paragraph (setup near open decision O3), the repeated spectrogram and stove description, the seal line, and the breathing simile.
 - **R2** Time: "a gray noon" changed to "a gray afternoon".
 - **R3** Match the adit and the Kitchen to Ch. 2 and Ch. 4 (steel arches and mesh, crushed stone).
+- **R4** Phone lines: Ben calls Eva on the up-adit set and clips the Bell wire to it before leaving (Pasha stays connected to the surface).

@@ -94,7 +94,7 @@ Dilya tilts the camera so they can see. Where the flake curls up against the wal
 
 "They're all going to be like that," Maya says, to nobody in particular. "Probably. If they're all still growing off the seam."
 
-On the end of the table the field phone gives the little double jangle that means someone at the top of the adit is cranking it. It's Eva. Ben takes the receiver and listens, and Zamir can't hear what she says, but it isn't difficult to work out. Ben says yes twice and *understood* once, and *a nick, just the corner*, and gives the receiver back.
+Ben picks up the other field phone, the one that runs up the adit, winds its crank and asks for Eva. He listens, and Zamir can't hear what she says, but it isn't difficult to work out. Ben says yes twice and *understood* once, and *a nick, just the corner*, and puts the receiver down.
 
 "We've got the cutter," he says to Dilya. "Just the corner. Just that one little bit. It's practically off already."
 
@@ -158,7 +158,7 @@ Ben looks at him. In the lamplight his face is white and very young. He doesn't 
 
 "Tell him."
 
-Ben puts the receiver back to his ear. He tells Pasha that they're going up to get help, and gear, and light, and that the line runs all the way to the top and someone will be on the other end of it the whole time, and that he'll be back. He says it very steadily. Then he puts the receiver down gently on top of the green case, as if it might hurt it, and stands looking at it.
+Ben puts the receiver back to his ear. He tells Pasha that they're going up to get help, and gear, and light, and that the line runs all the way to the top and someone will be on the other end of it the whole time, and that he'll be back. He says it very steadily. Then he clips the Bell wire onto the terminals of the other set, the one to the top, and puts the receiver down gently on top of the green case, as if it might hurt it, and stands looking at it.
 
 "Ben," Dilya says.
 
