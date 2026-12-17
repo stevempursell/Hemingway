@@ -36,7 +36,7 @@ At eight exactly a horn sounds in the lane. The woman wraps two more pieces of f
 
 ***
 
-The car is a white Deka pickup with a rack of antennae on the cab and mud to the door handles. The driver is young, with a shaved head and a sunburned neck, and he takes her bags from her and throws them into the back without asking which one has the instruments in it. She winces, and he doesn't notice.
+The car is a white Deka pickup with a rack of antennae on the cab and mud to the door handles. The driver is young, with a shaved head and a sunburned neck, and he takes her bags from her and throws them into the back.
 
 There is already someone in the back seat, a heavy, gray-haired man in a fleece with a conference lanyard still around his neck, from some other year, some other city. He shakes her hand across the seat and tells her his name, which she forgets at once, and that he is a geophysicist from Novosibirsk, which she keeps.
 
@@ -102,13 +102,13 @@ She doesn't finish the sentence, and doesn't seem to need to. She turns her own 
 
 "You'll know better than me what you're looking at," Eva says. "I read your paper on the Polesie floodplain, by the way. The one about delayed return flow. I didn't understand all of it, but I understood that you had stood in the water for most of a year to write it, and I liked that."
 
-Anna is not good at being complimented by people she has just met, and she has never once been complimented on that particular paper, which almost nobody has cited, and some of those unkindly. She says thank you. It comes out stiffer than she means.
+Anna is not good at being complimented by people she has just met, and she has never once been complimented on that particular paper, which almost nobody has cited, and some of those unkindly. She says thank you, and it comes out stiffer than she means.
 
 "Here's what we have," Eva says. "And here's what we'd like you to look at."
 
 The conductivity line is the first thing Anna's eye goes to, because it's the reason any of them are here. A limestone river ought to carry the mountain it runs through, dissolved, in every liter. That's simply what water does to limestone. The Shulgan, by the graph, is carrying almost none of it. Not at every point, and not always, but more often than not, and for long stretches, it reads like a river that has never touched rock.
 
-She knew this. She read the summary in Minsk, and again on the train. Seeing it laid out site by site is something else.
+She has read the summary twice, in Minsk and again on the train, but she hasn't seen it laid out site by site.
 
 "It doesn't do that," she says, mostly to herself.
 
