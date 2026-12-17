@@ -28,7 +28,7 @@ Anna gets out her notebook.
 
 "Somebody said something about the river."
 
-"I was there. I watched it for most of half an hour." Anna turns the notebook round and shows her the page. She drew the squares in pencil afterward, while they were still fresh in her eye, and she measured them, as well as she could, against the edge of the weir lip, which she knows. The concrete blocks along the lip are each the same length, and the squares fitted along a block a certain number of times. "They were about the width of my hand. Every one, all over the pool. And they didn't move. The current went under them."
+"I was there. I watched it for most of half an hour." Anna turns the notebook round and shows her the page, where she drew the squares in pencil afterward. "They were about the width of my hand. Every one, all over the pool. And they didn't move. The current went under them."
 
 Maya waits.
 
