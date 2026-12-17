@@ -4,7 +4,7 @@ By late afternoon one of the generators is running again, and the camp has rearr
 
 The canteen has power, and the hangar, and nothing else. Her lab is dark, and so are the instruments on her shelf, and some of them will not come back on whatever she does, and one, the oldest, an ion meter she bought secondhand in her first year in Minsk, turns on as if nothing had happened and asks her whether she'd like to calibrate. Her laptop and her phone are dead. Everyone's phone is dead, or alive and useless; the little mast Deka put up on the hill has no lights on it.
 
-She carries the ion meter to the hangar under her arm, because there's power there, and because that's where everybody is.
+She goes to the hangar, because there's power there, and because that's where everybody is.
 
 Maya has taken over the end of a workbench. She has a laptop open in front of her that isn't hers, a scuffed gray one with somebody else's stickers on it, and beside it, on a folded cloth like a patient on a tray, is the inside of her own: a small flat drive, pulled out of the dead machine and wired into the live one with a cable and a little adapter board. Dilya did it for her. Dilya is in the corner with Ben now, bent over a map of the adit, and doesn't look up.
 
@@ -74,7 +74,7 @@ There isn't, and she thanks him. He sits back down and picks up his pencil, and 
 
 Leena is in the lab when Anna goes back for her coat, sitting on the floor in the dark beside her dead incubator with a head torch on and her flasks around her in a ring.
 
-"They don't like the cold," she says, before Anna can ask. She has filled a hot-water bottle from somewhere, a red rubber one with a knitted cover, and wrapped it in her own down jacket with as many of the flasks as will fit, and she's sitting in her shirtsleeves holding the bundle on her lap like a cat. "Skin doesn't care much. Liver is a baby. If they get much colder for long, I start again from what's in the freezer in Tartu, and the freezer in Tartu is a very long way away, and I can't call it." She looks up into Anna's beam and squints. "Are you all right? People said you were at the river."
+"They don't like the cold," she says, before Anna can ask. She has filled a hot-water bottle from somewhere, a red rubber one with a knitted cover, and wrapped it in her own down jacket with as many of the flasks as will fit, and she's sitting in her shirtsleeves holding the bundle on her lap in both arms. "Skin doesn't care much. Liver is a baby. If they get much colder for long, I start again from what's in the freezer in Tartu, and the freezer in Tartu is a very long way away, and I can't call it." She looks up into Anna's beam and squints. "Are you all right? People said you were at the river."
 
 "I'm fine."
 
@@ -104,7 +104,7 @@ The laptop is still on. Maya stares at it, and then at Anna, and then laughs, on
 
 "It didn't die," she says. "We've got it. We've got the whole thing."
 
-From the doorway Zamir says, without turning round: "Six hours, a little more. Since the first." He's looking at his watch in the last of the light. "That's longer than the swells. Much longer."
+From the doorway Zamir says, without turning round: "Six hours, a little more. Since the first." He's looking at his watch in the last of the light.
 
 Anna writes it down.
 
@@ -158,7 +158,7 @@ The generator is running again; she can hear it behind her up the hill, and some
 
 She thinks about the squares. Two sets of ripples crossing each other, and the current going through underneath without disturbing them. When she was a student she spent most of a winter in a basement lab making waves in a long glass tank, for a professor who wanted to know how they behaved when they met. Waves meeting is the oldest trick in the book. Where a high part meets a high part you get a higher one. Where a high part meets a low part, they cancel, and the water goes flat, as if neither of them had been there at all.
 
-People pay a great deal of money for that. There are headphones that do it: a little microphone listens to the engine noise, and the headphones play back the exact opposite of it, high where it's low and low where it's high, and the two cancel in your ear, and the roar mostly goes away. It only works if you know the noise very well. If you get the opposite even a little bit wrong, you don't make silence. You make more noise.
+People pay a great deal of money for that. There are headphones that do it: a little microphone listens to the engine noise, and the headphones play back the exact opposite of it, high where it's low and low where it's high, and the two cancel in your ear, and the roar mostly goes away. It only works if you know the noise very well. If you get the opposite even a little wrong, you make more noise instead of less.
 
 The pulse is a wave. She has its shape now, or most of it, three times over, in Maya's recordings and in Gleb's strip and in the size of a ripple on a pool. If you knew it well enough, you could make its opposite. You could meet it with its mirror image and flatten it out.
 
