@@ -59,3 +59,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R4** The clock is present at the go (O6).
 - **R5** Maya is the acoustician; cut Anna's "better than anyone".
 - **R6** Number stack and a POV leak ("sentry box" is Zamir's image).
+- **R7** Third explanation of cancellation and the "through walls" image cut.

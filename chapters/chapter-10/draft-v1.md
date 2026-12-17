@@ -2,7 +2,7 @@
 
 Anna has crossed out every line of the list in her notebook except the one at the top. The others were things she could find out, or work around, or guess at well enough. The top one she can't. It says *the pulse, close*, and she has underlined it so many times that the pencil has gone through the paper.
 
-"Everything I've got is from the river," she says. "Or from Gleb's farm. It's like trying to work out what somebody said from the sound through three walls. I can tell you somebody spoke, and roughly how loud. I can't tell you the words."
+"Everything I've got is from the river," she says. "Or from Gleb's farm. I can tell you when it came, and roughly how big. I can't tell you its shape."
 
 She's in the hangar with Maya and Dilya, at the end of the workbench, in the middle of the morning, with a pot of the canteen's coffee between them that nobody is drinking. Ben is down in the Kitchen. Zamir went straight from the meeting back up the side valley with the Niva full of crowbars, and a few of Ben's crew in the back of a Deka pickup behind him, and a reel of field wire on the pickup's tailgate paying out behind them up the track.
 
@@ -128,7 +128,7 @@ Maya has the folding stool by the slot in the floor, with her hydrophone back in
 
 She has been working since noon.
 
-It isn't hard, the idea of it. The pulse, as it comes out of the Bell, is a shape: a push, and then a smaller push, and then a smaller one again, each a copy of the last, as a bell rings after it's been struck. To cancel it you make the same shape upside down. Where it pushes, you pull. Where it pulls, you push. If the two meet at the same moment, in the same water, they flatten each other out.
+It isn't hard, the idea of it. The pulse, as it comes out of the Bell, is a shape: a push, and then a smaller push, and then a smaller one again, each a copy of the last.
 
 The difficulty is the doing. She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to work out how it would have looked a little further on, in the chamber, where it starts, and that's a guess. She has to turn it upside down. She has to work out how loud the answer must be, and how long it has to last, and most of all when it has to start, because a cancellation that arrives a fraction late only adds a second pulse to the first.
 
