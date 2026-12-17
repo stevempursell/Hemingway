@@ -1,8 +1,8 @@
 # CHAPTER FOUR
 
-Anna's laboratory is half of a white prefab unit on the terrace, with a sink that runs hot only on the left, a fume hood that hums a note slightly flatter than the generator, and a window that looks straight onto the side of the next unit, close enough to touch if she opened it. She has a bench and a stool and a fridge and a shelf, and on the shelf, at last, her own instruments, out of their crates and blinking. The laptop came back from IT yesterday evening with a new background picture of the Deka logo over a waterfall and a folder of software she didn't ask for. She has already changed the picture to a plain gray.
+Anna's laboratory is half of a white prefab unit on the terrace, with a sink that runs hot only on the left, a fume hood that hums a note slightly flatter than the generator, and a window that looks straight onto the side of the next unit, close enough to touch if she opened it. She has a bench and a stool and a fridge and a shelf, and on the shelf, at last, her own instruments, out of their crates and blinking. The laptop came back from IT with a new background picture of the Deka logo over a waterfall and a folder of software she didn't ask for. She has already changed the picture to a plain gray.
 
-The other half of the unit belongs to Leena Vahter, who arrived on the same train and has filled her side of the room, in three days, with an incubator the size of a wardrobe, a microscope worth more than Anna's apartment, and a row of potted herbs on the windowsill that nobody has asked her about yet.
+The other half of the unit belongs to Leena Vahter, who arrived on the same train and has filled her side of the room with an incubator the size of a wardrobe, a microscope worth more than Anna's apartment, and a row of potted herbs on the windowsill that nobody has asked her about yet.
 
 "They're for the canteen," Leena says, when Anna looks at them. "I'm going to give the cook basil and see what happens."
 
@@ -12,7 +12,7 @@ The other half of the unit belongs to Leena Vahter, who arrived on the same trai
 
 "There's a cooler in the canteen. No cups."
 
-"River water. Yours." Leena sets the flasks down in a rack. "The cells I brought are human lines. Skin, gut, liver. Ordinary. Deka wants to know if the water here is safe to drink for the people who'll eventually live in those houses down the valley, and what it does to things that live in it. Nobody has ever told me so plainly that I'm a box to tick. I'd like to grow my cells in it. Five liters a week, from wherever you're sampling, if you can."
+"River water. Yours." Leena sets the flasks down in a rack. "The cells I brought are human lines. Skin, gut, liver. Ordinary. Deka wants to know if the water here is safe to drink for the people in the villages down the valley, and what it does to things that live in it. Nobody has ever told me so plainly that I'm a box to tick. I'd like to grow my cells in it. Five liters a week, from wherever you're sampling, if you can."
 
 "I can do that." Anna thinks. "You'll want the clean sites and the ordinary ones. For comparison."
 
