@@ -63,11 +63,11 @@ A woman comes in from the tunnel behind Anna at a near run, a heavy case in each
 
 "You're not late, Maya."
 
-"Good, because I was told ten and I was here at nine thirty and then your Bortnik wanted me to sign for the hydrophones again. Again. I signed for them in Moscow. I signed for them at the gate. I'll sign for them when I'm buried." She has the first case open, and inside, nested in foam, are what look like small black microphones on long cables. "Who's this?"
+"Good, because I was told ten and I was here at nine thirty and then your Bortnik wanted me to sign for the hydrophones again. Again. I signed for them in Moscow. I signed for them at the gate. I'll sign for them when I'm buried." She has the first case open. "Who's this?"
 
 "Anna Morozova," Ben says. "Water. Anna, Maya Orlova. Sound."
 
-"Acoustic physics," Maya says, without looking up. She's checking each microphone against a list on her phone with a speed that suggests she doesn't need the list. "I heard about you. You're the one who asked the eleven-minute questions."
+"Acoustic physics," Maya says, without looking up. "I heard about you. You're the one who asked the eleven-minute questions."
 
 Anna waits.
 
@@ -167,7 +167,7 @@ By the time Anna is back up the adit and out into the daylight, blinking, her tr
 
 She downloads the logger at her bench. The line on her screen comes down out of the sump and goes on down, and down, past the Bell, past every number she has written in her own notebook, and at the far end of Babushka's run it is lower than she would have said was possible for water that has been underground anywhere, and still going down when the machine turned around. She saves it in every place she can think of. Then she opens her green notebook, finds the folded strip in the back cover, and writes in pencil in the margin beside Zamir's swells, small, under her own measurement of the gaps:
 
-*Kitchen hydrophones, generators off: still there. Same spacing. Louder ahead (SE).*
+*Lampshell hydrophones, generators off: still there. Same spacing. Louder ahead (SE).*
 
 She looks at that for a while, and then adds a question mark after *SE*, because she didn't measure the direction herself, and then rubs the question mark out, because Maya did, and Maya is better at it than she is.
 
