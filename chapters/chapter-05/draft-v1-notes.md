@@ -26,3 +26,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R3** Tempting fate: cut "it won't even notice" (awareness) and one "we back off".
 - **R4** "He has tried to call" changed to "nearly called".
 - **R5** Thin the simile stack and the goes-up/goes-down triplet.
+- **R6** Line fixes: the smoothness line, the size line, and cut "ringing like a bell" (collides with the Bell).

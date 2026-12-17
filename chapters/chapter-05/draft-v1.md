@@ -16,7 +16,7 @@ Dilya turns the sonar's range up, then up again. It's like turning up the bright
 
 "Big," Ben says. "Shut up a second."
 
-It's a chamber, a flooded void in the limestone, and not a small one. The returns keep firming up as Babushka turns slowly in place, sweeping, and the shape of the space pieces itself together on the screen the way a dark room does when your eyes adjust. Ben has been in a lot of water in his life. He has never seen anything like the size of this underground. He has to resist the urge to stand up.
+It's a chamber, a flooded void in the limestone, and not a small one. The returns keep firming up as Babushka turns slowly in place, sweeping, and the shape of the space pieces itself together on the screen the way a dark room does when your eyes adjust. Ben has been in a lot of water in his life. He has never seen a space this size underground. He has to resist the urge to stand up.
 
 "Bring Kefir up beside her," he says. "Lights on both. Let's have a look."
 
@@ -32,7 +32,7 @@ On the right of the screen, the green is wrong, and he sees it before he underst
 
 "Run it again."
 
-She runs it again, and it comes back fine. Ben stares at the clean lines on the screen. Nothing in nature is that smooth, not at that size, unless it's ice, or glass, or the side of a ship. His heart is going hard and fast, and he's a little embarrassed by it, as you are when your body gets somewhere before you do.
+She runs it again, and it comes back fine. Ben stares at the clean lines on the screen. Rock doesn't come that smooth at that size; ice might, or glass, or the side of a ship. His heart is going hard and fast, and he's a little embarrassed by it, as you are when your body gets somewhere before you do.
 
 "Kefir's camera," he says. "Go slow."
 
@@ -48,7 +48,7 @@ Maya has her headphones on. She's not looking at her own screen. She's looking a
 
 Even from across the table he can hear the headphones buzz. The hum is coming through the little speakers too low to hear and strong enough to rattle them, the slow swell they have been chasing since the first run, rising and falling in the plastic.
 
-"It's that," Maya says. "It's coming from that." She puts the headphones down on the table and points at the screen with her whole hand, at the pale folded wall and its cells and its seams. "Look at the shape. All those cavities. All those faces at angles. It's a resonator. The whole thing. Whatever else it is, it's a resonator. It's ringing like a bell."
+"It's that," Maya says. "It's coming from that." She puts the headphones down on the table and points at the screen with her whole hand, at the pale folded wall and its cells and its seams. "Look at the shape. All those cavities. All those faces at angles. It's a resonator. The whole thing. Whatever else it is, it's a resonator."
 
 Ben looks at the wall, and at the clean ruled lines on the sonar beside it, and for a second he's back on the steel deck in the North Atlantic, in the wind, looking at a fracture that the people in charge were about to decide had happened somewhere else. He remembers the tarp. He remembers exactly what it sounded like, snapping in the wind as they lashed it down.
 
