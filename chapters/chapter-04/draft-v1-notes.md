@@ -21,3 +21,4 @@ Pattern sweep per scene ("the way" tic reduced; corrective "isn't a band, it'sâ€
 From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
 - **R1** Data path: the reading comes by way of Pasha's relay and the telephone wire (pairs with Ch. 2 R4).
 - **R2** Hydrophones: cut the microphone description and checklist; "Kitchen" changed to "Lampshell hydrophones" (consistent with Ch. 3).
+- **R3** Cut the second reveal of the falling line (l. 168).

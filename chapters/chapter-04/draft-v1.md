@@ -165,7 +165,7 @@ Babushka comes home a little before five with Anna's logger still clipped under 
 
 By the time Anna is back up the adit and out into the daylight, blinking, her trousers wet to the knee for no reason she can remember, the run is already turning into a story. She hears it on the terrace. Babushka went further than anyone expected. Ben has a new tunnel on his map. Pasha came up out of the sump bright blue with cold and talking about a book. Nobody mentions the generators going off except the cook, who wants to know who to complain to.
 
-She downloads the logger at her bench. The line on her screen comes down out of the sump and goes on down, and down, past the Bell, past every number she has written in her own notebook, and at the far end of Babushka's run it is lower than she would have said was possible for water that has been underground anywhere, and still going down when the machine turned around. She saves it in every place she can think of. Then she opens her green notebook, finds the folded strip in the back cover, and writes in pencil in the margin beside Zamir's swells, small, under her own measurement of the gaps:
+She downloads the logger at her bench. She saves it in every place she can think of. Then she opens her green notebook, finds the folded strip in the back cover, and writes in pencil in the margin beside Zamir's swells, small, under her own measurement of the gaps:
 
 *Lampshell hydrophones, generators off: still there. Same spacing. Louder ahead (SE).*
 
