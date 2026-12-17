@@ -108,7 +108,7 @@ Eva looks at Galina, who opens her binder, turns pages, finds one, reads it, and
 
 Eva nods, once. "Do it," she says.
 
-It takes them until early afternoon to get Tolstoy ready. Dilya does most of it, with a socket set and a roll of tape and a long, low, steady stream of Bashkir that Ben is fairly sure is swearing, though he only knows a few of the words. When she's done, the big yellow Lampshell looks like a dog that's been shaved for an operation, lower and thinner and faintly ashamed of itself, with a bulging net bag strapped under his chin and a tether clipped to his tail. They carry him down the adit on a stretcher between four of them, past the new fall, which has left just room enough at the top, and set him on his cradle at the edge of the brown pool.
+It takes them until early afternoon to get Tolstoy ready. Dilya does most of it, with a socket set and a roll of tape and a long, low, steady stream of Bashkir that Ben is fairly sure is swearing, though he only knows a few of the words. When she's done, the big yellow Lampshell looks like a dog that's been shaved for an operation, lower and thinner and faintly ashamed of itself, with a bulging net bag strapped under his chin and a tether clipped to his tail. They carry him down the adit on a stretcher between four of them, past the fall, where the crew has dug a way through, and set him on his cradle at the edge of the brown pool.
 
 Pasha is very interested in all this. Somebody holds the phone so that he can hear it.
 

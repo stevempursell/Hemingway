@@ -48,3 +48,4 @@ Self-applied, 2026-12-17 (knock-ons from the Ch. 5–7 review). One commit per f
 From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R1** Tape logic: the tape went in after the first pulse, so it can't show the level before it.
 - **R2** Pasha's clock no longer contradicts itself; "Moscow" fixed.
+- **R3** Tolstoy carried through a dug-out fall, not a crawl gap.
