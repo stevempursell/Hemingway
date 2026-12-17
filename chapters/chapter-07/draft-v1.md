@@ -142,7 +142,7 @@ Maya comes back in the dark and stands in the doorway beside Zamir, breathing ha
 
 Maya looks at her.
 
-"The pulses weren't coming on a clock," Anna says. "Or not only. It was ringing on its own, after the first one. And then Ben pinged it, and it answered." She hears how that sounds and doesn't take it back. "Something touched it, and it did something. Twice now. The cut, and then the sonar."
+"The pulses weren't coming on a clock," Anna says. "Or not only. It was ringing on its own, after the first one. And then Ben pinged it, and it went off." She hears how that sounds and doesn't take it back. "Twice now. The cut, and then the sonar."
 
 "It's angry," Maya says. She says it flatly, almost as a joke, and her voice cracks in the middle of it.
 
