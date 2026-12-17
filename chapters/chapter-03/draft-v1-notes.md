@@ -24,3 +24,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R4** Cut "Flow-induced noise. Microseisms." from the geophysicist's line.
 - **R5** Tighten the opening (no shared "The X was built" shape with Ch. 2).
 - **R6** Cut the good-dog forecast and "That's the trouble with Ben… He means all of it."
+- **R7** Cut the repeated legends-as-measurement line and the repeated breathing image.
