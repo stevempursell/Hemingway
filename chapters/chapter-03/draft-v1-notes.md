@@ -15,3 +15,7 @@ Zamir's old key to the gauge house (the only lock Deka didn't change). His seism
 
 ## Self-check
 Pattern sweep per scene. The April memory is a framed memory (three paragraphs), allowed under principles §4. Causal checklist: folklore framed as compressed observation; no Resonator, no Soviet harm (father not mentioned), no vengeance (the stories say "drowns you" as the story, not narration). Zamir's echo of "Write it down" (prologue) used once.
+
+## In-place edits
+From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
+- **R1** "the room laughed at" changed to "the room stopped listening to" (consistent with l. 54).

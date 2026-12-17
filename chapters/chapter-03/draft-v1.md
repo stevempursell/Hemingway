@@ -126,7 +126,7 @@ She looks up sharply.
 
 He watches her decide not to tell him, and then decide to tell him a little. "It was clean," she says.
 
-"Yes," Zamir says. "It's very clean, this river." He doesn't ask how clean. He has his own idea of how clean, and he can see in her face that whatever number she got is sitting inside her somewhere like a swallowed stone, and that she isn't going to hand it to a man the room laughed at half an hour ago, which he thinks is very sensible of her. "Write it down," he says. "Wherever you write the things you keep."
+"Yes," Zamir says. "It's very clean, this river." He doesn't ask how clean. He has his own idea of how clean, and he can see in her face that whatever number she got is sitting inside her somewhere like a swallowed stone, and that she isn't going to hand it to a man the room stopped listening to half an hour ago, which he thinks is very sensible of her. "Write it down," he says. "Wherever you write the things you keep."
 
 For a moment he thinks she's going to ask him what he means. Then her eyes go past him, over his shoulder, to the road down to the bridge and the river under it, and stay there, and he understands that she has already done it.
 
