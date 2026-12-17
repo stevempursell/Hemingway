@@ -53,7 +53,7 @@ Ben nods, and it's an interested nod rather than a polite one.
 
 There is a silence of the particular kind he knows well. It's the silence of a room that has been following him and has, at the word *vodyanoy*, quietly stopped.
 
-He doesn't let that hurry him. "So I'm asking for two things. The swells are strongest under your target. When they come close together, rock moves. I've seen it on my strips after spring floods, little falls of stone that follow them. I think the ground there is less settled than it looks. I'm asking you to listen for a month before you go in. Put proper instruments around the zone, and hear what it does, before you put machines into it. And I've written this down, as a formal warning, so that it's in your records." He takes a folded sheet from his jacket and puts it on the table. "That's all."
+He doesn't let that hurry him. "So I'm asking for two things. The swells are strongest under your target. When they come close together, rock moves. I've seen it on my strips after spring floods, little falls of stone that follow them. I think the ground there is closer to moving than it looks. I'm asking you to listen for a month before you go in. Put proper instruments around the zone, and hear what it does, before you put machines into it. And I've written this down, as a formal warning, so that it's in your records." He takes a folded sheet from his jacket and puts it on the table. "That's all."
 
 He sits down, with a minute to spare.
 
@@ -134,7 +134,7 @@ For a moment he thinks she's going to ask him what he means. Then her eyes go pa
 
 "And if they hear something, Ben will back off. He said so."
 
-"He did say so." Zamir gets into the car. He rolls the window down, because the handle sticks and it's easier to talk through it open than to fight it closed. "He's a good engineer, Ben. He'll do exactly what he said. That's what I'm afraid of."
+"He did say so." Zamir gets into the car. He rolls the window down. "He's a good engineer, Ben. He'll do exactly what he said. That's what I'm afraid of."
 
 She frowns at that. He doesn't explain it, partly because he isn't sure he could, and partly because the engine has caught, on the third try, and the noise of it makes conversation a matter of shouting.
 

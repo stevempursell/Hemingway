@@ -25,3 +25,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R5** Tighten the opening (no shared "The X was built" shape with Ch. 2).
 - **R6** Cut the good-dog forecast and "That's the trouble with Ben… He means all of it."
 - **R7** Cut the repeated legends-as-measurement line and the repeated breathing image.
+- **R8** "less settled" changed to "closer to moving" (the beat's "imminent"); cut the window-handle justification.
