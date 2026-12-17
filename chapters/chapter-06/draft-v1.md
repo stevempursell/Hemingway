@@ -8,15 +8,13 @@ The adit goes into the hillside behind the station on a gentle slope, high enoug
 
 It's good work, this. Whoever drove it knew what they were doing and had time to do it properly, which in his father's day was not always the case. The walls are bare limestone where the rock was sound, and lined where it wasn't, with old timber sets gone black and furred with white mold, and here and there with poured concrete, and the joins between them are honest. The drainage channel along the left side still runs. Water comes out of the rock everywhere, and all of it finds the channel and goes away down the slope toward the river under the mountain, as somebody fifty years ago decided it should.
 
-Partway down, on a flat place on the wall that someone has smoothed for the purpose, there's a painted mark: a red triangle, faded nearly to pink, and under it a line of numbers and letters in a stencil hand. He stops and puts his lamp on it. He knows the system. It's a survey station, one of the fixed points they hung everything else from, and the numbers on it mean nothing without the book that goes with them. His father had shelves of such books, in the flat in Ufa, bound in gray card with the corners worn round, and was not allowed to say what was in any of them, and didn't. Zamir looks at the triangle for a while longer than it needs. Then he goes on.
-
 The sound reaches him before the light does: voices, a radio playing quietly, the hollow knock of somebody putting a crate down on stone. Then the tunnel opens out, and he steps into the Kitchen.
 
-He sees at once why they call it that. Some long-ago shift crew carried a stove down here, a squat iron thing on legs with a pipe going up into a crack in the roof, and a table, and a bench, and a shelf for mugs, and lived around it. He has seen that stove before, or its brother, in a field camp on the Belaya when he was nineteen, and he has to stop himself from going over and putting his hand on it to see whether it's warm. It isn't. Somebody has put a radio on top of it.
+He sees at once why they call it that. Some long-ago shift crew carried a stove down here, and a table and a bench, and lived around it. He has seen that stove before, or its brother, in a field camp on the Belaya when he was nineteen, and he has to stop himself from going over and putting his hand on it to see whether it's warm. It isn't. Somebody has put a radio on top of it.
 
 The rest of the chamber belongs to Deka. Long tables under work lights, laptops in rows, cables taped down across the floor in bundles. At the far end the floor runs down into black water, perfectly still, and on a set of cradles at the edge of it two of the yellow machines are sitting with their hulls open like oysters while people in wetsuits bend over them. The third is on a cradle further back, shut, with a tag tied to it.
 
-"You came." Ben comes across the chamber with his hand out, as if Zamir has arrived at his house for dinner. "Good. Good. Come and sit down, I've saved you a seat." He steers him toward the tables with a hand on his shoulder blade. "We're about forty minutes off. Babushka's going down as the escort, lights and relay and sonar. Kefir does the work. Tolstoy's sitting this one out, he's got a seal that keeps weeping." He nods toward the third machine with the tag on it, as he might mention an uncle who'd had a fall. "You want to sit with Maya. She's the one with the ears."
+"You came." Ben comes across the chamber with his hand out, as if Zamir has arrived at his house for dinner. "Good. Good. Come and sit down, I've saved you a seat." He steers him toward the tables with a hand on his shoulder blade. "We're about forty minutes off. Babushka's going down as the escort, lights and relay and sonar. Kefir does the work. Tolstoy's sitting this one out." He nods toward the third machine with the tag on it, as he might mention an uncle who'd had a fall. "You want to sit with Maya. She's the one with the ears."
 
 He delivers Zamir to the end of the table and goes away again, calling out to somebody about a battery.
 
@@ -44,7 +42,7 @@ The machines go into the water late in the morning, and after that there's nothi
 
 It takes a long time. Zamir doesn't mind. He's spent his life waiting for instruments.
 
-Maya puts on her headphones when the machines are about halfway, and on her own screen a long band of color begins to scroll slowly from right to left: dark blue for quiet, warmer colors for noise. The clicks of the machines are bright ticks. Along the bottom there's a band of dull green that doesn't go away. He watches it for some time without asking.
+Maya puts on her headphones when the machines are about halfway, and on her own screen a band of color begins to scroll slowly from right to left, dark blue where it's quiet, with a dull green line along the bottom that doesn't go away. He watches it for some time without asking.
 
 Then she takes the headphones off and holds them out to him, without looking at him.
 
@@ -52,7 +50,7 @@ Then she takes the headphones off and holds them out to him, without looking at 
 
 He puts them on. They're warm from her head. At first he hears nothing but the hiss of the water and the machines' small clicking and, very far away, the murmur of the generators carried down the rock. Then she moves a slider on her screen, and the hiss drops away, and underneath it there's a second sound.
 
-It's very low, lower than he would have said he could hear, more like a pressure in the ears than a sound. It rises, slowly, over many seconds, and holds, and falls away, and then comes again, shorter, and again. He knows the shape of it. He has followed it with a pencil along a few thousand meters of paper, in the gauge house and in his kitchen in Nurgali and on trains, and he has never once heard it, and now he is hearing it, and it sounds a little like breathing and a little like the noise a big ship makes through its hull at anchor, and not much like either.
+It's very low, lower than he would have said he could hear, more like a pressure in the ears than a sound. It rises, slowly, over many seconds, and holds, and falls away, and then comes again, shorter, and again. He knows the shape of it. He has followed it with a pencil along a few thousand meters of paper, in the gauge house and in his kitchen in Nurgali and on trains, and he has never once heard it, and now he is hearing it.
 
 He sits very still and listens to it go quiet, and waits, and listens to it begin again.
 

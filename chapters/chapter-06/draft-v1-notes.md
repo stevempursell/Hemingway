@@ -55,4 +55,5 @@
 - **Bechdel:** Maya–Dilya on the flake; Anna at the end (with Zamir).
 
 ## In-place edits
-(none yet)
+From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
+- **R1** Trim S1: cut the survey-mark paragraph (setup near open decision O3), the repeated spectrogram and stove description, the seal line, and the breathing simile.
