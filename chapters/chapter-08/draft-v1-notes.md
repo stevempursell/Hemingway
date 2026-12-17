@@ -52,3 +52,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R4** Cut the door-slam simile repeated from Ch. 6.
 - **R5** Gear list trimmed (justification).
 - **R6** Corrective pair rewritten.
+- **R7** Cut the manufactured "no copy" scarcity.

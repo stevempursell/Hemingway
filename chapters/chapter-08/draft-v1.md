@@ -194,7 +194,7 @@ Zamir doesn't answer straight away. He gathers the sheets together, squaring the
 
 "I need to think," he says. "Tonight. I need these, and your machines' maps, all of them, everything they drew before they were lost. And I need to look at some things of my own." He holds the sheets against his chest. "Will you give me these?"
 
-It's the only record they've got. It's in pencil, on a clipboard, and there's no copy, because the photocopier is dead and so is everyone's phone.
+It's the only record they've got.
 
 Ben looks at the old man standing in the shadow at the end of his bench. He thinks about the Kitchen yesterday, in the dark, with the water coming up over the lip, and Zamir getting to his feet with his knees shaking and saying *the water will come again* as if he were telling them the time.
 
