@@ -182,7 +182,7 @@ It's a nice thing to say, and he knows it's a nice thing to say, and it works on
 
 "And the latrines?"
 
-"Went where the latrines were always going to go." "He thinks slow. Doesn't mean he's wrong. Just means you have to wait for him to get there, and Bortnik doesn't wait for anybody."
+"Went where the latrines were always going to go. He thinks slow. Doesn't mean he's wrong. Just means you have to wait for him to get there, and Bortnik doesn't wait for anybody."
 
 "No," Eva agrees. She tucks the tablet back under her arm. "Don't stay up too late with your thruster."
 
