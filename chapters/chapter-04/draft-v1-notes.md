@@ -23,3 +23,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R2** Hydrophones: cut the microphone description and checklist; "Kitchen" changed to "Lampshell hydrophones" (consistent with Ch. 3).
 - **R3** Cut the second reveal of the falling line (l. 168).
 - **R4** Cut "Nothing at home ever went down."; "The hours go by." in place of the stock phrase.
+- **R5** Cut "He's been drinking it for months." (restraint: reads as a plant for the unstated healing).
