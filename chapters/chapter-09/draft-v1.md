@@ -36,8 +36,6 @@ It isn't perfect, because stories aren't. There are crosses with no flood beside
 
 He gets his grandmother's version out of his own memory, where it has always been. She told it at this table, on this board, shelling peas into a bowl. *The master of the water is patient,* she said. *Block his ways and he'll drown you. Leave his doors open and he sleeps.* Zamir was eight years old and asked her where the doors were, and she told him, without looking up from the peas. Up the side valley, she said, where the water comes out of the hill in spring. Everybody knew that. The springs in the side valley were his doors.
 
-They've been dry since the station closed.
-
 He has walked past them, like everyone else: a line of stony hollows along the side valley below the concrete mouth with its rusted door, furred with old white lime where water used to run, full of nettles. He knows when they went dry, because it's in one of the gray books on the floor at his feet, in his father's hand, in a column of routine closures when the station was shut down: *Gallery gates N1–N4 closed and secured.* A line in a list. Somebody walked up the side valley with a key and wound the wheels down, because that's what you do when you close a station, and went home.
 
 He doesn't believe in the vodyanoy, and never has. He believes that people who lived beside this river for a thousand years without instruments noticed things, and remembered them the only way they could, and that a story told to a child over a bowl of peas will outlast any survey book.
