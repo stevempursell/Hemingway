@@ -136,7 +136,7 @@ He pulls the corner of the tarp back. Underneath it's white and blunt and absurd
 
 "It's rated for caves," Dilya says. "I read the manual. Somebody had to." She doesn't look at him. "It's rated deeper than anything here."
 
-"It goes past the Bell," Ben says. He's talking to himself now. "To get to the chamber it has to go past the Bell. If the water's quiet. If we can do something about that slab." He stops. "One person. It takes one person."
+Ben is looking at the bubble. "One person," he says, to himself more than anyone. "It takes one person."
 
 He looks up, round the ring of faces, and lands on Eva.
 

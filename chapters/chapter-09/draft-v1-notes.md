@@ -59,3 +59,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R5** Cut the doubled grandmother button.
 - **R6** Cut the one-line "dry since" paragraph (already stated).
 - **R7** Bathtub name: the crew's, so Ben can use it.
+- **R8** Don't commit the sub's route (O7 stays open).
