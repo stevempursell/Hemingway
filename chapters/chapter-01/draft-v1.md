@@ -28,7 +28,7 @@ Anna considers this.
 
 "I suppose I am," she says.
 
-The boy nods, satisfied, and goes back to his breakfast. Apparently that settles it.
+The boy nods, satisfied, and goes back to his breakfast.
 
 The honey is ferocious. It tastes of smoke and something bitter underneath, like flowers that grew somewhere difficult, and she eats more of it than she means to while the woman tells her, without being asked, that it comes from her husband's cousin, who keeps hives in the old way, in the trees, up past the reserve where nobody is supposed to go. Anna asks how anyone gets up there, then. The woman shrugs, as if the question doesn't quite apply to cousins.
 
@@ -86,7 +86,7 @@ Behind Anna, two men in Deka overalls are waiting for something at the counter. 
 
 "That's how well I hid it."
 
-They both look pleased with this. The man from Novosibirsk, still blinking from the flash, asks them where the toilets are, and they tell him, and they are right about that much at least.
+They both look pleased with this. The man from Novosibirsk, still blinking from the flash, asks them where the toilets are, and they tell him.
 
 Anna is on her way out with her map and her warm badge when a young man with a tablet checks her name against a list and asks whether she would mind waiting, because Ms. Reinhardt would like a word. It is phrased as a question, and Anna answers it as one, but she has already been steered by the elbow toward a door at the end of the unit.
 
@@ -156,9 +156,9 @@ He is older than most of the people here, heavyset, in a canvas jacket that has 
 
 The technician looks at her as if the answer were obvious, and then, finding that it isn't obvious to her, seems briefly unsure himself. "It slowed things down," he says.
 
-On the screen, the man from operations has moved on to ticks. Anna looks back out of the window. The man on the weir has stood up again. He closes his notebook, puts it inside his jacket, and starts back along the walkway toward the bank, unhurried, the way people walk when they've decided long ago that very little is worth hurrying for.
+On the screen, the man from operations has moved on to ticks. Anna looks back out of the window. The man on the weir has stood up again. He closes his notebook, puts it inside his jacket, and starts back along the walkway toward the bank, unhurried.
 
-When the briefing ends, and the arrivals spill out into the yard blinking at the sun, he is coming up the path from the river. He passes close by her. For a moment his eyes rest on her badge, then on her face, with an attention that is somehow neither friendly nor unfriendly, only thorough. He nods once, the small nod of a man acknowledging another person on a narrow path, and goes on up toward the old station block.
+When the briefing ends, and the arrivals spill out into the yard blinking at the sun, he is coming up the path from the river. He passes close by her. For a moment his eyes rest on her badge, then on her face, thoroughly. He nods once, the small nod of a man acknowledging another person on a narrow path, and goes on up toward the old station block.
 
 
 ***
