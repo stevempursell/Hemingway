@@ -19,3 +19,7 @@ About 870 words over the scene plan, still inside 2,000–4,000 (B3). The Kitche
 
 ## Self-check
 Fragment/number sweep run per scene (pattern checker); corrective pair "Not dark, black" removed; Anna's "Nothing" changed to "I don't know yet" (knowledge logic: she would drink river water herself; she doesn't know what this is). Causal checklist: nothing touched.
+
+## In-place edits
+From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
+- **R1** Cut the narration explaining Eva's flattery (l. 171).

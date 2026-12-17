@@ -168,7 +168,7 @@ He thinks about it honestly, because she means it honestly. "A better seal suppl
 
 "I'm not asking for a wish list." She turns from the board to look at him directly. She's a few inches shorter than he is and it never seems to matter. "I'm asking whether you'd tell me if we weren't good for Thursday. I can buy machines. What I can't buy is somebody who knows when not to send them down. I'd like to know I have that."
 
-It's a nice thing to say, and he knows it's a nice thing to say, and it works on him anyway, which he also knows. He's been flattered by experts. Admirals have flattered him. The difference is that when Eva says it, he has the strong impression that she's said it because it's true and useful to her, and that she's watching to see whether he understands both halves of that.
+It's a nice thing to say, and he knows it's a nice thing to say, and it works on him anyway, which he also knows.
 
 "You'd know," he says.
 
