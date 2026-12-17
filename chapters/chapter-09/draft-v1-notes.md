@@ -58,3 +58,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R4** Cut Dilya's unexplained cross (future glimpse).
 - **R5** Cut the doubled grandmother button.
 - **R6** Cut the one-line "dry since" paragraph (already stated).
+- **R7** Bathtub name: the crew's, so Ben can use it.

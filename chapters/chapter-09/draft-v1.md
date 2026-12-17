@@ -132,7 +132,7 @@ Anna closes her notebook on her pencil. She tells them about the waves in the gl
 
 He pulls the corner of the tarp back. Underneath it's white and blunt and absurd, a fat little hull with a bubble of clear acrylic at the front, like a bathtub with a lid.
 
-"It's a toy," Ben says. "It's a brochure. Some vice-president bought it."
+"It's a toy," Ben says. "It's a brochure. The crew call it the Bathtub."
 
 "It's rated for caves," Dilya says. "I read the manual. Somebody had to." She doesn't look at him. "It's rated deeper than anything here."
 
