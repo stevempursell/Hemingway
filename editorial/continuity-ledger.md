@@ -51,6 +51,28 @@ Status `approved-draft` = locked as the first-draft text of record (it can still
 | Ben | On site since wave 1 (Lampshells) | canon | CH1-6 |
 | Zamir | Deka's sidelined local geological consultant | canon | CH1-7 |
 | Antonov | Worked at this station. No physical trace; Anna knows | canon | CH1-8 |
-| Tense | Anna's chapters: **present**. Prologue: past. Ben/Zamir: TBD (T1) | canon | CH1-9 |
+| Tense | **Present for all POVs** (Anna, Ben, Zamir). Prologue: past | canon | CH1-9; T1 (2026-12-17) |
 | Billeting | Wave-2 staff are lodged with village families. Anna is with **the Yulaevs** (Bashkir; a child at home). Deka driver pickup | canon | CH1-10 |
 | Antonov's notebook | Small, black, cover softened with age. In Anna's keeping; she thinks of it as not hers. **Antonov died six years ago.** It never names this station | canon | CH1-11 |
+
+
+## Proposed in Ch. 1–10 draft v1 (2026-12-17; NOT approved, author to confirm)
+Details in `editorial/arc-plan-ch02-10.md` and each chapter's `draft-v1-notes.md`.
+
+| Item | Fact | Status | Source |
+|---|---|---|---|
+| Timeline | Late August. Day 1 Ch. 1 · Day 4 Ch. 2 · Day 5 Ch. 3 · Day 6 Ch. 4 · Day 9 Ch. 5 · Day 12 Ch. 6 · Day 12–13 Ch. 7 · Day 13 Ch. 8 · Day 13–14 Ch. 9 · Day 14 Ch. 10 | proposed | arc plan |
+| Adit 3 / Kitchen / Bell | Soviet adit behind a blue keypad door: steel arches and Deka mesh, drainage channel on the left. The Kitchen is a dry chamber with a crushed-stone floor, a Soviet stove and a sump. The Bell is an air pocket about 100 m in, with the relay, an emergency cache and a hydrophone | proposed | Ch. 2, 4, 6 |
+| Data path | Lampshells are untethered. They talk to the Bell relay, which is wired to the Kitchen by the telephone pair | proposed | Ch. 2, 4 (review fixes) |
+| Field phones | Green Soviet crank sets: Kitchen–Bell, Kitchen–surface (up-adit post), and a line to the gauge house. A dozen more were found behind the station boiler (Ch. 10) | proposed | Ch. 6, 8, 10 |
+| Invented cast | Dilyara "Dilya" Sabitova (Ben's deputy, Ufa, Bashkir); Pasha Grekov (operator, trapped in the Bell from Ch. 6); Bortnik (ops director); Gleb Arkadyevich (Novosibirsk geophysicist); Galina (safety officer, Perm); Ilya Sokolov (security, controls the satellite link) | proposed | Ch. 2–8 |
+| Lampshells | Babushka, Tolstoy, Kefir. Babushka and Kefir were lost in the chamber in Ch. 6 (Kefir holding the cut flake); Tolstoy was lost under the narrows slab in Ch. 8 | proposed | Ch. 5–8 |
+| The structure | Pale layered lattice the color of old piano keys, with folds, cells and seams; loose plates on a ledge below a seam. Never named Shulganite in Ch. 2–10 | proposed | Ch. 5 |
+| The hum | Repeats about every 11 minutes (matching Zamir's strips); too low to hear; loudest near the structure | proposed | Ch. 3–5 |
+| The pulse | Felt in the chest; kills many electronics (no rule found); standing grid ripples on the weir pool for about half an hour. Repeats every few hours, smaller; set off early by sonar (Anna: "reflex"). Near-source shape: one shove, then smaller copies | proposed | Ch. 6, 7, 10 |
+| Narrows slab | New slab at the narrows between the Kitchen and the Bell; the gap is about shoebox height | proposed | Ch. 8 |
+| Pasha's clock | The scrubbers cover one person for two days from the morning of Day 13. The Ministry rescue team is three days out (Nurgali bridge pier cracked) | proposed | Ch. 8 |
+| North gallery | Station drainage galleries driven after the 1957 flood, running north to the side valley. Gates N1–N4 (wheel at the mouth plus three inside), closed routinely when the station shut. The side-valley springs have been dry since. A "Seepage" point near the deep passage past the Bell. Plumbing only | proposed | Ch. 9 |
+| The Bathtub | Deka's one-person cave sub (white hull, acrylic bubble), under a tarp in the hangar; rated deeper than anything here. Ben will take it | proposed | Ch. 2, 9 |
+| Plan (Ch. 9–10) | GATES — Zamir. NUMBERS — Anna. BATHTUB — Ben. The emitter is Maya's calibration underwater loudspeaker with Dilya's trigger box, keyed to the hum's rise. Mission control is in the gauge house. Ch. 10 ends with "Zamir. Go." | proposed | Ch. 9–10 |
+| Zamir | Lives in Nurgali (larch table made by his grandfather). Has his father's gray survey volumes. Hand-wound watch. Drives a Niva | proposed | Ch. 3, 6, 9 |
