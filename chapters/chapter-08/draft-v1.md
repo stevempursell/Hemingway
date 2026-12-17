@@ -66,7 +66,7 @@ The line in his left hand jerks three times.
 
 He doesn't argue. He gets his shoulder out and his head out and his cylinder back on, by feel, in the dark, with the water starting to slide him backward, and he follows the line home hand over hand while the water slides back out around him. When his head comes up into the light of the Kitchen, Dilya has both hands on the line and her teeth set, and the handset on the table is still talking, Maya's voice, fast and high: *it's climbing, it's climbing, get him out*.
 
-They're at the top of the slope by the tables, with Ben still in his suit and his mask pushed up onto his forehead, when the pulse comes. He feels it in his chest, a long hard shove like a door slamming in a house, and the brown pool jumps and comes up over the lip in a slow wave and runs across the floor to their boots, and up the tunnel behind them stones go on falling for a while.
+They're at the top of the slope by the tables, with Ben still in his suit and his mask pushed up onto his forehead, when the pulse comes. He feels it in his chest, a long hard shove, and the brown pool jumps and comes up over the lip in a slow wave and runs across the floor to their boots, and up the tunnel behind them stones go on falling for a while.
 
 When it's quiet again, Ben sits down on the bench by the stove. He finds he's still holding the guideline.
 
