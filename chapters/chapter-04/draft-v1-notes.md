@@ -26,3 +26,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R5** Cut "He's been drinking it for months." (restraint: reads as a plant for the unstated healing).
 - **R6** Orphan "those houses" changed to "the villages down the valley"; cut "in three days" and "yesterday evening" (timeline).
 - **R7** Strip account simplified; cut "The notebook she keeps on her."
+- **R8** Break the Ch. 2 limestone-film repeat; cut "keeps thinking that" and "as other people might hum".
