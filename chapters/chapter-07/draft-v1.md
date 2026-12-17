@@ -136,7 +136,7 @@ The third pulse comes before the hour is out. It's bigger than the second, thoug
 
 When the noise has gone out of the water, she looks at the times she has written in her notebook, and at the gap between the second pulse and the third, and does the sum, and does it again. It's not a long sum.
 
-Maya comes back in the dark and stands in the doorway beside Zamir, breathing hard. "They're out," she says. "They were out of the water. They felt it in the Kitchen and they're all right. Ben says thank you." She sits down on the floor where she is. "It was early. It wasn't due. It was hours early."
+Maya comes back in the dark and stands in the doorway beside Zamir, breathing hard. "They're all right," she says. "They were out of the water when it came. Pasha's all right, he was up on the shelf. Ben says thank you." She sits down on the floor where she is. "It was early. It wasn't due. It was hours early."
 
 "It was forty minutes after Ben's sonar," Anna says.
 
