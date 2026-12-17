@@ -148,7 +148,7 @@ Ben picks up the field phone, the one with the crank.
 
 "Pasha," he says.
 
-"I heard." The small voice is steady. "It's okay, boss. He tried." A pause. "He was always the brave one. I said."
+"I heard," Pasha says. "It's okay, boss. He tried." A pause. "He was always the brave one. I said."
 
 ***
 
