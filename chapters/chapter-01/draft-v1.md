@@ -2,11 +2,11 @@
 
 Anna awakes thinking, as she almost always is, about water. Her mouth is dry as chalk and her tongue feels too large for it, and some animal part of her brain is already reaching for a glass that isn't there.
 
-She surfaces slowly. The room resolves around her in pieces: a low ceiling of dark timber, a narrow window with the curtain not quite closed, a wedge of grey morning light lying across a quilt she doesn't recognize. For a moment she doesn't know where she is, only that she traveled a long way to get here and that her body has not forgiven her for it yet. Then it comes back to her that she is in the Yulaevs' guest room, in a village in Bashkortostan.
+She surfaces slowly. The room resolves around her in pieces: a low ceiling of dark timber, a narrow window with the curtain not quite closed, a wedge of gray morning light lying across a quilt she doesn't recognize. For a moment she doesn't know where she is, only that she traveled a long way to get here and that her body has not forgiven her for it yet. Then it comes back to her that she is in the Yulaevs' guest room, in a village in Bashkortostan.
 
 She sits up carefully, the way you do in an unfamiliar bed, testing the give of the mattress before committing her weight to it. Somewhere below her, through floorboards that don't quite meet the walls, she can hear the low domestic clatter of a kitchen already awake — a pan set down, water running, a child's voice asking something in Bashkir that gets answered in the same language, too fast for her to follow.
 
-She finds a glass on the nightstand she hadn't noticed in the dark last night. Someone left it for her. The water in it is room temperature, a little flat, and she drinks all of it anyway, in three long swallows, before she lets herself think about anything else.
+She finds a glass on the nightstand she didn't notice in the dark last night. Someone left it for her. The water in it is room temperature, a little flat, and she drinks all of it anyway, in three long swallows, before she lets herself think about anything else.
 
 Only then does she reach for the notebook, which is on the nightstand too, where she put it before sleep, out of habit more than intention — she does this everywhere, hotel rooms, layovers, the back of trucks. It's small and black, its cover softened with age and handling, and it is Lev Antonov's, not hers. She has never quite let herself think of it as hers, even six years on, even though no one else would know what to do with it and no one else has asked for it back.
 
@@ -92,7 +92,7 @@ Anna is on her way out with her map and her warm badge when a young man with a t
 
 The office beyond it is small and very tidy, and the woman behind the desk stands up when Anna comes in. That surprises her, slightly. Most people who have offices like this one don't stand up.
 
-"Dr. Morozova. Thank you. Eva Reinhardt. Sit, please." She has a low voice and a faint accent Anna can't place, something northern European worn smooth by years of airports. She is perhaps fifty, gray-blonde, dressed for the field in clothes that have never been near a field. Her handshake is brief and dry. "I hope the Yulaevs fed you."
+"Dr. Morozova. Thank you. Eva Reinhardt. Sit, please." She has a low voice and a faint accent Anna can't quite place, German or near it, worn smooth by years of airports. She is perhaps fifty, gray-blonde, dressed for the field in clothes that have never been near a field. Her handshake is brief and dry. "I hope the Yulaevs fed you."
 
 "Extremely."
 
