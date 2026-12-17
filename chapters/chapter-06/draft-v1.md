@@ -152,7 +152,7 @@ Somewhere up the adit, far off in the dark behind them, there's a sound like a d
 
 "We have to go up," Zamir says. He gets to his feet, slowly, using the table. His knees are shaking, and he lets them. "Now, while we can. Ben. The water will come again."
 
-Ben looks at him. In the lamplight his face is white and very young. He doesn't ask how Zamir knows.
+Ben looks at him. In the lamplight his face is white and very young.
 
 "I have to tell Pasha," Ben says.
 
