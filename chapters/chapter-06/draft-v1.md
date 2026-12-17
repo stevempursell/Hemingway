@@ -6,7 +6,7 @@ Zamir says that he has, a little.
 
 The adit goes into the hillside behind the station on a gentle slope, high enough for a man to walk upright and wide enough for a small cart, and for the first fifty meters Deka has made it into a corridor, with lamps along the ceiling and rubber matting down the middle so nobody slips. Then the matting runs out and the tunnel turns into what it always was. Zamir walks into it slowly, letting the young people from Ben's crew go past him with their crates and their coffee flasks. He doesn't hurry in tunnels. He was taught not to by men who had all been in one when it came down.
 
-It's good work, this. Whoever drove it knew what they were doing and had time to do it properly, which in his father's day was not always the case. The walls are bare limestone where the rock was sound, and lined where it wasn't, with old timber sets gone black and furred with white mold, and here and there with poured concrete, and the joins between them are honest. The drainage channel along the left side still runs. Water comes out of the rock everywhere, and all of it finds the channel and goes away down the slope toward the river under the mountain, as somebody fifty years ago decided it should.
+It's good work, this. Whoever drove it knew what they were doing and had time to do it properly, which in his father's day was not always the case. The walls are bare limestone where the rock was sound, and lined where it wasn't, with old steel arches gone brown with rust, and here and there with poured concrete, and the joins between them are honest. The drainage channel along the left side still runs. Water comes out of the rock everywhere, and all of it finds the channel and goes away down the slope toward the river under the mountain, as somebody fifty years ago decided it should.
 
 The sound reaches him before the light does: voices, a radio playing quietly, the hollow knock of somebody putting a crate down on stone. Then the tunnel opens out, and he steps into the Kitchen.
 
@@ -126,7 +126,7 @@ Every screen in the Kitchen goes dark, and the lights go a moment after, the wor
 
 Then it stops, and in the dark someone is breathing raggedly. Water is moving, a lot of water, a sound like a bath being emptied into a tin tub. His helmet lamp has gone out. He takes it off and shakes it and slaps it, and it comes on, and so does another lamp across the chamber, Dilya's, he thinks, and in the two beams of light the Kitchen swims back into existence.
 
-The black pool is coming up over its edge, the whole level of it rising steadily, slopping over the lip and spreading across the floor toward the tables in a thin sheet that runs between the taped cables and soaks the rubber matting, and from somewhere under it there's a deep, rushing, sucking noise he can feel in his feet. The empty cradles are under water. Tolstoy's stands a little higher, and the water reaches it and swirls around its legs and doesn't quite get to the hull.
+The black pool is coming up over its edge, the whole level of it rising steadily, slopping over the lip and spreading across the floor toward the tables in a thin sheet that runs between the taped cables and darkens the crushed stone, and from somewhere under it there's a deep, rushing, sucking noise he can feel in his feet. The empty cradles are under water. Tolstoy's stands a little higher, and the water reaches it and swirls around its legs and doesn't quite get to the hull.
 
 "Pasha," Ben says. He's on his feet with his hands out in front of him in the dark, going toward the end of the table where the phone was. "Pasha. Where's the phone. Somebody give me some light."
 
@@ -174,9 +174,9 @@ The tunnel going up is the same tunnel that came down, and it isn't. The string 
 
 They find the fall about two-thirds of the way up.
 
-A stretch of the old black timber has come down, and Deka's yellow props with it, and the roof behind them, and the tunnel is half full of broken limestone in a long slope that goes up nearly to the crown. There's a gap at the top, under the rock, where the air is coming through. Zamir climbs up to it on his hands and knees and puts his lamp into it and sees that the gap goes through, and that on the other side the tunnel goes on, whole, toward a pale gray light that can only be the day.
+A stretch of the old arches has come down, and Deka's mesh with it, and the roof behind them, and the tunnel is half full of broken limestone in a long slope that goes up nearly to the crown. There's a gap at the top, under the rock, where the air is coming through. Zamir climbs up to it on his hands and knees and puts his lamp into it and sees that the gap goes through, and that on the other side the tunnel goes on, whole, toward a pale gray light that can only be the day.
 
-"It's open," he says, back down the slope. "One at a time. Don't touch the props, any of them, even if they look fine. Don't hurry."
+"It's open," he says, back down the slope. "One at a time. Don't touch the arches, any of them, even if they look fine. Don't hurry."
 
 They come up one at a time. He takes each of them by the wrist at the top of the slope and helps them over, a young man from Ben's crew he doesn't know, and another, and a girl in a wetsuit with her teeth chattering. Maya comes up with the laptop held out in front of her in both hands, and he takes it from her while she climbs and gives it back on the other side, and she says *thank you* very formally, as if they'd met at a conference.
 
