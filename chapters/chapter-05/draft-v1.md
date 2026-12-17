@@ -50,9 +50,7 @@ Even from across the table he can hear the headphones buzz. The hum is coming th
 
 "It's that," Maya says. "It's coming from that." She puts the headphones down on the table and points at the screen with her whole hand, at the pale folded wall and its cells and its seams. "Look at the shape. All those cavities. All those faces at angles. It's a resonator. The whole thing. Whatever else it is, it's a resonator."
 
-Ben looks at the wall, and at the clean ruled lines on the sonar beside it, and for a second he's back on the steel deck in the North Atlantic, in the wind, looking at a fracture that the people in charge were about to decide had happened somewhere else. He remembers the tarp. He remembers exactly what it sounded like, snapping in the wind as they lashed it down.
-
-Nobody is going to put a tarp over this.
+Ben looks at the wall, and at the clean ruled lines on the sonar beside it, and for a second he's back on the steel deck in the North Atlantic, in the wind, looking at a fracture that the people in charge were about to decide had happened somewhere else. He remembers the tarp, and exactly what it sounded like, snapping in the wind as they lashed it down. Nobody is going to put a tarp over this.
 
 He looks along the table for someone to share it with and finds Anna Morozova standing behind Dilya's chair. She hasn't sat down since the sonar went black. She isn't looking at the camera feed. She's looking at the little laptop with her own number on it, the one line crawling across its grid, and Ben follows her eyes and sees that the line has gone almost to the bottom of the screen and flattened there, like a hand pressed flat on a table.
 
