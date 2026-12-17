@@ -28,7 +28,7 @@ Anna looks at Dilya. Dilya has gone very still, as she does when she's thinking 
 
 Dilya looks at her for a moment and nods. "No phone," she says. "While we're listening, he can't talk to us, and we can't talk to him."
 
-They go down together, the three of them, in borrowed hard hats and lamps. The new falls in the adit have been cleared enough to walk through, crouching, and somebody has hung a string of battery lanterns along the worst of it like a garden party. In the Kitchen the brown pool is breathing as it was yesterday, slowly, up and down the tape measure screwed to the rock, and a boy from Ben's crew is sitting on a crate beside it with the clipboard on his knee. Ben is at the far end of the chamber with his sleeves rolled up, among a great many cases, and lifts a hand to them without coming over.
+They go down together, the three of them, in borrowed hard hats and lamps. The new falls in the adit have been cleared enough to walk through, crouching, and somebody has hung a string of battery lanterns along the worst of it like a garden party. In the Kitchen the brown pool is rising and falling as it was yesterday, slowly, up and down the tape measure screwed to the rock, and a boy from Ben's crew is sitting on a crate beside it with the clipboard on his knee. Ben is at the far end of the chamber with his sleeves rolled up, among a great many cases, and lifts a hand to them without coming over.
 
 Maya talks to Pasha, and Anna stands beside her and listens to the small voice in the receiver. It stops to breathe in the middle of sentences. Maya, who has been talking to it for two days, closes her eyes for a moment the first time it happens.
 

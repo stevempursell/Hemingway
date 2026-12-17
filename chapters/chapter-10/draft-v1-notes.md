@@ -50,4 +50,5 @@
 - **Bechdel:** Anna–Maya, Anna–Leena, Anna–Dilya. Strong.
 
 ## In-place edits
-(none yet)
+Self-applied, 2026-12-17 (knock-ons from the Ch. 5–7 review). One commit per fix.
+- **E1** "the brown pool is breathing" changed to "rising and falling" (anthropomorphic drift).
