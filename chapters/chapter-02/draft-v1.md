@@ -38,7 +38,7 @@ When Pasha does, the ghost moves with it and turns up behind the near wall inste
 
 Dilya has come down to look, her laptop under her arm. "It's hearing itself twice," she says.
 
-"It's hearing itself twice." Sonar is only shouting and listening for the echo, and in a concrete box with square corners the shout comes back off two walls at once, a little late, and a machine that isn't told to expect that will draw a wall where the late echo seems to come from. On a ship you'd call it multipath and file it under nuisance. In a cave, where the walls go every direction at once and nobody has drawn a map, it's the difference between a machine that knows where it is and one that drives itself into a crack and stays there. "The filter's set for open water. It's still thinking like an ocean boat. Dilya, can you—"
+Sonar is only shouting and listening for the echo, and in a concrete box with square corners the shout comes back off two walls at once, a little late, and a machine that isn't told to expect that will draw a wall where the late echo seems to come from. On a ship you'd call it multipath and file it under nuisance. In a cave, where the walls go every direction at once and nobody has drawn a map, it's the difference between a machine that knows where it is and one that drives itself into a crack and stays there. "The filter's set for open water. It's still thinking like an ocean boat. Dilya, can you—"
 
 "Already am." She's sitting on the lip of the tank with the laptop open on her knees.
 
