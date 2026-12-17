@@ -88,7 +88,7 @@ Sokolov goes first. He speaks in short, complete sentences, like a man reading f
 
 "How long does Grekov have?" Eva asks Ben.
 
-Ben has done the sum many times since dawn. "The cache is set up for one person for two days. Air's the problem, not food. There's a scrubber, canisters, they pull the carbon dioxide out of the air in the Bell. He's on his second canister. He's got headaches already. Two days. Maybe a bit more if he lies still and doesn't talk, and he's going to talk."
+Ben has done the sum many times since dawn. "Air's the problem, not food. There's a scrubber, canisters, they pull the carbon dioxide out of the air in the Bell. He's on his second canister. He's got headaches already. Two days. Maybe a bit more if he lies still and doesn't talk, and he's going to talk."
 
 "So we're a day short," Dilya says.
 
@@ -170,7 +170,7 @@ Zamir doesn't pull up a crate. He stands and turns the sheets toward himself wit
 
 Zamir nods without looking up. He's on the third sheet.
 
-"We tried everything we've got," Ben says. "You know that. I went in. Tolstoy went in. There's a team coming from Moscow, and they're three days out, and he's got two." He hears his own voice and doesn't like it. "I keep thinking there's something I haven't thought of. Some piece of kit. Something on the shelf in the back. There isn't. I've been through the shelf."
+"We tried everything we've got," Ben says. "You know that. I went in. Tolstoy went in. There's a team coming, and it gets here a day after his air runs out." He hears his own voice and doesn't like it. "I keep thinking there's something I haven't thought of. Some piece of kit. Something on the shelf in the back. There isn't. I've been through the shelf."
 
 "Here," Zamir says.
 
