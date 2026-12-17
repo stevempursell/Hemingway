@@ -30,7 +30,7 @@ Dilya looks at her for a moment and nods. "No phone," she says. "While we're lis
 
 They go down together, the three of them, in borrowed hard hats and lamps. The new falls in the adit have been cleared enough to walk through, crouching, and somebody has hung a string of battery lanterns along the worst of it like a garden party. In the Kitchen the brown pool is rising and falling as it was yesterday, slowly, up and down the tape measure screwed to the rock, and a boy from Ben's crew is sitting on a crate beside it with the clipboard on his knee. Ben is at the far end of the chamber with his sleeves rolled up, among a great many cases, and lifts a hand to them without coming over.
 
-Maya talks to Pasha, and Anna stands beside her and listens to the small voice in the receiver. It stops to breathe in the middle of sentences. Maya, who has been talking to it for two days, closes her eyes for a moment the first time it happens.
+Maya talks to Pasha, and Anna stands beside her and listens to the small voice in the receiver. It stops to breathe in the middle of sentences. Maya closes her eyes for a moment the first time it happens.
 
 "The relay box," Maya says. "On the shelf, by the cache. The big gray one."
 
@@ -146,11 +146,11 @@ She has brought soup in two enamel mugs, and bread, and a little dish of salt, a
 
 "I'm sorry."
 
-"Don't be. It's very ordinary, losing cells. You lose a dish, you start another." She takes the empty mug. "I wanted to tell you something ordinary. Everything today is so extraordinary. I thought you might like one ordinary thing."
+"Don't be. It's very ordinary, losing cells. You lose a dish, you start another." She takes the empty mug. "There. That's my news, and it's ordinary. I thought you might like some."
 
-Anna laughs, and it hurts her throat. "Thank you. I would."
+Anna laughs, and it hurts her throat. "Thank you."
 
-"Then that's my ordinary thing. Eat the bread."
+"Eat the bread."
 
 By early evening the light outside the gauge-house door has gone gold and long, and Anna has a column of numbers. It's the pulse turned upside down, as well as she can make it, written out in her own small square figures on two sheets of paper, with the timing worked out beside it in a second column, and a note at the bottom in capitals for Dilya: *START HERE. NOT BEFORE.* She has checked it more times than is useful.
 
@@ -160,7 +160,7 @@ Dilya comes up from the hangar to collect it. She has been building the emitter 
 
 "I don't know," Anna says. "Nobody's ever done it. If it's in the right place, and it starts at the right time, I think it'll take most of it away. Near itself, at least. I can't tell you how near."
 
-Dilya nods, once, as if that's the answer she expected and the one she'd have given herself. Then she goes.
+Dilya nods, once, and goes.
 
 Eva comes at dusk and doesn't come in. She stands in the doorway of the gauge house with the last of the light behind her, in her coat, and looks at the three telephones on their plank, and the papers, and Maya on her stool with her headphones on, and Anna at the shelf.
 
