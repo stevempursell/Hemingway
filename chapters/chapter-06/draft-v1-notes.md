@@ -62,3 +62,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R4** Phone lines: Ben calls Eva on the up-adit set and clips the Bell wire to it before leaving (Pasha stays connected to the surface).
 - **R5** Repeated images and a corrective pair.
 - **R6** Cut "He doesn't ask how Zamir knows." (implies foreknowledge).
+- **R7** Cut the justification for how Zamir knows the time.

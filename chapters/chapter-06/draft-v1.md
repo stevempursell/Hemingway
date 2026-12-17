@@ -218,6 +218,6 @@ The pool is moving wrong. Its surface ought to be smooth, sliding toward the lip
 
 "It came up from underneath," Anna says, without looking round. "All at once. The whole surface stood up in lines. It was like that for most of half an hour." She looks down at her meter. "I didn't write down when it started. Everything went off. I didn't have the time."
 
-He takes his wrist out of his sleeve. His father's watch, the one with the yellowed face that he has wound by hand every morning for thirty years, is going, as it always is. He knows when Maya said *go*, because he looked, out of the habit of a lifetime, and he knows how long it was after that.
+He takes his wrist out of his sleeve. His father's watch, the one with the yellowed face that he winds every morning, is still going. He knows when Maya said *go*, and how long it was after that.
 
 He tells her. She gets a pencil out of her jacket and the green notebook he has seen her with, and writes the time down, and underlines it, and then stands holding the notebook open in both hands and looking at the water as if she expected it to do it again.
