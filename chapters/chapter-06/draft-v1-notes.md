@@ -63,3 +63,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R5** Repeated images and a corrective pair.
 - **R6** Cut "He doesn't ask how Zamir knows." (implies foreknowledge).
 - **R7** Cut the justification for how Zamir knows the time.
+- **R8** Dogs (geography) and a simile.
