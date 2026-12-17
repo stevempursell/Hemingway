@@ -62,7 +62,7 @@ When he takes the headphones off, Maya is watching him. Whatever she sees in his
 
 ***
 
-The chamber, when the machines reach it, is exactly as it was on Ben's footage. Babushka goes out from the passage mouth first and turns her lights up, and the pale wall comes out of the dark in front of her the color of old teeth, fold on fold, the seams running through it like lines on a palm. Kefir follows her out, smaller, with the steel arm folded under his chin.
+The chamber, when the machines reach it, is exactly as it was on Ben's footage. Babushka goes out from the passage mouth first and turns her lights up, and the pale wall comes out of the dark in front of her fold on fold, seamed as it was on the footage. Kefir follows her out, smaller, with the steel arm folded under his chin.
 
 "Holding," Dilya says. "Both holding."
 
@@ -84,7 +84,7 @@ Dilya has the controls of the arm, a box with two small joysticks that she holds
 
 "I see it."
 
-The fingers close on the edge of a flake about the size of a saucer. Dilya lifts. The flake lifts, and then stops, and Kefir dips a little in the water as the arm takes the weight it didn't expect.
+The fingers close on the edge of a flake about the size of a saucer. Dilya lifts, and the flake comes up with the grab and then stops, and Kefir dips a little in the water as the arm takes the weight it didn't expect.
 
 "It's not loose," Dilya says. "It's still on. At the back. Look."
 
@@ -168,9 +168,9 @@ Ben puts the receiver back to his ear. He tells Pasha that they're going up to g
 
 Only two of the lamps in the Kitchen work, and Zamir puts himself at the front with one of them because nobody else seems about to. Ben is the last to leave. He comes up the slope behind the others with the other lamp, walking backward at first, still looking at the green case on the table, until Dilya takes him by the sleeve.
 
-Maya walks in front of Ben with her laptop under her arm, closed, held against her side as you'd carry a cat out of a burning house. Its screen died with all the others. She hasn't let go of it.
+Maya walks in front of Ben with her laptop under her arm, closed, held tight against her side. Its screen died with all the others. She hasn't let go of it.
 
-The tunnel going up is the same tunnel that came down, and it isn't. The string of lights along the ceiling is dark. The drainage channel on the left is running fast and loud and muddy, much fuller than it was this morning, and the air is thick with dust that hangs in the lamp beam and doesn't settle. Zamir walks slowly, as he was taught, with his free hand up, and every so often he stops and stands still, and the others stop behind him, and he listens. Rock talks before it moves. It ticks and creaks and lets fall a little grit, like a house at night, and you learn to know the difference between the ordinary noises and the others. Most of what he hears is ordinary, and he's grateful.
+The string of lights along the ceiling is dark. The drainage channel on the left is running fast and loud and muddy, much fuller than it was this morning, and the air is thick with dust that hangs in the lamp beam and doesn't settle. Zamir walks slowly, as he was taught, with his free hand up, and every so often he stops and stands still, and the others stop behind him, and he listens. Rock talks before it moves. It ticks and creaks and lets fall a little grit, like a house at night, and you learn to know the difference between the ordinary noises and the others. Most of what he hears is ordinary, and he's grateful.
 
 They find the fall about two-thirds of the way up.
 
