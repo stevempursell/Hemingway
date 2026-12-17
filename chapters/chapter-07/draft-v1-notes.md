@@ -49,3 +49,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R2** Anna no longer explains resonance to an acoustic physicist.
 - **R3** Cut the justification for how she measured the squares.
 - **R4** Pasha is accounted for after the third pulse.
+- **R5** Continuity: Sokolov standing; Kitchen geography; Gleb "went"; no plane.

@@ -48,7 +48,7 @@ For a while neither of them says anything. Somebody across the hangar drops a wr
 
 The man from Novosibirsk finds them a little after five. He has his jacket over his arm and a sheaf of folded paper, and he stands at the end of the workbench like a man who isn't sure he's welcome, which Anna doesn't remember him ever doing before.
 
-"I thought you might like this," he says, and puts the paper down between them. "It's from our station at the farm. The one past Nurgali, on the other side of the ridge. All the stations in the valley are dead, every one, but that one's six kilometers out and it's fine. I drove out and read it off by hand." He unfolds it. It's a long strip of printout, a trace, and near the right-hand end, among the ordinary small fuzz, there's a short, sharp burst, a cluster of tall spikes, and then a long tail of smaller ones dying away. "That's yours. It came through the ground out there. Smaller, and a little later. And then it rang for a long while afterward. Longer than I'd expect from anything I know."
+"I thought you might like this," he says, and puts the paper down between them. "It's from our station at the farm. The one past Nurgali, on the other side of the ridge. All the stations in the valley are dead, every one, but that one's six kilometers out and it's fine. I went out and read it off by hand." He unfolds it. It's a long strip of printout, a trace, and near the right-hand end, among the ordinary small fuzz, there's a short, sharp burst, a cluster of tall spikes, and then a long tail of smaller ones dying away. "That's yours. It came through the ground out there. Smaller, and a little later. And then it rang for a long while afterward. Longer than I'd expect from anything I know."
 
 "Thank you," Anna says. "I'm sorry. You told me your name in the car, the first day, and I've forgotten it."
 
@@ -60,7 +60,7 @@ When he's gone, Anna goes to find the satellite terminal.
 
 It's in a small room at the back of the hangar that she has never been into, behind a door with a keypad, and the door is open, and inside a man in a gray fleece and rimless glasses is sitting at a desk with a pencil, writing in a ledger. The terminal is on the desk beside him, a white dish on a tripod outside the window and a box on the desk with a single green light. It's the only green light she has seen all afternoon that wasn't on a generator.
 
-"Dr. Morozova." He stands up when she comes in, which nobody at Deka has done before. "Ilya Sokolov. I don't think we've met. What can I do for you?"
+"Dr. Morozova." He stands up when she comes in. "Ilya Sokolov. I don't think we've met. What can I do for you?"
 
 She tells him. She has data, a recording and a strip and her own measurements, and she would like to send a copy of it all to her institute in Minsk, tonight, so that it exists somewhere other than here.
 
@@ -118,7 +118,7 @@ Near midnight the field telephone on the post by the adit gives its double ring,
 
 "Maybe." Maya sits down with the laptop. "It's loud, close up. Out here, through all this?" She shrugs. "Maybe."
 
-She does. Ten minutes later, among the river's noise and under it, a line of tiny bright ticks begins to march across the screen, very faint, very regular, one every second or so, like a clock in another room. Ben's sonar, sweeping the black water in the Kitchen, far away up the valley and down inside the hill. It goes on for a few minutes and stops.
+She does. Ten minutes later, among the river's noise and under it, a line of tiny bright ticks begins to march across the screen, very faint, very regular, one every second or so, like a clock in another room. Ben's sonar, sweeping the black water in the Kitchen, deep inside the hill. It goes on for a few minutes and stops.
 
 For a while nothing happens, and Maya lets out her breath. Then the hum changes.
 
@@ -158,7 +158,7 @@ The generator is running again; she can hear it behind her up the hill, and some
 
 She thinks about the squares. Two sets of ripples crossing each other, and the current going through underneath without disturbing them. When she was a student she spent most of a winter in a basement lab making waves in a long glass tank, for a professor who wanted to know how they behaved when they met. Waves meeting is the oldest trick in the book. Where a high part meets a high part you get a higher one. Where a high part meets a low part, they cancel, and the water goes flat, as if neither of them had been there at all.
 
-People pay a great deal of money for that. There are headphones on the plane from Moscow that do it: a little microphone listens to the engine noise, and the headphones play back the exact opposite of it, high where it's low and low where it's high, and the two cancel in your ear, and the roar mostly goes away. It only works if you know the noise very well. If you get the opposite even a little bit wrong, you don't make silence. You make more noise.
+People pay a great deal of money for that. There are headphones that do it: a little microphone listens to the engine noise, and the headphones play back the exact opposite of it, high where it's low and low where it's high, and the two cancel in your ear, and the roar mostly goes away. It only works if you know the noise very well. If you get the opposite even a little bit wrong, you don't make silence. You make more noise.
 
 The pulse is a wave. She has its shape now, or most of it, three times over, in Maya's recordings and in Gleb's strip and in the size of a ripple on a pool. If you knew it well enough, you could make its opposite. You could meet it with its mirror image and flatten it out.
 
