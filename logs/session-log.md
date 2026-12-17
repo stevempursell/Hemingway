@@ -88,3 +88,7 @@
 - Independent reviews of Ch. 2–4 and Ch. 5–7: all fixes applied in place, 49 commits.
   - Notable fixes: the data path (relay plus wire), the hydrophone continuity, a cut "Pasha's been drinking it for months" (healing plant), "it answered" changed to "it went off", the adit (steel arches and mesh), the phone lines, a vengeance hint removed from the legend, and the survey-mark paragraph cut (near O3).
 - Ch. 8–10 independent review launched (see below).
+- Ch. 8–10 independent review done. All fixes applied in place (25 commits including one Ch. 6 knock-on).
+  - Notable fixes: the tape-measure logic, Pasha's air clock, the springs hydrology (the galleries took the springs' water), the remaining O3 hints removed, the sub's route left uncommitted, the listening-rig wiring, and the Ch. 9 to Ch. 10 timeline.
+  - Final counts (draft-v1): Ch. 1 4,108; Ch. 2 3,725; Ch. 3 3,386; Ch. 4 3,612; Ch. 5 3,431; Ch. 6 4,434; Ch. 7 3,702; Ch. 8 3,974; Ch. 9 3,650; Ch. 10 3,192. Total 37,214.
+- Open for the author: Ch. 1 approval (AL3, AL4, item 10); story questions O6–O9 for Ch. 11+.
