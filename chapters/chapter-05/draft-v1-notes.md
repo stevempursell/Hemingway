@@ -20,4 +20,5 @@ The third deep run goes past the Day 6 turnaround. Sonar returns clean ruled lin
 - **Bechdel:** Eva and Anna argue about whether to take a sample. Dilya questions Ben's plan.
 
 ## In-place edits
-(none yet)
+From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
+- **R1** Cut "nobody has written to it since" (contradicts Ben's Ch. 3 promise and Eva's order).
