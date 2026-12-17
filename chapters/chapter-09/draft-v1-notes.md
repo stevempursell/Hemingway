@@ -49,3 +49,4 @@
 
 ## In-place edits
 (none yet)
+- **E1** Cut "He's always been grateful for that." (reads as a hint toward open decision O3).

@@ -6,7 +6,7 @@ Ben's tape sheets are at one end, squared into a pile, with a river stone on the
 
 His own maps are on the ironing board. Under them, in two stacks on the floor, are his father's books.
 
-He hasn't opened the books in some years. They're the survey volumes his father brought home from the station when it closed, in gray card covers with the corners worn round, a whole shelf of them, which he was not supposed to bring home and did, and kept in the flat in Ufa and then in this house, and never once discussed. When his father died Zamir read them all, one long winter, and learned a great deal about where the station's engineers had driven their tunnels and how much concrete they'd poured, and nothing at all about anything else. They are very dull books. He's always been grateful for that.
+He hasn't opened the books in some years. They're the survey volumes his father brought home from the station when it closed, in gray card covers with the corners worn round, a whole shelf of them, which he was not supposed to bring home and did, and kept in the flat in Ufa and then in this house, and never once discussed. When his father died Zamir read them all, one long winter, and learned a great deal about where the station's engineers had driven their tunnels and how much concrete they'd poured, and nothing at all about anything else. They are very dull books.
 
 He has found the one he wants. It's open on the larch board in front of him, held flat with the teapot, at a folded plan that opens out to the size of a tablecloth.
 
