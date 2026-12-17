@@ -24,7 +24,7 @@ The boy says something to his mother in Bashkir. His mother answers without turn
 
 "He asks if you are the water lady," the woman says.
 
-Anna considers this. Last night, climbing out of the Deka van in the rain with her bags, she said very little to anyone, and nothing at all about her work. Someone at the station must have told them who was coming.
+Anna considers this.
 
 "I suppose I am," she says.
 
@@ -187,9 +187,9 @@ Something surfaces, then, that she has spent six years being careful not to thin
 
 She takes her hand out of the river and dries it on her knee.
 
-She could log the readings now. The meter can't send anything, but her phone can, over the station network, with its camera taped over. There's a form for it on the Deka system. Someone showed her where it was this afternoon. She takes the phone out and looks at it, and puts it back.
+She could log the readings now. There's a form for it on the Deka system, and her phone will reach it. She takes the phone out and looks at it, and puts it back.
 
-Instead she finds, in her jacket pocket, the napkin the woman at the Yulaev house wrapped the fried bread in this morning. The bread is long gone, eaten in the pickup somewhere along the valley while the man from Novosibirsk talked about the food. The napkin is soft and translucent with grease. She smooths it on her knee, finds a pencil, and writes the four readings down, small, with the time and the place, the way she was taught to write everything down, the way she would have written it for anyone.
+Instead she finds, in her jacket pocket, the napkin the woman at the Yulaev house wrapped the fried bread in this morning. The napkin is soft and translucent with grease. She smooths it on her knee, finds a pencil, and writes the four readings down, small, with the time and the place, the way she was taught to write everything down, the way she would have written it for anyone.
 
 She looks at it for a long moment. Then she folds it, and folds it again, and crumples it in her fist, and pushes it down into the bottom of her pocket, under the map, where her hand can find it.
 
