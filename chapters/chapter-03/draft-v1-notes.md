@@ -23,3 +23,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R3** Cut "or take what belongs to him" from the legend (forbidden-implications item 6, vengeance).
 - **R4** Cut "Flow-induced noise. Microseisms." from the geophysicist's line.
 - **R5** Tighten the opening (no shared "The X was built" shape with Ch. 2).
+- **R6** Cut the good-dog forecast and "That's the trouble with Ben… He means all of it."

@@ -29,7 +29,7 @@ The meeting is in the old hall on the ground floor of the station, the room wher
 
 He sits under her, near the end of the long table, with his rolled-up paper strips in his lap, and waits through the first half hour.
 
-There's a great deal to get through. Bortnik, the operations director, runs the meeting like a man driving a truck downhill with weak brakes: steadily, and without any wish to stop. They get through power and road repairs, a shipment of wave-two equipment delayed at Chelyabinsk, and a complaint from the district about Deka trucks using the school road. The safety officer reports sprained ankles and a tick bite. Ben Carter reports that the Lampshells are ready for tomorrow, and that there was a problem with one of the thrusters, and that the problem was a hair, and people laugh. Ben has the gift of making a room feel that it's in on something. Zamir watches him do it with pleasure and something like sorrow, the way you might watch a good dog run toward a road.
+There's a great deal to get through. Bortnik, the operations director, runs the meeting like a man driving a truck downhill with weak brakes: steadily, and without any wish to stop. They get through power and road repairs, a shipment of wave-two equipment delayed at Chelyabinsk, and a complaint from the district about Deka trucks using the school road. The safety officer reports sprained ankles and a tick bite. Ben Carter reports that the Lampshells are ready for tomorrow, and that there was a problem with one of the thrusters, and that the problem was a hair, and people laugh. Ben has the gift of making a room feel that it's in on something.
 
 Eva Reinhardt sits halfway down the table with her tablet and says almost nothing. The new hydrologist, Morozova, sits opposite Zamir with a notebook open and a pencil. She has written nothing yet.
 
@@ -68,8 +68,6 @@ The man from Novosibirsk, whose name Zamir has been told twice, has the strip fr
 "Ben," Bortnik says. "Anything that changes tomorrow?"
 
 Ben leans forward. He addresses Zamir directly, which Zamir appreciates. "Zamir, I'll tell you what we've got. Every Lampshell is carrying hydrophones and pressure sensors. If the ground so much as sneezes down there, we'll hear it before you do, with respect, because we'll be sitting on top of it. If it shakes, we back off. We're not drilling. We're not blasting. We're swimming. We're about as gentle a thing as that cave has ever had in it." He smiles. "And I'll send you everything we record. You can have it all. I'd honestly like to know what you make of it."
-
-That's the trouble with Ben, Zamir thinks. He means all of it.
 
 "Dr. Morozova?" Bortnik says, without much hope, already turning a page.
 
