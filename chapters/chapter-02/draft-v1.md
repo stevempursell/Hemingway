@@ -16,7 +16,7 @@ The seal on Tolstoy's port thruster has been weeping since the weekend. It isn't
 
 "Got it," he says, and pulls his arms out. The cold has gone up past his elbows and into the bones, and he sits back on his heels on the concrete and holds his hands in his armpits, the way his grandfather used to after ice fishing in Minnesota, swearing about it in Norwegian he didn't otherwise speak.
 
-That particular cold always takes him somewhere he doesn't want to go. It goes to a steel deck in the North Atlantic, years ago now, and a hull section the size of a house coming up out of black water on the crane wire, dripping, with the seabed still hanging off it in ropes of weed. He and a handful of other men stood in the wind and looked at the fracture in it, which was nowhere near where the inquiry later decided it had been. Then they put a tarp over it. He pulls his hands out of his armpits and wipes them on his trousers.
+The cold takes him to a steel deck in the North Atlantic, years ago now, and a hull section the size of a house coming up out of black water on the crane wire, dripping, with the seabed still hanging off it in ropes of weed. He and a handful of other men stood in the wind and looked at the fracture in it, which was nowhere near where the inquiry later decided it had been. Then they put a tarp over it. He pulls his hands out of his armpits and wipes them on his trousers.
 
 "Kefir's doing it again," Pasha calls.
 
@@ -146,7 +146,7 @@ He's at the go/no-go board with a marker. It's a whiteboard on wheels, covered i
 
 "You're working late," Eva Reinhardt says behind him.
 
-He didn't hear her come in; people usually don't. She moves the way some officers he served under used to move, as if a room were something you entered quietly so as to see it before it saw you. She's in a dark fleece, her hair tied back, a tablet under one arm, and she looks exactly as composed as she does at nine in the morning.
+He didn't hear her come in; people usually don't. She's in a dark fleece, her hair tied back, a tablet under one arm, and she looks exactly as composed as she does at nine in the morning.
 
 "It's not late," Ben says. "It's evening. Late is when Dilya starts throwing things."
 

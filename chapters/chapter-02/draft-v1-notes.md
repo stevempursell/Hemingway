@@ -28,3 +28,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R4** Cut "You'll get your data when we come back up." to fix the data path (pairs with Ch. 4 R1).
 - **R5** Cut Ben repeating Dilya's line before the sonar explanation (l. 41).
 - **R6** Cut the setup pointing at the submarine (l. 145).
+- **R7** "That particular cold always takes him somewhere…" changed to "The cold takes him to a steel deck"; cut the officers simile (l. 149). The grandfather line is kept: it's character, not explanation.
