@@ -57,3 +57,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R2** Headphones plug into the logger (not across the bare pair).
 - **R3** Hydrophone claim corrected (Maya has spares); repeated death list cut.
 - **R4** The clock is present at the go (O6).
+- **R5** Maya is the acoustician; cut Anna's "better than anyone".
