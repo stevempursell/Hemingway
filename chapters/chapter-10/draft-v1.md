@@ -172,7 +172,7 @@ Anna turns to the plank. She cranks the handle of the telephone marked KITCHEN a
 
 "Ben."
 
-"Here." He sounds tired and very calm. "Bathtub's still in the hangar. We start moving it tonight. Dilya's got your numbers. Pasha says hi, he says tell the hydrologist she's got a nice voice." A pause. "We're not ready yet. We're ready for the first part."
+"Here." He sounds tired and very calm. "Bathtub's still in the hangar. We start moving it tonight. Dilya's got your numbers. Pasha says hi, he says tell the hydrologist she's got a nice voice." A pause. "We're not ready yet. We're ready for the first part. He's on his last canister, Anna."
 
 "Thank you. Stay on."
 
