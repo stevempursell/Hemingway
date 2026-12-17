@@ -70,7 +70,7 @@ The driver laughs, the first sound she's heard him make, and swings the pickup i
 
 Intake takes place in a prefab unit by the gate that has been fitted out as a clinic, a post office, and a passport control all at once. There are plastic chairs in rows, a water cooler with no cups, and a laminated poster of the company's values on the wall, which Anna reads twice while she waits because there's nothing else to read. *Responsibility. Clarity. Endurance.* Someone has drawn a small, competent cat in the margin beside *Endurance* in biro.
 
-The woman at the desk takes her photograph against a white sheet and prints her a badge while she watches, still warm. *MOROZOVA A. — SCIENCE (W2)*. Her personal phone is fitted with a sticker over the camera lens. Nobody explains this. She is told she may use the station network, but not to photograph anything beyond the residential units, and that her laptop will be returned to her by the end of the day, once it has been "configured." She signs a form saying she has understood, and another saying she has received her badge.
+The woman at the desk takes her photograph against a white sheet and prints her a badge while she watches, and hands it over still warm. *MOROZOVA A. — SCIENCE (W2)*. Her personal phone is fitted with a sticker over the camera lens. Nobody explains this. She is told she may use the station network, but not to photograph anything beyond the residential units, and that her laptop will be returned to her by the end of the day, once it has been "configured." She signs a form saying she has understood, and another saying she has received her badge.
 
 Then she is handed a map of the station on stiff card. The residential blocks are colored yellow, the laboratories green, the river access points blue. A good third of the map, mostly along the water downstream of the weir and up into a side valley to the north, is hatched over in gray with no legend at all.
 
@@ -90,7 +90,7 @@ They both look pleased with this. The man from Novosibirsk, still blinking from 
 
 Anna is on her way out with her map and her warm badge when a young man with a tablet checks her name against a list and asks whether she would mind waiting, because Ms. Reinhardt would like a word. It is phrased as a question, and Anna answers it as one, but she has already been steered by the elbow toward a door at the end of the unit.
 
-The office behind it is small and very tidy, and the woman behind the desk stands up when Anna comes in. That surprises her, slightly. Most people who have offices like this one don't stand up.
+The office beyond it is small and very tidy, and the woman behind the desk stands up when Anna comes in. That surprises her, slightly. Most people who have offices like this one don't stand up.
 
 "Dr. Morozova. Thank you. Eva Reinhardt. Sit, please." She has a low voice and a faint accent Anna can't place, something northern European worn smooth by years of airports. She is perhaps fifty, gray-blonde, dressed for the field in clothes that have never been near a field. Her handshake is brief and dry. "I hope the Yulaevs fed you."
 
@@ -100,7 +100,7 @@ The office behind it is small and very tidy, and the woman behind the desk stand
 
 She doesn't finish the sentence, and doesn't seem to need to. She turns her own tablet around on the desk so that Anna can see it. On the screen is the station's data pack, the one Anna will be given access to by tonight, Eva says, once IT has finished doing whatever IT does to laptops. She scrolls through it slowly, and Anna watches the pages go by: site maps, sampling schedules, and the wave-one baseline, which tracks temperature, flow, turbidity, and conductivity at a string of monitoring points along the river from the weir down. The graphs are clean and well made by somebody careful.
 
-"You'll know better than me what you're looking at," Eva says. "I read your paper on the Polesie floodplain, by the way. The one about delayed return flow. I didn't understand all of it, but I understood that you had stood in the water for most of a year to write it, and I liked that."
+"You'll know better than me what you're looking at," Eva says. "I read your paper on the Polesia floodplain, by the way. The one about delayed return flow. I didn't understand all of it, but I understood that you had stood in the water for most of a year to write it, and I liked that."
 
 Anna is not good at being complimented by people she has just met, and she has never once been complimented on that particular paper, which almost nobody has cited, and some of those unkindly. She says thank you, and it comes out stiffer than she means.
 
@@ -114,7 +114,7 @@ She has read the summary twice, in Minsk and again on the train, but she hasn't 
 
 "No," Eva agrees. "That's what everyone says."
 
-Anna scrolls on with one finger, the way she would through anyone's data, looking for the part they'd rather she didn't look at. She finds it a few pages in. The monitoring points run in a neat sequence downstream of the weir, numbered, each with its own small graph, and then the numbers skip. Four sites have no graph at all. There are just their numbers and a gray cell where the data should be, the same gray as the hatching on her map.
+Anna scrolls on with one finger, the way she would through anyone's data, looking for the part they'd rather she didn't look at. She finds it a few pages in. The monitoring points run in a neat sequence downstream of the weir, numbered, each with its own small graph, until four of them have no graph at all, only a number and a gray cell where the data should be, the same gray as the hatching on her map.
 
 "These ones," she says.
 
@@ -138,7 +138,7 @@ The safety briefing for wave two is held in the canteen at two o'clock, between 
 
 Anna sits near the end of a table by the window, because she always sits by windows, and because from there she can see the water.
 
-She can also see the gauge house. It squats at the far end of the weir, a concrete box with a corrugated roof, and there is a man standing alone on the walkway beside it, when everyone else at the station, as far as she can tell, is in this room or in the laboratories or asleep. He has a notebook open on the railing and he's looking down at the water going over the lip of the weir, not writing, just looking, the way she looks at water when she's trying to think.
+She can also see the gauge house. It sits at the far end of the weir, a concrete box with a corrugated roof, and there is a man standing alone on the walkway beside it. He has a notebook open on the railing and he's looking down at the water going over the lip of the weir, not writing, just looking, the way she looks at water when she's trying to think.
 
 He is older than most of the people here, heavyset, in a canvas jacket that has been patched at the elbows by someone who knew how to patch. From this distance he could be a forestry worker, or someone's uncle who has come to fix the generator. While she watches, he crouches, reaches down through the railing, and lays his flat palm on the concrete of the weir for a long moment.
 
@@ -160,7 +160,6 @@ On the screen, the man from operations has moved on to ticks. Anna looks back ou
 
 When the briefing ends, and the arrivals spill out into the yard blinking at the sun, he is coming up the path from the river. He passes close by her. For a moment his eyes rest on her badge, then on her face, thoroughly. He nods once, the small nod of a man acknowledging another person on a narrow path, and goes on up toward the old station block.
 
-
 ***
 
 The last van down to the village leaves at seven. Before it, with her laptop still somewhere being configured and her own instruments still sealed in their crates pending some form she hasn't been given yet, Anna goes down to the river with the one thing nobody thought to take from her.
@@ -169,7 +168,7 @@ It's an old handheld meter, the kind with a probe on a coiled cable, and it has 
 
 The map in her pocket has a blue dot for a river access point below the residential units, downstream of the weir, and she follows the path to it through tall grass that soaks her trousers to the knee. The access point turns out to be a gravel bar and a wooden step someone has nailed into the bank. Not far beyond it, a length of red-and-white tape is strung between two stakes and the grass is uncut. On her map, the tape is where the blue stops and the gray begins.
 
-She stands on the step for a while before she does anything. The evening light has gone long and yellow, and the river has changed color with it, from glass to something like weak tea held up to a lamp, gold over the pale stones. It's loud this close, in a cheerful, ordinary way. A wagtail is working the edge of the gravel bar, bobbing, uninterested in her. Out in the current a branch has caught on a stone and is shivering there, and she watches it, and the water folding round it, and the small standing wave it has raised, and it's a long moment before she notices that she is thinking about nothing at all. That almost never happens anymore. She lets it go on a little longer than she should.
+She stands on the step for a while before she does anything. The evening light has gone long and yellow, and the river has changed color with it, from glass to something like weak tea held up to a lamp, gold over the pale stones. It's loud this close, in a cheerful, ordinary way. A wagtail is working the edge of the gravel bar, bobbing, uninterested in her. Out in the current a branch has caught on a stone and is shivering there, and she watches it, and the water folding around it, and the small standing wave it has raised, and it's a long moment before she notices that she is thinking about nothing at all. That almost never happens anymore. She lets it go on a little longer than she should.
 
 As a girl, she used to lie on her stomach on the plank jetties at the edge of the marsh and watch the water under them, which was brown and still and looked like it was going nowhere. And then she'd drop in a leaf and watch it travel off, slow and sure, carried by a current she couldn't see and couldn't feel with her fingers.
 
@@ -181,7 +180,7 @@ Each time it settles on the same number, near enough, and each time it's lower t
 
 She sits back on her heels. In her head, unhelpfully, she can see the graphs in Eva Reinhardt's tablet, all those careful clean lines, and the gray cells where the downstream sites should have been.
 
-She puts her free hand into the river, because there's nothing else to do with it. The cold goes through her fingers to the bone at once, the honest cold of a mountain river, with nothing strange about it to look at or to touch. If she had not had the meter, she would have drunk it.
+She puts her free hand into the river, because there's nothing else to do with it. The cold goes through her fingers to the bone at once, the honest cold of a mountain river, with nothing strange about it to look at or to touch. Without the meter, she would drink it.
 
 Something surfaces, then, that she has spent six years being careful not to think about: a lecture hall in Minsk with a projector whose fan rattled, and an old man at the front with a pointer, saying that the deep water under these mountains did not behave like water left to itself, while from the back of the hall came the sound of a room deciding to laugh.
 
@@ -191,6 +190,6 @@ She could log the readings now. There's a form for it on the Deka system, and he
 
 Instead she finds, in her jacket pocket, the napkin the woman at the Yulaev house wrapped the fried bread in this morning. The napkin is soft and translucent with grease. She smooths it on her knee, finds a pencil, and writes the four readings down, small, with the time and the place, the way she was taught to write everything down, the way she would have written it for anyone.
 
-She looks at it for a long moment. Then she folds it, and folds it again, and crumples it in her fist, and pushes it down into the bottom of her pocket, under the map, where her hand can find it.
+She reads it over once. Then she folds it, and folds it again, and crumples it in her fist, and pushes it down into the bottom of her pocket, under the map, where her hand can find it.
 
 Up at the station, somebody leans on the horn of the seven o'clock van, early, twice.
