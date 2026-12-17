@@ -69,3 +69,22 @@
 - 2026-10-19: author raised the Bechdel test. Ch. 1 plan v2 amended in place: Eva at intake (CH1-13), Antonov touches 3→2 (CH1-14). Lesson recorded; plan-chapter check added.
 - 2026-10-19: Ch. 1 plan approved ("Let's see the draft"). Drafted v1 in 4 scene files, 4,489 words; author text verbatim; editorial review v1 (5 small cuts proposed, none applied).
 - 2026-10-19: author flagged staccato fragment runs as AI-sounding (the example was from his own snippet). Rule plus detector added. Swept Ch. 1 v1 in place (4 commits), author lines included and listed in notes. 4,513 words.
+
+## 2026-12-17 — Session: Ch. 1 revision; Ch. 2–10 drafted
+
+- Checked Drive and Claude history for newer Glubina material. Drive's newest file (2026-07-18) is already in the repo. The F: drive can't be reached from the cloud. The author chose a working branch, `Hemingway-Glubina-Draft` (created, pushed, now the working copy).
+- Author decisions, recorded in canon-decisions as 2026-12-17:
+  - B1: one revision pass on Ch. 1.
+  - B2: Ch. 2–10 drafted straight through.
+  - B3: 2,000–4,000 words per chapter; the beat sheets drive.
+  - T1: present tense for all POVs.
+  - C6: follow the grid.
+  - C5a and C5b: Maya and Leena placement.
+  - C8: plan from the one-line beats.
+  - Z1: Zamir visited the prologue site and keeps it to himself.
+- Ch. 1: pass-2 review fixes plus author lines AL1 and AL2 applied in place. 4,108 words. Not locked; awaiting "approve for Draft".
+- Wrote `editorial/arc-plan-ch02-10.md` (timeline, layout, invented cast, crisis logic, restraint rules).
+- Drafted Ch. 2–10, each with an outline, scene files, an assembled `draft-v1.md` and notes. Pattern checker run on every scene.
+- Independent reviews of Ch. 2–4 and Ch. 5–7: all fixes applied in place, 49 commits.
+  - Notable fixes: the data path (relay plus wire), the hydrophone continuity, a cut "Pasha's been drinking it for months" (healing plant), "it answered" changed to "it went off", the adit (steel arches and mesh), the phone lines, a vengeance hint removed from the legend, and the survey-mark paragraph cut (near O3).
+- Ch. 8–10 independent review launched (see below).
