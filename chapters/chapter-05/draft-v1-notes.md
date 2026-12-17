@@ -23,3 +23,4 @@ The third deep run goes past the Day 6 turnaround. Sonar returns clean ruled lin
 From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
 - **R1** Cut "nobody has written to it since" (contradicts Ben's Ch. 3 promise and Eva's order).
 - **R2** Hum physics: too low to hear; the headphones buzz.
+- **R3** Tempting fate: cut "it won't even notice" (awareness) and one "we back off".

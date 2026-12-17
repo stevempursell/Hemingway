@@ -142,7 +142,7 @@ Dilya considers this, and then, grudgingly, nods, and picks up a tool. "And if i
 
 "I know that's what we do," Dilya says. "I'm asking what you think will happen."
 
-He has to stop and think about that, because it's a real question and she isn't asking it to be difficult. "I think nothing will happen," he says. "I think it's been sitting down there humming to itself since before there were people, and I think we're going to pick up a piece of something it dropped and swim away, and it won't even notice." He shrugs. "I think it's a rock, Dilya. A very weird rock. And we're going to be famous."
+He has to stop and think about that, because it's a real question and she isn't asking it to be difficult. "I think nothing will happen," he says. "I think it's been sitting down there humming to itself since before there were people, and I think we're going to pick up a piece of something it dropped and swim away." He shrugs. "I think it's a rock, Dilya. A very weird rock. And we're going to be famous."
 
 "I'd like to be famous," Pasha says from somewhere behind the trestles, where he's lying on a tarp with his eyes closed. "Write that down."
 
@@ -160,7 +160,7 @@ Zamir lets himself be brought in. He stops in front of the go/no-go board and st
 
 "You'll take some of it," he says.
 
-"Just the loose stuff. There's flakes on a ledge. It's shedding them. We pick a couple up and bring them home." Ben hears the pride in his own voice and doesn't bother to hide it. "Gently, Zamir. Every hydrophone we've got, listening the whole time. Anything changes, we back off. You can sit in, if you want. I mean it. I'd like you there."
+"Just the loose stuff. There's flakes on a ledge. It's shedding them. We pick a couple up and bring them home." Ben hears the pride in his own voice and doesn't bother to hide it. "Gently, Zamir. Every hydrophone we've got, listening the whole time. You can sit in, if you want. I mean it. I'd like you there."
 
 Zamir is quiet for a moment. "When your machines were close to it," he says. "Yesterday. When they were right beside it, with their lights on it. Did it change?"
 
