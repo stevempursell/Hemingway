@@ -22,3 +22,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R1** Data path: the reading comes by way of Pasha's relay and the telephone wire (pairs with Ch. 2 R4).
 - **R2** Hydrophones: cut the microphone description and checklist; "Kitchen" changed to "Lampshell hydrophones" (consistent with Ch. 3).
 - **R3** Cut the second reveal of the falling line (l. 168).
+- **R4** Cut "Nothing at home ever went down."; "The hours go by." in place of the stock phrase.
