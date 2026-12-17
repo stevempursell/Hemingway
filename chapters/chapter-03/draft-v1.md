@@ -59,7 +59,7 @@ He sits down, with a minute to spare.
 
 "Thank you, Dr. Khasanov," Bortnik says. "Very interesting. Comments?"
 
-The man from Novosibirsk, whose name Zamir has been told twice, has the strip from the left side of the table. He holds it up to the light from the new windows. "It's lovely data," he says, kindly. "Truly. I'd love to sit down with it properly. But with respect, at that frequency, in a river valley, near a weir, with this much water moving, the simplest explanation is that you're hearing the water. Flow-induced noise. Microseisms. Every river makes them. A regular period, well, regular things make regular noise. A pump. A siphon emptying and filling in the rock. I've seen exactly this sort of thing in the Altai."
+The man from Novosibirsk, whose name Zamir has been told twice, has the strip from the left side of the table. He holds it up to the light from the new windows. "It's lovely data," he says, kindly. "Truly. I'd love to sit down with it properly. But with respect, at that frequency, in a river valley, near a weir, with this much water moving, the simplest explanation is that you're hearing the water. Every river makes it. A regular period, well, regular things make regular noise. A pump. A siphon emptying and filling in the rock. I've seen exactly this sort of thing in the Altai."
 
 "I've been hearing it since before the weir was repaired," Zamir says. "And before there were pumps on this site. And I've heard it when the river was frozen."
 

@@ -21,3 +21,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R1** "the room laughed at" changed to "the room stopped listening to" (consistent with l. 54).
 - **R2** Cut the forecast "He has seldom seen it go well." passage (l. 23).
 - **R3** Cut "or take what belongs to him" from the legend (forbidden-implications item 6, vengeance).
+- **R4** Cut "Flow-induced noise. Microseisms." from the geophysicist's line.
