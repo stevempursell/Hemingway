@@ -1,0 +1,23 @@
+# Chapter 5 — Draft v1 Notes
+
+- **Drafted:** 2026-12-17 from `outline.md` (batch, B2). **POV/tense:** Ben, present.
+
+## Word counts (tools/wordcount.sh)
+| Scene | Plan | Actual |
+|---|---|---|
+| S1 The find | 1,300 | 1,272 |
+| S2 The hangar, night | 1,100 | 1,357 |
+| S3 The whiteboard, morning | 600 | 857 |
+| **Total** | **3,000** | **3,486** |
+
+## Invented details (proposed)
+The third deep run goes past the Day 6 turnaround. Sonar returns clean ruled lines. Kefir's camera shows a pale wall the color of old piano keys, with folds, cells and seams like cracks in old china "except that nothing about them looks broken". Maya calls it a resonator; that is a description, not a name. Ben's tarp memory turns around: "Nobody is going to put a tarp over this." Hangar vodka. **Loose plates on a ledge below a seam** (the retrieval target). Ben almost calls his brother in Duluth, who sells boats. Eva's gathering. Ben: "grown, like coral". Anna: "The water's different near it." Eva: "If we wait until we understand it before we touch it…". The fitting-and-test window is three days. Ben emails Zamir himself ("As promised… Come and look. — B."). Whiteboard heading: **KEFIR — RETRIEVAL**. Dilya's steel grab lined with split silicone tube from the cooling loop. "I think it's a rock, Dilya. A very weird rock." Zamir comes to the hangar with the printed email and asks: "Did it change?" "Has anyone listened to what it does when something touches it?" Ben adds "Ask Maya: baseline before contact" under the abort criteria.
+
+## Self-check
+- **Pattern sweep:** "the way" tics replaced in S3; the whiteboard list's short lines are a written list, not narration fragments.
+- **Knowledge logic:** Zamir knows only what Ben's email says. He asks about change because of his own April observation (Ch. 3), which he doesn't mention.
+- **Causal checklist:** the structure is described, not explained. Nothing says it is alive, aware or damaged. Nothing links purity to the structure beyond Anna's observation that the water is different near it. Shulganite is not named.
+- **Bechdel:** Eva and Anna argue about whether to take a sample. Dilya questions Ben's plan.
+
+## In-place edits
+(none yet)
