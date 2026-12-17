@@ -40,7 +40,7 @@ Full text: `editorial/narrative-principles.md`. Voice: `editorial/author-voice-p
 
 ## 4. Length
 
-- Baseline for adult SF: **3,000–5,000 words per chapter**. Prologues can be shorter or longer. Word counts are planning targets, not substitutes for judgment.
+- Baseline: **2,000–4,000 words per chapter** (author, 2026-12-17: "the beat sheets should drive what each chapter accomplishes"). Prologues can be shorter or longer. Word counts are planning targets, not substitutes for judgment.
 - Estimate space per scene during planning. Check whether each beat has enough dramatic material for its share.
 - Too long for one pass? Draft in sequential scene files (`chapters/<ch>/scenes/`), then assemble. **Never silently truncate. Never present a partial draft as complete.**
 - Always report **actual** word counts from `tools/wordcount.sh`, never estimates.

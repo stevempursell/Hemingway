@@ -61,7 +61,7 @@ The writer knows the whole series. The characters don't. Before every scene, ans
 - The Resonator never explains itself, communicates, or becomes anthropomorphic. Its biological effects are subtle and statistical: no instant healing, no fountain of youth.
 
 ## 7. Length
-- Chapters run 3,000–5,000 words by default. Prologues can vary. Budget each scene during planning. Report actual counts.
+- Chapters run 2,000–4,000 words by default (author, 2026-12-17); the beat sheet decides what a chapter must accomplish, and the length follows. Prologues can vary. Budget each scene during planning. Report actual counts.
 - Don't pad with repetitive description, redundant dialogue, or exposition. Don't compress meaningful scenes to finish faster.
 
 ## 8. Using published fiction
