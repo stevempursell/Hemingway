@@ -12,7 +12,7 @@ Only then does she reach for the notebook, which is on the nightstand too, where
 
 She doesn't open it, only holds it a moment, the way you'd hold something to check it's still there, and then she gets up to face the day.
 
-The stairs are steep enough that she takes them sideways, a hand on the wall. The kitchen at the bottom is warm and smells of fried dough and woodsmoke, and it's smaller than it sounded from upstairs. A woman in a cardigan is at the stove with her back to the door. A boy of perhaps six sits at the table with a spoon in his fist, watching the doorway as if he has been waiting for Anna specifically and is a little disappointed by what has arrived.
+The stairs are steep enough that she takes them sideways, a hand on the wall. The kitchen at the bottom is warm and smells of fried dough and woodsmoke, and it's smaller than it sounded from upstairs. A woman in a cardigan is at the stove with her back to the door. A small boy sits at the table with a spoon in his fist, watching the doorway as if he has been waiting for Anna specifically and is a little disappointed by what has arrived.
 
 "Good morning," Anna says, in Russian.
 
@@ -134,7 +134,7 @@ Anna can't decide, walking back out past the poster and the cat and the man from
 
 ***
 
-The safety briefing for wave two is held in the canteen at two o'clock, between lunch and whatever the canteen does in the afternoons, and it smells of both. The new arrivals sit at long tables while a man from operations clicks through slides about fire assembly points, bears, ticks, and the river. The river slide is the longest. It has a photograph of the weir in spring, white water over its whole width, and the word *NEVER* in red at the bottom, followed by a list of things never to do.
+The safety briefing for wave two is held in the canteen after lunch, between lunch and whatever the canteen does in the afternoons, and it smells of both. The new arrivals sit at long tables while a man from operations clicks through slides about fire assembly points, bears, ticks, and the river. The river slide is the longest. It has a photograph of the weir in spring, white water over its whole width, and the word *NEVER* in red at the bottom, followed by a list of things never to do.
 
 Anna sits near the end of a table by the window, because she always sits by windows, and because from there she can see the water.
 
