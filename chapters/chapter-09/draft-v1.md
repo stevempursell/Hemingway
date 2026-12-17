@@ -28,7 +28,7 @@ His own maps are the work of thirty years and look it. They're old topographic s
 
 What he hasn't done, in thirty years, is set the crosses beside the water.
 
-Now he gets out a pencil and a clean sheet and makes a list. Every drowning, every one taken, with its year. Beside them, everything he knows about the water in those years, from his own notes and the station's old gauge records and the newspapers in the district library, where he has spent more winter afternoons than he'd like to admit. The spring the ice jammed in the gorge below Nurgali and the river backed up into the village. The flood of 1957. The wet summer before the war. It takes him until nearly three.
+Now he gets out a pencil and a clean sheet and makes a list. He puts down every drowning, every one taken, with its year, and beside each one everything he knows about the water that year, from his own notes and the station's old gauge records and the newspapers in the district library, where he has spent more winter afternoons than he'd like to admit: the spring the ice jammed in the gorge below Nurgali and the river backed up into the village, the flood of 1957, the wet summer before the war. It takes him until nearly three.
 
 When he's finished, he sits looking at the list for a long time.
 
