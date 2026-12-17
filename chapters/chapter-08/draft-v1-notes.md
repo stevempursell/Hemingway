@@ -51,3 +51,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R3** Tolstoy carried through a dug-out fall, not a crawl gap.
 - **R4** Cut the door-slam simile repeated from Ch. 6.
 - **R5** Gear list trimmed (justification).
+- **R6** Corrective pair rewritten.
