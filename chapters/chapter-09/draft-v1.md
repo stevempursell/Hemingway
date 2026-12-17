@@ -40,7 +40,7 @@ They've been dry since the station closed.
 
 He has walked past them, like everyone else: a line of stony hollows along the side valley below the concrete mouth with its rusted door, furred with old white lime where water used to run, full of nettles. He knows when they went dry, because it's in one of the gray books on the floor at his feet, in his father's hand, in a column of routine closures when the station was shut down: *Gallery gates N1–N4 closed and secured.* A line in a list. Somebody walked up the side valley with a key and wound the wheels down, because that's what you do when you close a station, and went home.
 
-He doesn't believe in the vodyanoy, and never has. He believes that people who lived beside this river for a thousand years without instruments noticed things, and remembered them the only way they could, and that a story told to a child over a bowl of peas will outlast any survey book. His grandmother didn't know about pressure. She knew where the doors were.
+He doesn't believe in the vodyanoy, and never has. He believes that people who lived beside this river for a thousand years without instruments noticed things, and remembered them the only way they could, and that a story told to a child over a bowl of peas will outlast any survey book.
 
 The kettle has boiled and gone cold again. He doesn't remember turning it off.
 

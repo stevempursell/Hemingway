@@ -56,3 +56,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R2** Fragment run merged.
 - **R3** Remove the remaining O3 pointers (father's books).
 - **R4** Cut Dilya's unexplained cross (future glimpse).
+- **R5** Cut the doubled grandmother button.
