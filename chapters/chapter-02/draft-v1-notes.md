@@ -1,0 +1,21 @@
+# Chapter 2 — Draft v1 Notes
+
+- **Drafted:** 2026-12-17 from `outline.md` (batch plan, B2) and `editorial/arc-plan-ch02-10.md`.
+- **POV/tense:** Ben, present (T1).
+
+## Word counts
+| Scene | Plan | Actual |
+|---|---|---|
+| S1 The test basin | 1,000 | 1,310 |
+| S2 The Kitchen | 1,200 | 1,452 |
+| S3 The hangar | 800 | 1,108 |
+| **Total** | **3,000** | **3,870** |
+
+## Invented details (proposed)
+The settling tank as the Lampshell test basin. Lampshell builder in Toulouse; the class named after a shellfish for its hinge; Pasha's names (Tolstoy the big one, Babushka the patched prototype, Kefir the little one). **Dilyara "Dilya" Sabitova**, Ben's deputy since May. **Pasha Grekov**, 26, from Murmansk. Ben's grandfather in Minnesota (ice fishing, Norwegian swearing). Ben's memory: a hull section raised in the North Atlantic, a fracture the inquiry later placed elsewhere, covered with a tarp (Navy recoveries, per bible). Adit 3: blue door, keypad, Soviet stencil. The Kitchen: the Soviet stove, kettle and mugs, the fridge, the yogurt. The sump about as wide as a garage door; ~100 m to the Bell; the orange field-telephone wire. Ben has dived it a handful of times. Anna's sensor (~400 g) mounted on Babushka under the hinge. The fabric hangar. The tarp-covered submersible used as a coffee table. Bortnik's 8:00 meeting; Khasanov asked for ten minutes. Zamir's May talk about a 1950s flood. Tolstoy's leak: a hair in the seal seat.
+
+## Deviations
+About 870 words over the scene plan, still inside 2,000–4,000 (B3). The Kitchen scene earned the room.
+
+## Self-check
+Fragment/number sweep run per scene (pattern checker); corrective pair "Not dark, black" removed; Anna's "Nothing" changed to "I don't know yet" (knowledge logic: she would drink river water herself; she doesn't know what this is). Causal checklist: nothing touched.
