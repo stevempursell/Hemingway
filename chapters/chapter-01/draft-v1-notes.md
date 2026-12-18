@@ -41,3 +41,4 @@ The Yulaev woman (unnamed) and a boy of about six; fried bread, sour cream, dark
 - **Held for the author:** AL3 cut "She surfaces slowly" (a second waking after "Anna awakes")? AL4 "face the day" (stock phrase)? Item 10 (trim the station list, cut the "weak tea" simile, trim the data-pack instrument list).
 - **AL3** Author ruling 2026-12-18: cut "She surfaces slowly." (a second waking after "Anna awakes").
 - **AL4** Author ruling 2026-12-18: cut the stock phrase "face the day".
+- **I10** Author ruling 2026-12-18 (review item 10): trim the station list, cut the "weak tea" simile, trim the data-pack instrument list.
