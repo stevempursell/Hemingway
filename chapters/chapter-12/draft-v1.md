@@ -130,9 +130,9 @@ The telephone rings at half past one. Zamir has to fumble for it.
 
 "Ben says the tape hasn't moved for forty-five minutes," Anna says.
 
-"Up or down?"
+"Which way?"
 
-"Neither."
+"No way at all. It's sitting still."
 
 He finds he's smiling, alone in his lamp with bat dung in his hair. "Tell him it will."
 
