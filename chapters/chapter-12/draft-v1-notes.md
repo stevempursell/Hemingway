@@ -1,0 +1,32 @@
+# Chapter 12 — Draft v1 Notes
+
+- **Drafted:** 2026-12-18 from `outline.md` (batch, B4). **POV/tense:** Zamir, present.
+- **Written to the recommended O9 option** (village men with Zamir; Maya at the gauge house). Redraft if the author chooses "Maya goes with Zamir."
+
+## Word counts (tools/wordcount.sh)
+| Scene | Plan | Actual |
+|---|---|---|
+| S1 The first door | 1,100 | 1,180 |
+| S2 The bats | 1,300 | ~1,280 |
+| S3 Third and fourth doors | 1,200 | ~1,730 |
+| **Total** | **3,600** | **4,191** |
+
+Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery and the springs.
+
+## Invented details (proposed)
+- **Crew:** Fanis (74, three houses from Zamir in Nurgali; worked at the station at nineteen and remembers Zamir's father as strict, never shouting, "with his notebook"; ash stick with a fork, lost at N3); Ilgiz (23, his grandson, films the first release on a phone with no signal); Seryozha and Timka (Deka contractors "from somewhere in the Volga," orange overalls). Seryozha's left hand crushed between bar and frame at N2 (not broken, Zamir thinks).
+- **N1 portal:** Soviet concrete, a cast date under lichen; steel door "the color of liver"; six-spoke iron wheel in a sentry-box housing. Adders on the warm leaf-drift of the step (three), moved by Fanis with the forked stick.
+- **The gallery:** arched concrete tube, center channel and two walkways, white lime crust. A vent shaft about 200 m in; a **bat colony** on the widened roof beyond it. N2 at a fork, in the left branch; seized bearing, wheel removed, bar on the squared shaft. N3 at the end of the right branch where the concrete stops, a door in a collar bolted to the limestone; **rats** pour out of its drain slots ahead of the water. N4 200 m further on, at the *Seepage* end, fully submerged, wheel on a pillar above.
+- **The 02:10 pulse** felt in the gallery: still water, crosswise ridges in the channel, a "long deep cough" down the left branch, then harder, browner outflow.
+- **Times** match Ch. 11: N1 open by late evening; N2 before 01:00; Anna's tape call 01:30; pulse 02:10; N3 about 02:40; N4 about 03:40; out by 04:00.
+- **Thirty years** since the station closed (implied by the leaf drift, the lime, the dry springs). Zamir realizes the closure entry in the gray book may have been his father's own act.
+- Zamir did military service ("words he has not heard since the army").
+- Ending: the side-valley springs running before dawn; Fanis: "Now he'll sleep."
+
+## Edits to Ch. 11 for consistency (same commit)
+- Ch. 11 S3: Anna's 02:40 relay now says the water is "going out of the gallery like the river in spring" (Zamir is inside, so he couldn't hear the spring-beds yet).
+
+## Self-check
+- **Pattern sweep:** fragment detector run; staccato runs merged (the N2 wheel attempts, the bat flight, "They don't see… They feel it"). Remaining short lines are single beats or dialogue.
+- **Causal checklist:** gates are drainage only; the pulse is observed; wildlife is ordinary fauna behaving as disturbed animals; the vodyanoy is Fanis's idiom, unbelieved by Zamir.
+- **Known weaknesses:** two animal set-pieces back to back (bats, then rats) risk a monster-movie rhythm; the bats are the "battle," the rats could be cut to a few lines if he wants. Male-only crew (accepted for a Zamir chapter).
