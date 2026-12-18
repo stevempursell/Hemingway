@@ -178,3 +178,13 @@ RECURRING: the voice profile flagged tricolons and doublets (C2) at setup, and t
 |---|---|---|---|
 | Chapter length 2,000–4,000; the beat decides the length | Project | Plans budget to the beat's dramatic material inside that range. CLAUDE.md §4 and principles §7 updated | A chapter whose beat genuinely needs more (a climax) can run over; say so in the notes |
 | Straight-through drafting for a batch, questions asked in chat | Project (process) | Plans filed, not gated (B2). Stop only for canon or story choices | Reverts to per-chapter gates unless he says otherwise for the next batch |
+
+### 2026-12-18 — Finish the draft; the reader's five questions
+
+> "I would tell the author to finish the current draft without stopping to polish the early chapters." Reader questions: the central phenomenon and what characters can understand; the actual danger to valley, river, people; what they must do; what it costs; what happens afterward. "The ending should resolve the central dramatic question while leaving enough mystery for the world to feel larger than the book. Don't write the ending just to explain the lore. Write it to complete the characters' journey."
+
+| Note | Class | In practice | When it doesn't apply |
+|---|---|---|---|
+| Finish the first draft straight through; don't stop to polish earlier chapters | Project (process) | Ch. 11–20 drafted straight through (B4). Earlier chapters wait for the end-of-draft revision | Canon gaps and story choices still go to him on cards |
+| A reader must be able to answer the five questions by the end | Project (likely Universal for this series) | `editorial/arc-plan-ch11-20.md` §1 maps each question to chapters. Plans check it | The answers are what characters can know; the lore beyond that stays unexplained |
+| Endings complete character journeys, not lore | Universal | Each POV's last chapter turns on a choice the character makes. Lore appears only as what they can see | n/a |

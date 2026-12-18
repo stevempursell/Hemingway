@@ -77,3 +77,4 @@
 | O7 | **The sub's route: clear the slab.** Once the opened gates calm the water, Ben and Dilya move or break the narrows slab (hydraulic jacks). Engineering works only after Zamir's fix | Author card |
 | O8 | **Sub comms: tether.** The Bathtub pays out a thin cable from the Kitchen, so Anna has a wired line from mission control. The Ch. 13 interference is pulse noise on the wire, plus snag risk | Author card |
 | O6 | **Pasha's fate: deferred.** Keep it open in Ch. 11 planning; ask again at the Ch. 11 plan | Author card: "You decide later" |
+| B4 | **Ch. 11–20 drafted straight through** without polishing earlier chapters; plans filed, not gated; story choices on cards. Arc: `editorial/arc-plan-ch11-20.md` | "finish the current draft without stopping to polish the early chapters" |
