@@ -114,7 +114,7 @@ Zamir finds the field telephone on its strap round his neck, where it has been a
 
 "Gauge house," says Anna.
 
-"The second one's open," he says. "We had to take the wheel off. One of the men has hurt his hand. Not badly." He looks at the plan, which has stayed dry inside his jacket, and at the water running past his knees. "The third one is louder than the others. I want to rest them half an hour."
+"The second one's open," he says. "We had to take the wheel off. One of the men has hurt his hand. Not badly." He looks at the plan, which has stayed dry inside his jacket, and at the water running past his knees. "The next one is in the rock. I want to rest them an hour."
 
 "I'll tell Ben," she says. Then, after a moment, in a different voice: "Is everyone all right?"
 
