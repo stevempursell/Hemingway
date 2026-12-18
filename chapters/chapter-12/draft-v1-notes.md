@@ -36,3 +36,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **RV2** Review (arc-plan Q2): the danger to the village put on the page: Nurgali's lights and the 1957 flood.
 - **RV3** Review: Zamir can't know the third gate is louder before reaching it; rest an hour.
 - **RV4** Review: the 02:10 warning reaches the gallery by phone.
+- **RV5** Review: Timka has been through three days of pulses; his line changed.
