@@ -31,3 +31,4 @@
 ## In-place edits
 - **RV1** Review: Zamir no longer reads Ben's mind; Ben asks the question himself.
 - **RV2** Review: the weir interior trimmed of thesis and body/permanence language (forbidden #3/#5 risk).
+- **RV3** Review: cut the repeated coral comparison (Ch. 14, 16 keep it).
