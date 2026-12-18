@@ -30,3 +30,4 @@
 ## In-place edits
 - **RV1** Review: Eva known eighteen days, not seventeen.
 - **RV2** Review: cut justification of the camera's power.
+- **RV3** Review: the river change has a confound (the gallery water), so it can't read as "the cut is killing it".
