@@ -32,3 +32,4 @@
 
 ## In-place edits
 - **RV1** Review: the board matches Ch. 10 (screwed to the wall, Dilya's labels); the HANGAR line now ends in the Kitchen and replaces "the second line".
+- **RV2** Review: notebook "nearly full" as in Ch. 10.

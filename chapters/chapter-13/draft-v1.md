@@ -12,7 +12,7 @@ At ten past three the peg hasn't moved and Rustam rings up from the Kitchen.
 
 "I know. Thank you."
 
-She writes it in her notebook with the time. She has been writing everything since dusk: every call, every pulse, every pencil mark Ben read off the tape in the Kitchen. The notebook is the green one she brought from Minsk for fieldwork, and it's two-thirds full, and somewhere around the middle the handwriting stops being hers and becomes the handwriting of someone very tired who is trying to be neat.
+She writes it in her notebook with the time. She has been writing everything since dusk: every call, every pulse, every pencil mark Ben read off the tape in the Kitchen. The notebook is the green one she brought from Minsk for fieldwork, and it's nearly full, and somewhere around the middle the handwriting stops being hers and becomes the handwriting of someone very tired who is trying to be neat.
 
 Maya is beside her on the stool with her headphones on and her eyes shut. Her hydrophone is in the river below the weir on a cable that goes out through the gauge-house window, and the recorder is on the floor between her feet, and she has been listening to the river all night the way other people listen to a baby on a monitor. Every few minutes she opens her eyes and shakes her head, *nothing*, and shuts them again.
 
