@@ -34,3 +34,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **RV1** Review: cut the tether drum origin (Tolstoy already had a tether in Ch. 8).
 - **RV2** Review: the HANGAR line from Ch. 10 is carried down to the Kitchen, so the Kitchen keeps its own phone; the 02:10 warning comes on it.
 - **RV3** Review: Zamir hasn't reached the third gate yet, so it isn't "louder"; rest is an hour.
+- **RV4** Review: cut the Ostrander thesis line (Ch. 14 carries the report).
