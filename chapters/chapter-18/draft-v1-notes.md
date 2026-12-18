@@ -26,3 +26,4 @@
 
 ## In-place edits
 - **RV1** Review: "angry" removed from the encoded story (forbidden #6; it would decode Ch. 20 as coming retaliation).
+- **RV2** Review: "each time bigger" corrected to the established pattern (biggest near the source).
