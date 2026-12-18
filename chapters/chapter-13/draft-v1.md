@@ -146,7 +146,7 @@ Leena has her hand over her mouth.
 
 She moves the peg past the Bell. Past the Bell, Dilya's map turns from a road to a rumor. The machines went through this part of the system three times and drew it in pale green on their screens, and Dilya printed it and taped it and wrote the scale in red, but no person has been in it, and the passages on the paper are only as true as the machines were. She reads them anyway. A long sloping run to the southeast. A chamber, low, where the water goes still and cold. The swing north, where for a hundred meters the passage runs under the end of the gallery Zamir has just opened, under the word *Seepage* in his father's hand.
 
-"It's clearer here," says Ben. "Much clearer. The silt's gone. I can see a long way. Twenty meters, maybe more." There's a note in his voice she recognizes from Day 9, when the machines found the chamber. "There's current. Going north. It's pulling me a bit. I'm compensating."
+"It's clearer here," says Ben. "Much clearer. The silt's gone. I can see a long way. Twenty meters, maybe more." There's a note in his voice she recognizes from the day the machines found the chamber. "There's current. Going north. It's pulling me a bit. I'm compensating."
 
 "That's the gallery," Anna says. "That's the water going to Zamir's doors."
 
@@ -178,7 +178,7 @@ Anna writes down the time. She moves the peg. Ben has stopped saying much. He re
 
 ***
 
-He describes it to her. She doesn't ask him to. He does it the way he did on Day 9, on the hangar screens, only now it's his own eyes and his voice is very low, as though the chamber might hear him.
+He describes it to her. She doesn't ask him to. He does it the way he did that day on the hangar screens, only now it's his own eyes and his voice is very low, as though the chamber might hear him.
 
 The passage opens out and there's no roof in his lights, and no far wall. The water is so clear that the lights go out into it and don't come back. Below him, a long way down, there's a floor of pale silt with the wreck of a yellow machine lying on it on its side, one of its two shells open like a clam's. That's Babushka. Ahead of him, filling the bottom of his bubble as he comes up over a lip of rock, is the structure, and he says only, "There it is," and then nothing for a while.
 
@@ -196,7 +196,7 @@ The HANGAR phone rings. Leena snatches it and says "Maya," and holds it out, and
 
 "Climbing," says Maya.
 
-Her voice is perfectly calm. "It's early. It's four minutes early. It's coming up the way it did on the twelfth, Anna. Before the first one. It's the same shape, it's going up in steps, and every step is bigger."
+Her voice is perfectly calm. "It's early. It's four minutes early. It's coming up the way it did before the first one, Anna. It's the same shape, it's going up in steps, and every step is bigger."
 
 "How long?"
 

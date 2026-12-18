@@ -41,3 +41,4 @@
 - **RV8** Review: the raindrop simile is Ben's own (Ch. 11), not Dilya's.
 - **RV9** Review: Pasha pointing at the wave kept for Ch. 14 only.
 - **RV10** Review: cut "lit, sort of. Not lit" (Ch. 14 has the seams' color).
+- **RV11** Review: planning day numbers taken out of the prose.
