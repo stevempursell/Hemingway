@@ -1,0 +1,26 @@
+# Chapter 17 — Draft v1 Notes
+
+- **Drafted:** 2026-12-18 from `outline.md` (batch, B4). **POV/tense:** Ben, present.
+
+## Word counts (tools/wordcount.sh)
+| Scene | Plan | Actual |
+|---|---|---|
+| S1 The thruster | 1,000 | ~1,030 |
+| S2 The offer | 1,400 | ~1,145 |
+| S3 The list | 900 | ~1,050 |
+| **Total** | **3,300** | **3240** |
+
+## Invented details (proposed)
+- Three of the Bathtub's four thruster controller boards are dead with no visible damage; Ben's four-day *dead / alive* notebook can't find the rule. Rustam has written *BEN WAS HERE* on the fall scrape. Galina's kettle is dead.
+- **Pasha** leaves for the Ufa regional hospital by ambulance; wants the cartoon wave cut off the hull for his wall.
+- **The helicopter:** dark blue with a white stripe, landing on the wave-one white H. **Herr Brandt** (about sixty, Frankfurt office, a lawyer by every sign; says almost nothing; "considerable preliminary interest").
+- **Eva's office:** end room of the admin prefab, window over the weir, a print of a lake, nothing personal.
+- **The offer:** Director of Deep Operations, Shulgan; everything below the adit mouth; a large budget; first task to recover Kefir and the flake (**Deka has no sample**); then a program of hardened, redundant boxes ("a net"), his protocols, and **a veto** over every dive and cut, "including me." Eva owns Maya's death as a schedule failure (Bortnik's schedule, her signature). Her argument: the valley isn't secret anymore; someone will come.
+- Ben has two days (Brandt is there until Thursday).
+- **The whiteboard:** the old side gets a tick by *Pasha* and *Maya* with nothing; the clean side gets *RESPONSE* / *ANSWER* columns ending in *Veto* in a box. His rationalization: a thing that regrows "would be the opposite of a mine."
+- Dilya: "It's a good list. That's what frightens me."
+
+## Self-check
+- **Pattern sweep:** fragment-run detector; six runs merged. Remaining: diegetic board text.
+- **Causal checklist:** no superconductivity shown; no failure hinted; Deka coherent, not villainous; the response is a reflex to be "answered."
+- **Known weaknesses:** the *Ostrander* now appears in Ch. 11, 14 and 17; the Ch. 17 use is the one that pays off, so trim Ch. 14's at revision. Ben has not yet said yes (Ch. 20 carries the acceptance).
