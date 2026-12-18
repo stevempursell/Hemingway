@@ -23,3 +23,6 @@
 - **Pattern sweep:** fragment-run detector clean (one quoted line).
 - **Causal checklist:** the stories keep hydrology and observation only, with nothing about what the structure is. The invented tale's drowning is the master "turning over in his sleep" (a reflex, not vengeance). Deka is lawful and polite.
 - **Known weaknesses:** Sokolov's tacit sympathy (in both glances) may be read as a hint of an ally; it's left open on purpose.
+
+## In-place edits
+- **RV1** Review: "angry" removed from the encoded story (forbidden #6; it would decode Ch. 20 as coming retaliation).
