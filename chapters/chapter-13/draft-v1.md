@@ -98,7 +98,7 @@ At four thirty-one the KITCHEN telephone gives a crackle, and a hiss, and then B
 
 "Bathtub, gauge house." She hears how she sounds, flat and clear, a voice for reading out numbers, and is glad of it. "I hear you."
 
-"I'm in. Hatch is shut. Rustam's paying out." She can hear his breathing over the wire, too quick, and the faint whine of something in the panel. "Dilya was right about the bubble. It's like being inside a raindrop. Lights are on. I'm going down."
+"I'm in. Hatch is shut. Rustam's paying out." She can hear his breathing over the wire, too quick, and the faint whine of something in the panel. "It's like sitting inside a raindrop. Lights are on. I'm going down."
 
 She moves the clothes peg off the Kitchen.
 
