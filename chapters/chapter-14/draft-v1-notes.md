@@ -26,3 +26,6 @@
 - **Pattern sweep:** fragment detector run; about eighteen runs merged (the panel readout, "the right seam / the right ledge," "The can sings. He can hear this," the paired "stops singing / stops climbing" paragraphs, and others). Remaining short sentences are single beats, dialogue or the remembered instructor's line.
 - **Causal checklist:** the regrowth is observed, not explained; Ben's guess about why the pulse stops is a character hypothesis; no vengeance; the system is answerable (not omnipotent). Victory not declared permanent; the box is left armed.
 - **Known weaknesses:** the "junior officer" idea appears once (S1). The Ostrander passage in S2 restates what Ch. 11 set up; trim candidate.
+
+## In-place edits
+- **RV1** Review: the breaker decision is made in the Kitchen after the 02:10 pulse, where Dilya said "it was off."
