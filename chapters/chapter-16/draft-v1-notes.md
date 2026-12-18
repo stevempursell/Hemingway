@@ -29,3 +29,4 @@
 
 ## In-place edits
 - **RV1** Review: Eva known eighteen days, not seventeen.
+- **RV2** Review: cut justification of the camera's power.
