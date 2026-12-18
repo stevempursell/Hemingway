@@ -35,3 +35,4 @@
 - **RV1** Review: Anna's realization no longer borrows Ben's "the room" thesis.
 - **RV2** Review: the "Because…" triplet and Ch. 16 callbacks cut.
 - **RV3** Review: knowledge: Anna wasn't on the weir with Ben and Zamir.
+- **RV4** Review: Zamir's link to Antonov unprepared; cut "I read him."
