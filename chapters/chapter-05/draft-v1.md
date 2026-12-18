@@ -59,6 +59,7 @@ He looks along the table for someone to share it with and finds Anna Morozova st
 "Yes," she says, and doesn't look up.
 
 He laughs. He can't help it; it comes out of him as it does when a boat that shouldn't float floats, and Dilya, who never laughs at anything during a run, is laughing too, and on the field telephone Pasha is shouting now, demanding, and in the middle of all of it Ben reaches over and gently, with one finger, nudges the little Lampshell's controls so that its lights slide slowly up the pale wall, fold by fold, cell by cell, toward where it disappears into the dark.
+
 ***
 
 By ten that night there are more people in the hangar than Ben has ever seen in it, and somebody has found vodka.
@@ -116,6 +117,7 @@ Anna looks at him for a long moment, and he can't read what's in her face at all
 "Three, then," Eva says, and touches his arm lightly, and goes back toward the noise.
 
 Later, when the vodka has run out and the hangar has emptied, and Pasha has been walked off to bed by a pair of Deka mechanics, Ben sits alone at the workbench and attaches every acoustic file from today's run to an email, the hydrophone recordings and Maya's sound pictures and the sonar logs, and sends it to the address Zamir Khasanov gave him back in May. He types a short note in English, deletes it, and types a shorter one: *As promised. Found where it's coming from. Come and look. — B.*
+
 ***
 
 In the morning the go/no-go board has a new column, and at the top of it, in Ben's capitals, it says KEFIR — RETRIEVAL.

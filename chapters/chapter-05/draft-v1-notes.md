@@ -29,3 +29,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R6** Line fixes: the smoothness line, the size line, and cut "ringing like a bell" (collides with the Bell).
 - **R7** Fold the one-line tarp button into its paragraph.
 - **R8** Clarify the turnaround: "last time".
+- **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
