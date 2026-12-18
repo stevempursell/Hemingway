@@ -24,3 +24,6 @@
 - **Pattern sweep:** fragment-run detector; six runs merged. Remaining: diegetic board text.
 - **Causal checklist:** no superconductivity shown; no failure hinted; Deka coherent, not villainous; the response is a reflex to be "answered."
 - **Known weaknesses:** the *Ostrander* now appears in Ch. 11, 14 and 17; the Ch. 17 use is the one that pays off, so trim Ch. 14's at revision. Ben has not yet said yes (Ch. 20 carries the acceptance).
+
+## In-place edits
+- **TL1** Timeline: Ben takes longer than two days (he signs on Day 30), so Eva leaves the time open.

@@ -124,7 +124,7 @@ Somebody is always in that room. He has spent nine years wishing he'd been in it
 
 "I want a day," he says.
 
-"Take two," says Eva. "Herr Brandt is here until Thursday." She stands, and so does he, and she holds out her hand across the desk. "Thank you for listening to all of it. I know it wasn't easy."
+"Take what you need," says Eva. "Herr Brandt will come back when you're ready." She stands, and so does he, and she holds out her hand across the desk. "Thank you for listening to all of it. I know it wasn't easy."
 
 He shakes it. He finds, going out of the door past the print of the lake, that his hand isn't quite steady, and that he isn't sure if it's because of what she said or because of what he's already begun, without wanting to, to work out.
 
