@@ -170,7 +170,7 @@ Ben comes in the afternoon.
 
 She hears him in the corridor first, his voice, low, talking to the young man at the door in his bad Russian, and the young man answering, and then a knock. She doesn't say come in. After a moment the door opens anyway, a little, and he stands in the gap.
 
-He looks better than he did on the weir with Zamir. He has slept, and shaved, and somebody has found him a clean Deka fleece, a dark blue one, newer than the old gray ones the rest of them wear. He looks tired and very steady. He doesn't come in.
+He looks better than he did on the night of the go. He has slept, and shaved, and somebody has found him a clean Deka fleece, a dark blue one, newer than the old gray ones the rest of them wear. He looks tired and very steady. He doesn't come in.
 
 "I'm not staying," he says. "I just wanted to tell you. I've talked to Eva. Nobody's going to charge you with anything. That was being talked about, the lost notebook, breach of contract, all that, and it isn't now. You'll be debriefed by the working group and then you'll be flown out. To Minsk, if you want. Wherever you want."
 
