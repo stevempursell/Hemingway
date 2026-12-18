@@ -30,3 +30,4 @@
 - **RV1** Review: timeline: chapter set on Monday, Day 22 (Ministry trucks were "last week").
 - **RV2** Review: cut the orphaned medical helicopter (the camp had no air link).
 - **RV3** Review: Kitchen-to-chamber distance corrected (several hundred meters of passage).
+- **RV4** Review: "who was in the room" said once in this chapter (kept in S3).
