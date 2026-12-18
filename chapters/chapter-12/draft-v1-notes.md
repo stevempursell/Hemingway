@@ -30,3 +30,6 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **Pattern sweep:** fragment detector run; staccato runs merged (the N2 wheel attempts, the bat flight, "They don't see… They feel it"). Remaining short lines are single beats or dialogue.
 - **Causal checklist:** gates are drainage only; the pulse is observed; wildlife is ordinary fauna behaving as disturbed animals; the vodyanoy is Fanis's idiom, unbelieved by Zamir.
 - **Known weaknesses:** two animal set-pieces back to back (bats, then rats) risk a monster-movie rhythm; the bats are the "battle," the rats could be cut to a few lines if he wants. Male-only crew (accepted for a Zamir chapter).
+
+## In-place edits
+- **RV1** Review: VALLEY wire matches Ch. 10 (laid this morning, three kilometers).

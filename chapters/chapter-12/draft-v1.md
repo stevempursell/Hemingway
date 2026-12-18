@@ -1,10 +1,10 @@
 # CHAPTER TWELVE
 
-"Zamir," Anna says, very close in his ear, though she's four kilometers away down the valley in a concrete box by the weir. "Go."
+"Zamir," Anna says, very close in his ear, though she's three kilometers away down the valley in a concrete box by the weir. "Go."
 
 "Yes," he says. "All right."
 
-He puts the receiver back in its cradle in the old green case, which they've set on a flat stone at the foot of the portal, and stands for a moment with his hand on it. The wire runs away from it down the slope in the dusk, a thin black line through the nettles, past the parked Niva and the Deka pickup, all the way down the side valley and round the shoulder of the hill and across the river to the station. Eva's men laid it this afternoon in four hours. He spent the same four hours on his knees in front of a wheel, with a can of oil and a rag.
+He puts the receiver back in its cradle in the old green case, which they've set on a flat stone at the foot of the portal, and stands for a moment with his hand on it. The wire runs away from it down the slope in the dusk, a thin black line through the nettles, past the parked Niva and the Deka pickup, all the way down the side valley and round the shoulder of the hill and across the river to the station. Eva's men laid it this morning. He spent the afternoon on his knees in front of a wheel, with a can of oil and a rag.
 
 The men are sitting on the concrete sill of the portal, waiting for him. There are four of them. Seryozha and Timka are Deka's, contractors from somewhere in the Volga, in orange overalls, with a steel bar each and a canvas bag of spanners. Fanis is seventy-four and lives three houses from Zamir in Nurgali, and has come because Zamir knocked on his door last night and asked him, and Ilgiz has come because his grandfather did. Ilgiz is twenty-three and as big as a wardrobe and keeps taking his phone out of his pocket and looking at it, though there has been no signal in the valley for two days, and putting it back.
 
