@@ -92,3 +92,13 @@
   - Notable fixes: the tape-measure logic, Pasha's air clock, the springs hydrology (the galleries took the springs' water), the remaining O3 hints removed, the sub's route left uncommitted, the listening-rig wiring, and the Ch. 9 to Ch. 10 timeline.
   - Final counts (draft-v1): Ch. 1 4,108; Ch. 2 3,725; Ch. 3 3,386; Ch. 4 3,612; Ch. 5 3,431; Ch. 6 4,434; Ch. 7 3,702; Ch. 8 3,974; Ch. 9 3,650; Ch. 10 3,192. Total 37,214.
 - Open for the author: Ch. 1 approval (AL3, AL4, item 10); story questions O6–O9 for Ch. 11+.
+
+## 2026-12-18 — Ch. 1 approved for Draft; O7/O8 answered
+
+- Author cards: Ch. 1 "Apply all three, then approve"; Pasha "You decide later" (O6 deferred to the Ch. 11 plan); sub route "Clear the slab" (O7); sub comms "Tether" (O8).
+- Applied AL3, AL4 and item 10 to Ch. 1 draft-v1 in place (three commits). 4,071 words.
+- Locked `chapters/chapter-01/approved-draft.md` via `tools/approve.sh chapter-01 1 draft`. Verified: `cmp` identical, 4,071 words, last line read back. Opened `chapters/chapter-01/notes/` (no notes yet).
+- Ledger: Ch. 1 facts added (status approved-draft), checked against the locked text. Canon decisions: 2026-12-18 section. Open decisions: O7 and O8 closed, O6 deferred.
+- `tools/assemble.sh draft` produced `manuscript/book1-draft-approved-20261218-052708.md` (prologue plus Ch. 1, 9,188 words).
+- Made `tools/*.sh` executable (approve.sh calls wordcount.sh directly).
+- Next: wait for the author's read of Ch. 2–10. Ch. 11 planning only on his ask, with O6 and O9 asked in the plan cards.

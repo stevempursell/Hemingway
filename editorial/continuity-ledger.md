@@ -56,7 +56,19 @@ Status `approved-draft` = locked as the first-draft text of record (it can still
 | Antonov's notebook | Small, black, cover softened with age. In Anna's keeping; she thinks of it as not hers. **Antonov died six years ago.** It never names this station | canon | CH1-11 |
 
 
-## Proposed in Ch. 1–10 draft v1 (2026-12-17; NOT approved, author to confirm)
+## Established in Chapter 1 (approved-draft, 2026-12-18)
+| Item | Fact | Status | Source |
+|---|---|---|---|
+| Arrival | Day 1, late August, after a dry month. Anna is based in Minsk and came by train. Billeted with the Yulaevs (a woman, unnamed; a small boy). Fried bread, sour cream, dark wild-hive honey from the husband's cousin "up past the reserve" | approved-draft | Ch. 1 |
+| Ride in | White Deka pickup with a young driver (unnamed). The geophysicist from Novosibirsk (named Gleb in Ch. 7 draft) rides along; Anna forgets his name at once | approved-draft | Ch. 1 |
+| The station | Soviet concrete block on a terrace; a weir with a gauge house; a rusted cableway; Deka's white prefab units, blue containers, a mast with a dish, and a fence with a gate | approved-draft | Ch. 1 |
+| Intake | Badge "MOROZOVA A. — SCIENCE (W2)". Station map with a gray-hatched zone downstream of the weir and up a side valley to the north ("Gray is gray") | approved-draft | Ch. 1 |
+| Eva Reinhardt | About fifty, gray-blonde, accent "German or near it." Has read Anna's Polesia floodplain paper. Data pack: wave-one baseline (flow and conductivity; four downstream sites show only gray cells) and a page from a regional health survey, with illness rates in the river districts a little below national figures | approved-draft | Ch. 1 |
+| Zamir (first sight) | Unnamed in Ch. 1: older, heavyset, canvas jacket patched at the elbows; on the weir, lays his flat palm on the concrete | approved-draft | Ch. 1 |
+| Anna's meter | Old handheld meter with a probe on a coiled cable, hers since her doctorate; cracked case mended with tape; a dead row of pixels across the top. The river reading is written on the Yulaev napkin. "There is less of the mountain in this water than there would be in rain." | approved-draft | Ch. 1 |
+| Antonov | Anna's memory, six years back: a Minsk lecture hall, an old man (unnamed) saying the deep water under these mountains did not behave like water left to itself, and the room deciding to laugh | approved-draft | Ch. 1 |
+
+## Proposed in Ch. 2–10 draft v1 (2026-12-17; NOT approved, author to confirm)
 Details in `editorial/arc-plan-ch02-10.md` and each chapter's `draft-v1-notes.md`.
 
 | Item | Fact | Status | Source |

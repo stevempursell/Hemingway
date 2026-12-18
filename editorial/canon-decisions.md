@@ -68,3 +68,12 @@
 | C5b | **Leena Vahter is introduced in Ch. 1–10** as a wave-2 colleague Anna talks shop with; her aging finding comes later (Ch. 16+), bounded and unstated (CM8, CM10) | Q&A: "Introduce, finding later" | Ch. 4+ |
 | C8 | Plan from the one-line grid beats; no fuller beat sheets required | "the beat sheets should drive what each chapter accomplishes" | Ch. 2+ |
 | Z1 | **Zamir went to the site with Timur** the morning after the prologue and found it changed (the side flow ordinary). **He has told Deka nothing.** It shapes his warnings without being explained. **No causal link** between Timur's find and Deka's arrival | Q&A: "He went; he keeps it" | Ch. 3, 6, 9 |
+
+## 2026-12-18
+
+| ID | Decision | Source |
+|---|---|---|
+| E1-ch01 | **Chapter 1 approved for Draft** from `draft-v1.md` after applying AL3 (cut "She surfaces slowly."), AL4 (cut "face the day") and pass-2 review item 10 (trim the station list, cut the "weak tea" simile, trim the instrument list). Locked as `chapters/chapter-01/approved-draft.md`, 4,071 words | Author card: "Apply all three, then approve" |
+| O7 | **The sub's route: clear the slab.** Once the opened gates calm the water, Ben and Dilya move or break the narrows slab (hydraulic jacks). Engineering works only after Zamir's fix | Author card |
+| O8 | **Sub comms: tether.** The Bathtub pays out a thin cable from the Kitchen, so Anna has a wired line from mission control. The Ch. 13 interference is pulse noise on the wire, plus snag risk | Author card |
+| O6 | **Pasha's fate: deferred.** Keep it open in Ch. 11 planning; ask again at the Ch. 11 plan | Author card: "You decide later" |
