@@ -27,3 +27,6 @@
 - **Pattern sweep:** fragment-run detector: only diegetic text (Sokolov's names, Zamir's notebook).
 - **Causal checklist:** "temporary" is about the reflex and Deka, not a failing system (T3 untouched). The healing wall is observed; Zamir's "growing new skin over a wound" is his metaphor. No vengeance.
 - **Known weaknesses:** S2's interior paragraph ("He has been right…") states the chapter's theme fairly directly; trim candidate. S3 is short.
+
+## In-place edits
+- **RV1** Review: Zamir no longer reads Ben's mind; Ben asks the question himself.
