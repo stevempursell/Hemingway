@@ -35,3 +35,4 @@
 - **RV2** Review: notebook "nearly full" as in Ch. 10.
 - **RV3** Review: Zamir's call retimed to 04:00, from outside, matching the end of Ch. 12.
 - **RV4** Review: Maya reaches the Kitchen while Ben is climbing in, and says so (Ch. 14 knowledge).
+- **RV5** Review: cut Ben's "Later" tease; he first sees the healed seam in Ch. 14.

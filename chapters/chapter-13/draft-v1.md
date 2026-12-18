@@ -188,11 +188,7 @@ Anna has seen it on screens and in stills. She knows it the way you know a face 
 
 "Where's the cut?"
 
-"I'm looking." The thrusters whine and stop and whine. "Got it. Got the seam. That's where we took it. Anna—" He stops.
-
-"What?"
-
-"Nothing. Later. I'm going to come in on it. Dilya wants the can as close to the seam as I can get it, and pointed in, and then I switch it on and the box does the rest when the hum comes up. Distance about fifteen meters. Closing."
+"I'm looking." The thrusters whine and stop and whine. "Got it. Got the seam. That's where we took it. I'm going to come in on it. Dilya wants the can as close to the seam as I can get it, and pointed in, and then I switch it on and the box does the rest when the hum comes up. Distance about fifteen meters. Closing."
 
 On the wire the hum is a long slow pulse now, under everything, the bow drawn and drawn, and Ben's voice comes and goes on top of it like a man talking on a ship's deck in a wind. Anna asks him to repeat his depth twice. She writes it down.
 
