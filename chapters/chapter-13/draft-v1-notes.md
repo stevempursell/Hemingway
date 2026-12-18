@@ -29,3 +29,6 @@
 - **Pattern sweep:** fragment detector run; two pairs merged; the corrective "Not quiet. Dead." rewritten; a future-glimpse clause ("she will hear afterward") cut for POV discipline.
 - **Causal checklist:** the pulse comes as Ben approaches; nobody says he caused it. No vengeance language. Nothing explained about the structure.
 - **Known weaknesses:** Maya's "Oh, it's beautiful" is a strong last line and could read as engineered; the chapter's end leans on Rustam's coat line twice ("I had her coat… I've only got the coat").
+
+## In-place edits
+- **RV1** Review: the board matches Ch. 10 (screwed to the wall, Dilya's labels); the HANGAR line now ends in the Kitchen and replaces "the second line".

@@ -1,6 +1,6 @@
 # CHAPTER THIRTEEN
 
-The telephones are on a plank across two crates, and Anna has written on each of them in marker so that she won't pick up the wrong one in the dark: KITCHEN on the left, VALLEY in the middle, and on the right, smaller, the handset that runs to wherever Maya is, which tonight is the stool beside her. Above the plank, pinned to the gauge-house wall with drawing pins and Dilya's tape, is Dilya's long paper map, the green tangle of the passages the machines drew, running from the Kitchen at the left-hand end to the chamber at the right. Anna has put a clothes peg on it at the Kitchen. When Ben moves, the peg moves.
+The telephones are screwed to the plank on the gauge-house wall under Dilya's strips of tape, KITCHEN, VALLEY and HANGAR. Since this evening the HANGAR line doesn't go to the hangar. Rustam carried it down the adit on its reel when the KITCHEN line became Ben's, so it ends now on a nail beside the Soviet stove, and Anna has written *Rustam* under the tape in pencil so that she won't pick up the wrong one in the dark. Above the plank, pinned to the gauge-house wall with drawing pins and Dilya's tape, is Dilya's long paper map, the green tangle of the passages the machines drew, running from the Kitchen at the left-hand end to the chamber at the right. Anna has put a clothes peg on it at the Kitchen. When Ben moves, the peg moves.
 
 At ten past three the peg hasn't moved and Rustam rings up from the Kitchen.
 
@@ -58,7 +58,7 @@ She writes it down. She turns to tell Maya, and finds Maya with her headphones h
 
 "Where's quieter?"
 
-"The Kitchen," Maya says. "Ben says the pool's gone calm. It's a hundred meters closer and there's no river in it. I'll put the spare hydrophone in the pool and run it up the second line and we'll hear the hum come up like it's in the room."
+"The Kitchen," Maya says. "Ben says the pool's gone calm. It's a hundred meters closer and there's no river in it. I'll put the spare hydrophone in the pool and talk to you on the HANGAR line, and we'll hear the hum come up like it's in the room."
 
 "Maya. No."
 
@@ -74,7 +74,7 @@ Maya looks at her. They have known each other for nine days. On the first of the
 
 Maya puts on her coat. At the door she stops and looks back, at the map on the wall with the peg on it, and at Anna, and seems about to say something, and doesn't.
 
-"The second line," she says instead. "Not the KITCHEN one. The KITCHEN one is Ben's now."
+"The HANGAR line," she says instead. "Not the KITCHEN one. The KITCHEN one is Ben's now."
 
 "I know which line."
 
@@ -84,7 +84,7 @@ Maya puts on her coat. At the door she stops and looks back, at the map on the w
 
 The slab goes at four fifteen. Rustam tells her, and then Ben tells her, breathless, laughing in a way she hasn't heard from him before: they got the bar under it and the jacks under the bar and it rolled, the whole thing, onto its side against the wall of the passage, and there's a gap now that a man can swim through without taking anything off. Dilya has gone through it already with the bag. Ben came back for the Bathtub.
 
-At four twenty-six the second line rings and Leena says "Maya," and hands it over.
+At four twenty-six the HANGAR phone rings and Leena says "Maya," and hands it over.
 
 "I'm here. The hydrophone's in." Maya's voice is close and quick and echoes a little, the stone round her. "It's good. It's quiet. I can hear the hum like a fridge in the next room. Steady. Nothing climbing." A pause. "Rustam has given me his coat. It smells of diesel."
 
@@ -196,7 +196,7 @@ Anna has seen it on screens and in stills. She knows it the way you know a face 
 
 On the wire the hum is a long slow pulse now, under everything, the bow drawn and drawn, and Ben's voice comes and goes on top of it like a man talking on a ship's deck in a wind. Anna asks him to repeat his depth twice. She writes it down.
 
-The second line rings. Leena snatches it and says "Maya," and holds it out, and Anna takes it.
+The HANGAR phone rings. Leena snatches it and says "Maya," and holds it out, and Anna takes it.
 
 "Climbing," says Maya.
 
@@ -222,7 +222,7 @@ Leena picks it up and listens and her face changes and she holds it out to Anna,
 
 She tells him. She takes the receiver away from her mouth and says into the KITCHEN phone, as flatly and clearly as she can, "Ben. Zamir says it's a big one. The springs have stopped," and on the wire she hears Ben say *copy* and something else that the hiss eats.
 
-On the plank, in the open receiver of the second line, very small, Maya is still talking.
+On the plank, in the open receiver of the HANGAR line, very small, Maya is still talking.
 
 Anna puts Zamir down and picks her up.
 
@@ -244,11 +244,11 @@ On the KITCHEN line Ben says something about the arm. On the wall the clothes pe
 
 The gauge house jumps.
 
-It jumps the way a table jumps when someone strikes it hard from below. Anna feels it in her breastbone and her teeth, a single enormous press, and the lamp swings on its hook and the window cracks across from corner to corner with a sound like ice, and the mugs go off the plank and break on the floor, and the clothes peg flies off the wall. On the KITCHEN line there's a wide flat roar, and the wire going white with hiss, and then nothing. On the second line there's a crack, and a sound like a wave breaking in a cave, and Rustam's voice, very far from the phone, shouting.
+It jumps the way a table jumps when someone strikes it hard from below. Anna feels it in her breastbone and her teeth, a single enormous press, and the lamp swings on its hook and the window cracks across from corner to corner with a sound like ice, and the mugs go off the plank and break on the floor, and the clothes peg flies off the wall. On the KITCHEN line there's a wide flat roar, and the wire going white with hiss, and then nothing. On the HANGAR line there's a crack, and a sound like a wave breaking in a cave, and Rustam's voice, very far from the phone, shouting.
 
 Then the KITCHEN line is dead. There's no hiss on it now, and no hum. She says *Ben*, and *Bathtub, gauge house*, and *Ben*, and there's nothing in her ear at all, the perfect blank silence of a wire with nothing on the other end.
 
-On the second line, Rustam comes back to the phone. She can hear him breathing like a man who has been running uphill.
+On the HANGAR line, Rustam comes back to the phone. She can hear him breathing like a man who has been running uphill.
 
 "The pool," he says. "The pool came up. It came up over everything, over the table, I was on the wall, I held the stove. Then it went back. It went back down the hole very fast, like a bath, like when you pull the plug." He stops. His voice is shaking. "She was at the edge with her microphone. I had her coat. I was holding her coat. It came out of my hands."
 
