@@ -106,7 +106,7 @@ He doesn't move for a long time.
 
 The hum is still there. He can feel it through the seat, the long slow thrum coming and going, coming and going. It hasn't stopped, though he had half thought it would, if this worked, the way a man thinks the noise will stop when he kills the engine. It's the same hum it always was, as far as he can tell, the one Maya played them through her laptop speaker in the first week, before any of this, the one that sounded like a finger run round the rim of a glass. He waits eleven minutes, by the clock, and it comes round again, and doesn't climb. He waits another eleven. It comes round, and goes, and doesn't climb.
 
-He doesn't know why, but he has a guess, which is that a thing that has been shoving at the water and feeling the water shove back has, for the first time in three days, felt nothing come back, and has stopped. It's a guess, and he knows it. He sits in the dark with the hum going through him like a slow tide and thinks that he'll let Anna shoot it down, if she wants to, and that he'd like very much to hear her do it.
+He doesn't know why, but he has a guess, an engineer's guess, which is a governor hunting: a loop that overshoots, and gets its own overshoot back off the walls, and overshoots again, round and round, until something damps it. For the first time in three days something has. It's a guess, and he knows it. He sits in the dark with the hum going through him like a slow tide and thinks that he'll let Anna shoot it down, if she wants to, and that he'd like very much to hear her do it.
 
 "Gauge house, Bathtub," he says, out of habit. Nothing. "It worked, Anna. I think. Tell Dilya her can sang."
 
