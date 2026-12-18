@@ -21,6 +21,12 @@
     | 10 | 3,192 |
   - **None are approved.** Each waits for the author's read.
 
+## Reading copies (2026-12-18)
+- **EPUB:** `exports/vodyanoys-rest-draft-2026-12-18.epub` (prologue–Ch. 10, EPUBCheck clean). Rebuild: `bash tools/build-epub.sh`.
+- **Annotation reader artifact:** slug `b1c42444-b585-4fb7-a29f-901122091d67` (private). The author's highlights, notes and suggested edits sync to its db collection `notes`; read them with the artifacts `db_list` tool. Each note has ch, src, build, sp/so/ep/eo (paragraph index and character offsets), quote, kind (hl/note/edit), note, repl. Rebuild data: `python3 tools/build-reader.py`, then republish `exports/reader/index.html` + `book.json` to that slug.
+- **When the author says "pull my reader notes":** file them as deferred notes (approved chapters) or as a revision list (draft chapters). Don't act on them without his go-ahead.
+- **Working branch:** all work is on `Hemingway-Glubina-Draft`, not `main`.
+
 ## Waiting on the author
 1. Ch. 2–10: his read. The invented cast and layout in `editorial/arc-plan-ch02-10.md` are proposed, not canon. These include Dilya, Pasha, Bortnik, Gleb, Galina, the Kitchen, the Bell, the north-gallery sluice gates and the Bathtub.
 2. **Story questions for Ch. 11+:** O7 (clear the slab) and O8 (tether) were answered 2026-12-18. O6 (Pasha's fate) is deferred: ask at the Ch. 11 plan. O9 (who goes into the gallery with Zamir) is open: ask at the Ch. 11 plan.

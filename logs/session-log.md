@@ -102,3 +102,6 @@
 - `tools/assemble.sh draft` produced `manuscript/book1-draft-approved-20261218-052708.md` (prologue plus Ch. 1, 9,188 words).
 - Made `tools/*.sh` executable (approve.sh calls wordcount.sh directly).
 - Next: wait for the author's read of Ch. 2–10. Ch. 11 planning only on his ask, with O6 and O9 asked in the plan cards.
+- Built reading copies at the author's request: EPUB (`tools/build-epub.sh`, via a sub-agent) and a private annotation-reader artifact with db-synced notes (`tools/build-reader.py`). See STATUS "Reading copies".
+- FMT1: fixed 9 scene breaks in Ch. 2–5 draft-v1 (missing blank line before `***`), one commit per chapter, wording unchanged.
+- Author asked to move the work to a cloud project connected to the repo. No such project exists yet, and this session can't create one.
