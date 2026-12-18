@@ -30,3 +30,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R6** Cut the setup pointing at the submarine (l. 145).
 - **R7** "That particular cold always takes him somewhere…" changed to "The cold takes him to a steel deck"; cut the officers simile (l. 149). The grandfather line is kept: it's character, not explanation.
 - **R8** Small cuts: "He thinks about that more than he should."; "less than half a liter"; the ghost-wall recap.
+- **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.

@@ -55,6 +55,7 @@ Pasha sends Kefir round again. The extra wall is gone. The tank on the screen is
 "Then I'm buying everybody a second lunch."
 
 Up on the terrace, the generator shed kicks over to its daytime load with a cough and a rising whine. The mist has started lifting off the tank. Through the clearing surface Ben can see all the way to the bottom, to the silt line the Soviets left and the pale stones the river carried in when they flooded it last month, and the yellow machine sliding over them with its shadow keeping pace below.
+
 ***
 
 Adit 3 goes into the hill from the back of the old station, behind a steel door that Deka has painted blue and fitted with a keypad and that still has the Soviet stencil showing through the paint underneath, a number and a word Ben has been told means *ventilation*. Inside, the tunnel is just high enough to walk upright if you're not him. He walks it with his head tipped forward like a man looking for his keys, a cable drum on his shoulder, Dilya ahead of him with the trolley and the batteries, and the new lights Deka strung along the ceiling in the spring throwing his shadow down the floor in front of him and then behind, over and over.
@@ -138,6 +139,7 @@ She stands up and puts the meter back in her pocket. "It's very clean," she says
 "She's fun," Ben says, when the sound of their boots has faded up the tunnel.
 
 Dilya is already unpacking the logger. "She's right about Pasha," she says.
+
 ***
 
 The hangar is a white fabric shed on a steel frame at the end of the terrace, put up in a day in May by a crew from Kazan who never stopped talking about football, and in the evenings, with the work lights on inside, it glows on the hillside like a paper lantern. Ben likes it in there after dinner. The generator noise is muffled by the fabric, the river noise comes through it, and the whole place smells of epoxy and wet rope and the coffee he's not supposed to make on the soldering bench.
