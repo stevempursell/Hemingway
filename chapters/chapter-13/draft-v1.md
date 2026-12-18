@@ -138,7 +138,7 @@ Leena has her hand over her mouth.
 
 "Is he all right?"
 
-"He's thin. He's—yeah. He's alive. He's sitting up." Ben breathes out, long. "Dilya's giving me the signal. She's going to wait for me to be well past and then she'll bring him out. She's got him."
+"He's thin. He's—yeah. He's alive. He's sitting up." Ben breathes out, long. "Dilya's giving me the signal. She's going to keep him there till I'm back. She's not moving him with the water like this. She's got him."
 
 "Tell her—" Anna starts, and then doesn't know what to tell her, and says instead, "Tell her I'm writing it down."
 
