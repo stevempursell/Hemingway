@@ -48,7 +48,7 @@ She doesn't stop when he comes in. He stands on the other side of the bench and 
 
 "Eva told you," he says.
 
-"Eva asked me to come and see her at two. I'm not going to." She puts the iron in the box. "I've seen the list. Sokolov showed me. He shows everyone everything, have you noticed? Very correct. My name was at the top."
+"Eva asked me to come and see her at two. I'm not going to." She puts the iron in the box. "Eva's assistant told me why. My name was at the top of your list."
 
 "It was the first thing I wrote."
 

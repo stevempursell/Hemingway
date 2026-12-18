@@ -26,3 +26,6 @@
 - **Causal checklist:** the interval drift is observation only, with no interpretation (T3/forbidden #5); no superconductivity shown; blackout implied by procedure (Granit, gatehouse, confidentiality), not announced.
 - **Arc-plan Q5 (afterward):** Anna confined, then sent home with her knowledge; Zamir gone with the stories; Dilya home; Pasha recovering; Ben inside.
 - **Known weaknesses:** "the color of the Lampshells" may be one rhyme too neat. S1 is short; the contract reading could carry one more beat of Ben's doubt.
+
+## In-place edits
+- **RV1** Review: Dilya learns of the list from Eva's request, not from Sokolov.
