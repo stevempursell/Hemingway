@@ -69,3 +69,36 @@
 - 2026-10-19: author raised the Bechdel test. Ch. 1 plan v2 amended in place: Eva at intake (CH1-13), Antonov touches 3→2 (CH1-14). Lesson recorded; plan-chapter check added.
 - 2026-10-19: Ch. 1 plan approved ("Let's see the draft"). Drafted v1 in 4 scene files, 4,489 words; author text verbatim; editorial review v1 (5 small cuts proposed, none applied).
 - 2026-10-19: author flagged staccato fragment runs as AI-sounding (the example was from his own snippet). Rule plus detector added. Swept Ch. 1 v1 in place (4 commits), author lines included and listed in notes. 4,513 words.
+
+## 2026-12-17 — Session: Ch. 1 revision; Ch. 2–10 drafted
+
+- Checked Drive and Claude history for newer Glubina material. Drive's newest file (2026-07-18) is already in the repo. The F: drive can't be reached from the cloud. The author chose a working branch, `Hemingway-Glubina-Draft` (created, pushed, now the working copy).
+- Author decisions, recorded in canon-decisions as 2026-12-17:
+  - B1: one revision pass on Ch. 1.
+  - B2: Ch. 2–10 drafted straight through.
+  - B3: 2,000–4,000 words per chapter; the beat sheets drive.
+  - T1: present tense for all POVs.
+  - C6: follow the grid.
+  - C5a and C5b: Maya and Leena placement.
+  - C8: plan from the one-line beats.
+  - Z1: Zamir visited the prologue site and keeps it to himself.
+- Ch. 1: pass-2 review fixes plus author lines AL1 and AL2 applied in place. 4,108 words. Not locked; awaiting "approve for Draft".
+- Wrote `editorial/arc-plan-ch02-10.md` (timeline, layout, invented cast, crisis logic, restraint rules).
+- Drafted Ch. 2–10, each with an outline, scene files, an assembled `draft-v1.md` and notes. Pattern checker run on every scene.
+- Independent reviews of Ch. 2–4 and Ch. 5–7: all fixes applied in place, 49 commits.
+  - Notable fixes: the data path (relay plus wire), the hydrophone continuity, a cut "Pasha's been drinking it for months" (healing plant), "it answered" changed to "it went off", the adit (steel arches and mesh), the phone lines, a vengeance hint removed from the legend, and the survey-mark paragraph cut (near O3).
+- Ch. 8–10 independent review launched (see below).
+- Ch. 8–10 independent review done. All fixes applied in place (25 commits including one Ch. 6 knock-on).
+  - Notable fixes: the tape-measure logic, Pasha's air clock, the springs hydrology (the galleries took the springs' water), the remaining O3 hints removed, the sub's route left uncommitted, the listening-rig wiring, and the Ch. 9 to Ch. 10 timeline.
+  - Final counts (draft-v1): Ch. 1 4,108; Ch. 2 3,725; Ch. 3 3,386; Ch. 4 3,612; Ch. 5 3,431; Ch. 6 4,434; Ch. 7 3,702; Ch. 8 3,974; Ch. 9 3,650; Ch. 10 3,192. Total 37,214.
+- Open for the author: Ch. 1 approval (AL3, AL4, item 10); story questions O6–O9 for Ch. 11+.
+
+## 2026-12-18 — Ch. 1 approved for Draft; O7/O8 answered
+
+- Author cards: Ch. 1 "Apply all three, then approve"; Pasha "You decide later" (O6 deferred to the Ch. 11 plan); sub route "Clear the slab" (O7); sub comms "Tether" (O8).
+- Applied AL3, AL4 and item 10 to Ch. 1 draft-v1 in place (three commits). 4,071 words.
+- Locked `chapters/chapter-01/approved-draft.md` via `tools/approve.sh chapter-01 1 draft`. Verified: `cmp` identical, 4,071 words, last line read back. Opened `chapters/chapter-01/notes/` (no notes yet).
+- Ledger: Ch. 1 facts added (status approved-draft), checked against the locked text. Canon decisions: 2026-12-18 section. Open decisions: O7 and O8 closed, O6 deferred.
+- `tools/assemble.sh draft` produced `manuscript/book1-draft-approved-20261218-052708.md` (prologue plus Ch. 1, 9,188 words).
+- Made `tools/*.sh` executable (approve.sh calls wordcount.sh directly).
+- Next: wait for the author's read of Ch. 2–10. Ch. 11 planning only on his ask, with O6 and O9 asked in the plan cards.

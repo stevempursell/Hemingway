@@ -51,6 +51,40 @@ Status `approved-draft` = locked as the first-draft text of record (it can still
 | Ben | On site since wave 1 (Lampshells) | canon | CH1-6 |
 | Zamir | Deka's sidelined local geological consultant | canon | CH1-7 |
 | Antonov | Worked at this station. No physical trace; Anna knows | canon | CH1-8 |
-| Tense | Anna's chapters: **present**. Prologue: past. Ben/Zamir: TBD (T1) | canon | CH1-9 |
+| Tense | **Present for all POVs** (Anna, Ben, Zamir). Prologue: past | canon | CH1-9; T1 (2026-12-17) |
 | Billeting | Wave-2 staff are lodged with village families. Anna is with **the Yulaevs** (Bashkir; a child at home). Deka driver pickup | canon | CH1-10 |
 | Antonov's notebook | Small, black, cover softened with age. In Anna's keeping; she thinks of it as not hers. **Antonov died six years ago.** It never names this station | canon | CH1-11 |
+
+
+## Established in Chapter 1 (approved-draft, 2026-12-18)
+| Item | Fact | Status | Source |
+|---|---|---|---|
+| Arrival | Day 1, late August, after a dry month. Anna is based in Minsk and came by train. Billeted with the Yulaevs (a woman, unnamed; a small boy). Fried bread, sour cream, dark wild-hive honey from the husband's cousin "up past the reserve" | approved-draft | Ch. 1 |
+| Ride in | White Deka pickup with a young driver (unnamed). The geophysicist from Novosibirsk (named Gleb in Ch. 7 draft) rides along; Anna forgets his name at once | approved-draft | Ch. 1 |
+| The station | Soviet concrete block on a terrace; a weir with a gauge house; a rusted cableway; Deka's white prefab units, blue containers, a mast with a dish, and a fence with a gate | approved-draft | Ch. 1 |
+| Intake | Badge "MOROZOVA A. — SCIENCE (W2)". Station map with a gray-hatched zone downstream of the weir and up a side valley to the north ("Gray is gray") | approved-draft | Ch. 1 |
+| Eva Reinhardt | About fifty, gray-blonde, accent "German or near it." Has read Anna's Polesia floodplain paper. Data pack: wave-one baseline (flow and conductivity; four downstream sites show only gray cells) and a page from a regional health survey, with illness rates in the river districts a little below national figures | approved-draft | Ch. 1 |
+| Zamir (first sight) | Unnamed in Ch. 1: older, heavyset, canvas jacket patched at the elbows; on the weir, lays his flat palm on the concrete | approved-draft | Ch. 1 |
+| Anna's meter | Old handheld meter with a probe on a coiled cable, hers since her doctorate; cracked case mended with tape; a dead row of pixels across the top. The river reading is written on the Yulaev napkin. "There is less of the mountain in this water than there would be in rain." | approved-draft | Ch. 1 |
+| Antonov | Anna's memory, six years back: a Minsk lecture hall, an old man (unnamed) saying the deep water under these mountains did not behave like water left to itself, and the room deciding to laugh | approved-draft | Ch. 1 |
+
+## Proposed in Ch. 2–10 draft v1 (2026-12-17; NOT approved, author to confirm)
+Details in `editorial/arc-plan-ch02-10.md` and each chapter's `draft-v1-notes.md`.
+
+| Item | Fact | Status | Source |
+|---|---|---|---|
+| Timeline | Late August. Day 1 Ch. 1 · Day 4 Ch. 2 · Day 5 Ch. 3 · Day 6 Ch. 4 · Day 9 Ch. 5 · Day 12 Ch. 6 · Day 12–13 Ch. 7 · Day 13 Ch. 8 · Day 13–14 Ch. 9 · Day 14 Ch. 10 | proposed | arc plan |
+| Adit 3 / Kitchen / Bell | Soviet adit behind a blue keypad door: steel arches and Deka mesh, drainage channel on the left. The Kitchen is a dry chamber with a crushed-stone floor, a Soviet stove and a sump. The Bell is an air pocket about 100 m in, with the relay, an emergency cache and a hydrophone | proposed | Ch. 2, 4, 6 |
+| Data path | Lampshells are untethered. They talk to the Bell relay, which is wired to the Kitchen by the telephone pair | proposed | Ch. 2, 4 (review fixes) |
+| Field phones | Green Soviet crank sets: Kitchen–Bell, Kitchen–surface (up-adit post), and a line to the gauge house. A dozen more were found behind the station boiler (Ch. 10) | proposed | Ch. 6, 8, 10 |
+| Invented cast | Dilyara "Dilya" Sabitova (Ben's deputy, Ufa, Bashkir); Pasha Grekov (operator, trapped in the Bell from Ch. 6); Bortnik (ops director); Gleb Arkadyevich (Novosibirsk geophysicist); Galina (safety officer, Perm); Ilya Sokolov (security, controls the satellite link) | proposed | Ch. 2–8 |
+| Lampshells | Babushka, Tolstoy, Kefir. Babushka and Kefir were lost in the chamber in Ch. 6 (Kefir holding the cut flake); Tolstoy was lost under the narrows slab in Ch. 8 | proposed | Ch. 5–8 |
+| The structure | Pale layered lattice the color of old piano keys, with folds, cells and seams; loose plates on a ledge below a seam. Never named Shulganite in Ch. 2–10 | proposed | Ch. 5 |
+| The hum | Repeats about every 11 minutes (matching Zamir's strips); too low to hear; loudest near the structure | proposed | Ch. 3–5 |
+| The pulse | Felt in the chest; kills many electronics (no rule found); standing grid ripples on the weir pool for about half an hour. Repeats every few hours, smaller; set off early by sonar (Anna: "reflex"). Near-source shape: one shove, then smaller copies | proposed | Ch. 6, 7, 10 |
+| Narrows slab | New slab at the narrows between the Kitchen and the Bell; the gap is about shoebox height | proposed | Ch. 8 |
+| Pasha's clock | Air (scrubber canisters) is the limit. The Ministry rescue team arrives "a day after his air runs out" (Nurgali bridge pier cracked). He is "on his last canister" at the Ch. 10 go | proposed | Ch. 8, 10 |
+| North gallery | Station drainage galleries driven after the 1957 flood, running north and coming out behind the side-valley springs (they took the springs' water). Gates N1–N4 (wheel at the mouth plus three inside), closed routinely when the station shut. The side-valley springs have been dry since. A "Seepage" point near the deep passage past the Bell. Plumbing only | proposed | Ch. 9 |
+| The Bathtub | Deka's one-person cave sub (white hull, acrylic bubble), under a tarp in the hangar; rated deeper than anything here. Ben will take it | proposed | Ch. 2, 9 |
+| Plan (Ch. 9–10) | GATES — Zamir. NUMBERS — Anna. BATHTUB — Ben. The emitter is Maya's calibration underwater loudspeaker with Dilya's trigger box, keyed to the hum's rise. Mission control is in the gauge house. Ch. 10 ends with "Zamir. Go." | proposed | Ch. 9–10 |
+| Zamir | Lives in Nurgali (larch table made by his grandfather). Has his father's gray survey volumes. Hand-wound watch. Drives a Niva | proposed | Ch. 3, 6, 9 |

@@ -1,15 +1,30 @@
 # STATUS
 
-**Updated:** 2026-10-18
+**Updated:** 2026-12-18 · **Working branch:** `Hemingway-Glubina-Draft`
 
 - **Book stage:** First draft. Chapters are approved for **Draft** one at a time. Each chapter's deferred notes collect in `chapters/<ch>/notes/` for the end-of-draft revision (CM12).
-- **Draft-approved chapters:** **Prologue, "The White Vein"** (`chapters/prologue/approved-draft.md`, from v5, 5,117 words, 2026-10-18). Deferred notes: 1 file (`chapters/prologue/notes/`).
+- **Draft-approved chapters:** **Prologue, "The White Vein"** (`chapters/prologue/approved-draft.md`, 5,117 words); **Chapter 1** (`chapters/chapter-01/approved-draft.md`, 4,071 words; locked 2026-12-18 after AL3, AL4 and item 10). First-draft manuscript: `manuscript/book1-draft-approved-20261218-052708.md` (9,188 words).
 - **Final-approved chapters:** none.
-- **Current chapter:** Chapter 1 (Anna). **Phase D: draft v1, 4439 words, fragment sweep and all 5 review cuts applied. AWAITING AUTHOR: notes or approve for Draft.**
+- **Chapters 2–10:** drafted straight through (B2) from `editorial/arc-plan-ch02-10.md` and per-chapter `outline.md` files.
+  - Independent editorial reviews of **Ch. 2–4, 5–7 and 8–10** are done, with all fixes applied in place (one commit each, logged in each chapter's notes).
+  - Word counts (tools/wordcount.sh, draft-v1):
+    | Ch. | Words |
+    |---|---|
+    | 2 | 3,725 |
+    | 3 | 3,386 |
+    | 4 | 3,612 |
+    | 5 | 3,431 |
+    | 6 | 4,434 |
+    | 7 | 3,702 |
+    | 8 | 3,974 |
+    | 9 | 3,650 |
+    | 10 | 3,192 |
+  - **None are approved.** Each waits for the author's read.
 
 ## Waiting on the author
-1. His read of Ch. 1 draft v1, and the 5 small cuts in `editorial-review-v1.md`.
-2. Standing open items that affect Chapter 1: C8 (only one-line beats exist for Ch. 1–20), C2 and C3 (Anna's patronymic and parents), C5 and C6 (Maya/Leena placement; isolated underground vs mission control), O4 (burned-valley slot). See `editorial/open-decisions.md`.
+1. Ch. 2–10: his read. The invented cast and layout in `editorial/arc-plan-ch02-10.md` are proposed, not canon. These include Dilya, Pasha, Bortnik, Gleb, Galina, the Kitchen, the Bell, the north-gallery sluice gates and the Bathtub.
+2. **Story questions for Ch. 11+:** O7 (clear the slab) and O8 (tether) were answered 2026-12-18. O6 (Pasha's fate) is deferred: ask at the Ch. 11 plan. O9 (who goes into the gallery with Zamir) is open: ask at the Ch. 11 plan.
+3. Standing open items: C2, C3, O3, O4 (`editorial/open-decisions.md`).
 
 ## Next planned action
-Apply his notes (in place unless major), then approve for Draft (`approve-chapter chapter-01 1 draft`). Before planning Ch. 2, ask T1 (Ben's tense).
+Wait for the author's read of Ch. 2–10 (approve for Draft, or notes). When he asks for Ch. 11, run `plan-chapter chapter-11` and put O6 and O9 to him in the plan's question cards.

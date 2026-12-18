@@ -43,12 +43,16 @@ Full wording and defaults are in `chapters/prologue/outline.md` §8.
 | O3 | Radioactive legacy: canon? source? link to Zamir's father? | OPEN |
 | O4 | Burned-valley tributary: Book 1 slot and POV | OPEN |
 | O5 | Confirm the writer's reading that the healing is bounded and weakening | CLOSED 2026-10-15: yes, bounded |
+| O6 | Pasha's rescue (Ch. 11+): does he get out, how, and when? He's on his last canister at the Ch. 10 go; the team arrives a day after his air runs out (Ch. 8) | OPEN; DEFERRED by the author 2026-12-18: ask again at the Ch. 11 plan |
+| O7 | The Bathtub's route to the chamber past the narrows slab (Ch. 8): clear the slab, another way in, or something else? | CLOSED 2026-12-18: clear the slab (canon-decisions O7) |
+| O8 | How Anna talks to Ben in the sub (tether, through-water phone, other); Ch. 13 has "comms interference" | CLOSED 2026-12-18: tether (canon-decisions O8) |
+| O9 | Who goes into the north gallery with Zamir (Ch. 12) | OPEN (raised 2026-12-17) |
 
 ## Style (2026-10-19)
 
 | ID | Question | Status |
 |---|---|---|
-| T1 | Tense for Ben's and Zamir's POV chapters (Anna is present tense, CH1-9) | OPEN: ask before planning Ch. 2 |
+| T1 | Tense for Ben's and Zamir's POV chapters (Anna is present tense, CH1-9) | CLOSED 2026-12-17: present for everyone |
 
 ## Canon gaps for later chapters (not blocking the prologue)
 
@@ -58,7 +62,7 @@ Full wording and defaults are in `chapters/prologue/outline.md` §8.
 | C2 | Anna's patronymic: the rename doc uses "Anna Sergeyevna." Canon? | OPEN |
 | C3 | Anna's parents: father a river-transport mechanic or a hydraulic technician? Mother a teacher or medical worker? | OPEN |
 | C4 | Step 3 has Zamir exit Book 1 "disappears into the resistance" while the grid has Ch. 18 "copying data." Compatible; confirm the Book 1 end state | OPEN |
-| C5 | Step 2's Maya Orlova death and Leena Vahter's aging finding aren't placed in the Ch. 1–20 grid. Where do they go? | OPEN |
-| C6 | Step 2 Beat 5 has the trio "isolated underground." The grid has Anna as mission control at camp (Ch. 10, 13). Which? | OPEN |
+| C5 | Step 2's Maya Orlova death and Leena Vahter's aging finding aren't placed in the Ch. 1–20 grid. Where do they go? | CLOSED 2026-12-17: Maya intro Ch. 4, dies after Ch. 10; Leena introduced in Ch. 1–10, finding Ch. 16+ |
+| C6 | Step 2 Beat 5 has the trio "isolated underground." The grid has Anna as mission control at camp (Ch. 10, 13). Which? | CLOSED 2026-12-17: follow the grid |
 | C7 | The Alignment Hypothesis (Resonant doc): canon, or discarded? It fits the "larger, longer-running cause" (O2) but is **not adopted** | OPEN |
-| C8 | Only one-line beats exist for Ch. 1–20. Fuller beat sheets needed, or should planning work from the one-liners? | OPEN |
+| C8 | Only one-line beats exist for Ch. 1–20. Fuller beat sheets needed, or should planning work from the one-liners? | CLOSED 2026-12-17: plan from the one-liners |

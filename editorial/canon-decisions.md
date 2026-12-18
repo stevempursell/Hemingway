@@ -54,3 +54,26 @@
 | CH1-13 | **Eva Reinhardt runs Anna's intake in person** in Ch. 1 (replacing the writer's Sokolov choice). Anna and Eva talk about the work | Q&A after the author asked "Is it a failure of the bechdel test that she keeps thinking of a man": "Eva at intake" | Ch. 1 S2 |
 | CH1-14 | **Antonov touches in Ch. 1 cut to two** (the notebook in S0; the claim surfacing in S4). That he worked at the station (CH1-8) stays canon but **isn't voiced in Ch. 1** | Q&A: "Fewer Antonov touches" | Ch. 1 |
 | CH1-15 | Chapter 1 plan v2 approved | "Let's see the draft" (2026-10-19) | Ch. 1 |
+
+## 2026-12-17 (chat: "finish Chapter 1 and write the first 10 chapters"; guided Q&A)
+
+| ID | Decision | Author's words | Affects |
+|---|---|---|---|
+| B1 | **Ch. 1 gets one more revision pass** before approval for Draft. (Approval itself still needs his explicit "approve for Draft.") | Q&A: "One revision pass first" | Ch. 1 |
+| B2 | **Ch. 2–10 are drafted straight through.** Plans are written to file but not gated; the writer self-reviews and continues, stopping only for canon gaps or story choices, asked in chat. Supersedes the per-chapter plan gate and Phase D stop **for this batch** | "Ask questions here in the chat when you need guidance"; Q&A: "Straight through" | workflow, Ch. 2–10 |
+| B3 | **Chapter length 2,000–4,000 words**; the beat sheets drive what each chapter accomplishes (replaces the 3,000–5,000 baseline) | "A good rule of thumb for chapter length in adult fiction is 2,000 to 4,000 words per chapter, but the beat sheets should drive what each chapter accomplishes." | all chapters; CLAUDE.md §4; principles §7 |
+| T1 | **Present tense for every POV** (Ben and Zamir as well as Anna). The approved prologue stays past | Q&A: "Present for everyone" | Ch. 2+ |
+| C6 | **Follow the grid** for Act II: the camp is damaged and cut off; a submersible operator is trapped below (Ch. 8); Zamir and Ben go down; **Anna is mission control at the surface** by Ch. 10. Step 2's "trio isolated underground" is superseded (the bible is newer: July 18 vs May 6, 2026) | Asked "Which is more recent?"; then "Follow the grid" | Ch. 6–15 |
+| C5a | **Maya Orlova is introduced in Ch. 4** (the first deep run) and **dies after Ch. 10** (Act II, around Ch. 12–13) | Q&A: "Intro Ch. 4, dies after Ch. 10" | Ch. 4–13 |
+| C5b | **Leena Vahter is introduced in Ch. 1–10** as a wave-2 colleague Anna talks shop with; her aging finding comes later (Ch. 16+), bounded and unstated (CM8, CM10) | Q&A: "Introduce, finding later" | Ch. 4+ |
+| C8 | Plan from the one-line grid beats; no fuller beat sheets required | "the beat sheets should drive what each chapter accomplishes" | Ch. 2+ |
+| Z1 | **Zamir went to the site with Timur** the morning after the prologue and found it changed (the side flow ordinary). **He has told Deka nothing.** It shapes his warnings without being explained. **No causal link** between Timur's find and Deka's arrival | Q&A: "He went; he keeps it" | Ch. 3, 6, 9 |
+
+## 2026-12-18
+
+| ID | Decision | Source |
+|---|---|---|
+| E1-ch01 | **Chapter 1 approved for Draft** from `draft-v1.md` after applying AL3 (cut "She surfaces slowly."), AL4 (cut "face the day") and pass-2 review item 10 (trim the station list, cut the "weak tea" simile, trim the instrument list). Locked as `chapters/chapter-01/approved-draft.md`, 4,071 words | Author card: "Apply all three, then approve" |
+| O7 | **The sub's route: clear the slab.** Once the opened gates calm the water, Ben and Dilya move or break the narrows slab (hydraulic jacks). Engineering works only after Zamir's fix | Author card |
+| O8 | **Sub comms: tether.** The Bathtub pays out a thin cable from the Kitchen, so Anna has a wired line from mission control. The Ch. 13 interference is pulse noise on the wire, plus snag risk | Author card |
+| O6 | **Pasha's fate: deferred.** Keep it open in Ch. 11 planning; ask again at the Ch. 11 plan | Author card: "You decide later" |

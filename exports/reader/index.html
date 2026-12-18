@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vodyanoy's Rest: draft reader</title>
+<meta name="claude:search" content="A private book reader for a novel manuscript in draft, laid out for reading on a phone. The reader moves chapter by chapter, adjusts text size and spacing, and lets the reader select text to highlight it, attach a note, or suggest replacement wording. All annotations are listed in a notes panel and can be copied as Markdown. It resembles an e-book app with margin notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1416);--ink:light-dark(#1b2226,#dde4e7);--mut:light-dark(#5d6a71,#93a2a9);
+--line:light-dark(#e3e8eb,#253035);--acc:light-dark(#0b5a6e,#6cc6dc);--accink:light-dark(#ffffff,#06242c);
+--bar:light-dark(#0b3f4d,#d8eef3);--barink:light-dark(#ffffff,#0b2a33);
+--hl:light-dark(#ffe58a,#5c4d10);--nt:light-dark(#c6e6f0,#1d4a56);--ed:light-dark(#ffd0c8,#63271f);
+--fs:19px;--lh:1.6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+button,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;padding:0 14px}
+button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.pri{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
+button.ghost{border-color:transparent}
+#top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+#top .row{display:flex;align-items:center;gap:4px;max-width:900px;margin:0 auto;padding:4px 8px}
+#where{flex:1;text-align:center;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border:0}
+#where small{display:block;font-weight:400;color:var(--mut);font-size:12px;line-height:1.2}
+#prog{height:3px;background:var(--acc);width:0;transition:width .15s}
+#nbadge{display:inline-block;min-width:1.6em;padding:0 5px;border-radius:9px;background:var(--acc);color:var(--accink);font-size:12px;font-weight:600;line-height:1.6em;text-align:center;margin-inline-start:4px}
+#sync{width:9px;height:9px;border-radius:50%;background:var(--mut);display:inline-block;margin-inline-start:6px;vertical-align:middle}
+#sync.ok{background:#2a9d68}#sync.warn{background:#d98a1c}
+main{padding:0 20px 140px}
+#text{max-width:34em;margin:0 auto;font-family:Literata,Georgia,serif;font-size:var(--fs);line-height:var(--lh);hyphens:auto;-webkit-hyphens:auto}
+:root[data-face=sans] #text{font-family:Inter,system-ui,sans-serif;font-size:calc(var(--fs) - 1px)}
+#text p{margin:0;text-indent:1.4em}
+#text .chap+p,#text hr+p{text-indent:0}
+#text hr.brk{border:0;height:1.6em;margin:.6em 0;text-align:center}
+#text hr.brk::after{content:"⁂";color:var(--mut);font-size:.9em}
+.chap{padding:14vh 0 2.2em;text-align:center}
+.chap h1{font-size:clamp(32px,7vw,48px);line-height:1.05;font-weight:600;margin:0}
+.chap h2{font-size:1.15em;font-style:italic;font-weight:400;margin:.5em 0 0;color:var(--mut)}
+.chap .status{font:13px/1.4 Inter,system-ui,sans-serif;color:var(--mut);margin:0 0 1.2em;text-indent:0}
+mark.a{color:inherit;border-radius:2px;cursor:pointer;padding:0}
+mark.k-hl{background:var(--hl)}
+mark.k-note{background:var(--nt);border-bottom:2px solid var(--acc)}
+mark.k-edit{background:var(--ed);text-decoration:line-through;text-decoration-color:light-dark(#b03a2e,#ff9b8f);text-decoration-thickness:1.5px}
+mark.flash{outline:3px solid var(--acc);outline-offset:2px}
+#endnav{max-width:34em;margin:3em auto 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mut)}
+#endnav .next{margin-inline-start:auto}
+#loading{max-width:34em;margin:30vh auto;text-align:center;color:var(--mut)}
+#selbar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%) translateY(140%);z-index:30;display:flex;gap:4px;padding:6px;border-radius:16px;background:var(--bar);color:var(--barink);box-shadow:0 6px 24px rgb(0 0 0 / .25);transition:transform .18s;user-select:none;-webkit-user-select:none}
+#selbar.on{transform:translateX(-50%) translateY(0)}
+#selbar button{border:0;color:var(--barink);font-weight:600;padding:0 14px}
+#selbar i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:7px;vertical-align:-1px}
+.scrim{position:fixed;inset:0;background:rgb(0 0 0 / .35);z-index:40;display:none}
+.scrim.on{display:block}
+.drawer{position:fixed;top:0;bottom:0;right:0;width:min(440px,100%);background:var(--bg);z-index:41;transform:translateX(105%);transition:transform .2s;display:flex;flex-direction:column;border-inline-start:1px solid var(--line)}
+.drawer.on{transform:none}
+.drawer header{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.drawer header h2{flex:1;margin:0;font-size:18px}
+.drawer .body{overflow:auto;flex:1;padding:8px 14px 20px}
+.drawer footer{padding:10px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.toc button{display:flex;width:100%;text-align:start;align-items:center;gap:10px;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 4px;min-height:56px}
+.toc button b{display:block;font-weight:600}
+.toc button small{color:var(--mut)}
+.toc button.cur b{color:var(--acc)}
+.toc .n{margin-inline-start:auto;font-size:13px;color:var(--mut);white-space:nowrap}
+.seg{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0 10px}
+.seg button{min-height:36px;padding:0 12px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.item{border-bottom:1px solid var(--line);padding:12px 0}
+.item .meta{font-size:12px;color:var(--mut);display:flex;gap:8px;align-items:center}
+.item .kind{font-weight:600;border-radius:5px;padding:0 6px}
+.kind.hl{background:var(--hl)}.kind.note{background:var(--nt)}.kind.edit{background:var(--ed)}
+.item q{display:block;font-family:Literata,Georgia,serif;font-style:italic;margin:6px 0;quotes:"“" "”"}
+.item .txt{white-space:pre-wrap;margin:4px 0}
+.item .repl{font-family:Literata,Georgia,serif;white-space:pre-wrap;margin:4px 0}
+.item .acts{display:flex;gap:6px;margin-top:6px}
+.item .acts button{min-height:36px;font-size:14px}
+.orph{color:#b5651d;font-size:12px}
+.empty{color:var(--mut);padding:24px 0}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:42;background:var(--bg);border-top:1px solid var(--line);border-radius:18px 18px 0 0;padding:14px 16px max(16px,env(safe-area-inset-bottom));max-height:88vh;overflow:auto;transform:translateY(105%);transition:transform .2s;max-width:640px;margin:0 auto;box-shadow:0 -8px 30px rgb(0 0 0 / .2)}
+#sheet.on{transform:none}
+#sheet blockquote{margin:6px 0 12px;padding:8px 12px;border-inline-start:3px solid var(--acc);font-family:Literata,Georgia,serif;font-style:italic;max-height:8.5em;overflow:auto}
+#sheet label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+#sheet textarea{width:100%;min-height:90px;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;resize:vertical}
+#replText{font-family:Literata,Georgia,serif}
+#sheet .btns{display:flex;gap:8px;margin-top:12px}
+#sheet .btns .pri{margin-inline-start:auto}
+#prefs{position:fixed;top:58px;right:8px;z-index:42;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 8px 30px rgb(0 0 0 / .18);display:none;width:min(300px,calc(100% - 16px))}
+#prefs.on{display:block}
+#prefs .lbl{font-size:13px;color:var(--mut);margin-top:6px}
+#prefs .sz{display:flex;align-items:center;gap:10px}
+#prefs .sz span{flex:1;text-align:center}
+#toast{position:fixed;left:50%;top:70px;transform:translateX(-50%);background:var(--bar);color:var(--barink);padding:8px 14px;border-radius:10px;font-size:14px;z-index:50;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="top">
+  <div class="row">
+    <button id="tocBtn" class="ghost" aria-label="Contents">☰</button>
+    <button id="where" class="ghost" aria-label="Contents">Vodyanoy's Rest<small>Loading</small></button>
+    <button id="prefBtn" class="ghost" aria-label="Text settings">Aa</button>
+    <button id="notesBtn" class="ghost" aria-label="Notes">Notes<span id="nbadge">0</span><span id="sync" title="Sync status"></span></button>
+  </div>
+  <div id="prog"></div>
+</div>
+
+<main>
+  <div id="loading">Loading the manuscript…</div>
+  <article id="text" aria-live="off"></article>
+  <nav id="endnav"></nav>
+</main>
+
+<div id="selbar" role="toolbar" aria-label="Annotate selection">
+  <button data-act="hl"><i style="background:var(--hl)"></i>Highlight</button>
+  <button data-act="note"><i style="background:var(--nt)"></i>Note</button>
+  <button data-act="edit"><i style="background:var(--ed)"></i>Suggest edit</button>
+</div>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="toc" aria-label="Contents">
+  <header><h2>Contents</h2><button class="ghost" data-close aria-label="Close">✕</button></header>
+  <div class="body toc" id="tocList"></div>
+  <footer id="tocFoot"></footer>
+</aside>
+
+<aside class="drawer" id="panel" aria-label="Notes">
+  <header><h2>Notes</h2><button class="ghost" data-close aria-label="Close">✕</button></header>
+  <div class="body">
+    <div class="seg" id="scope"><button data-v="ch" aria-pressed="true">This chapter</button><button data-v="all" aria-pressed="false">All chapters</button></div>
+    <div class="seg" id="kindf"><button data-v="" aria-pressed="true">All</button><button data-v="note" aria-pressed="false">Notes</button><button data-v="edit" aria-pressed="false">Edits</button><button data-v="hl" aria-pressed="false">Highlights</button></div>
+    <div id="noteList"></div>
+  </div>
+  <footer><span id="syncText">Connecting…</span><button id="copyMd">Copy all as Markdown</button></footer>
+</aside>
+
+<div id="prefs" role="dialog" aria-label="Text settings">
+  <div class="lbl">Text size</div>
+  <div class="sz"><button id="szDn" aria-label="Smaller">A−</button><span id="sizeVal">19</span><button id="szUp" aria-label="Larger">A+</button></div>
+  <div class="lbl">Line spacing</div>
+  <div class="seg" id="lhSeg"><button data-v="1.45">Tight</button><button data-v="1.6">Normal</button><button data-v="1.8">Airy</button></div>
+  <div class="lbl">Typeface</div>
+  <div class="seg" id="faceSeg"><button data-v="serif">Serif</button><button data-v="sans">Sans</button></div>
+</div>
+
+<div id="sheet" role="dialog" aria-label="Annotation">
+  <div class="seg" id="kindSeg"><button data-v="hl">Highlight</button><button data-v="note">Note</button><button data-v="edit">Suggest edit</button></div>
+  <blockquote id="sheetQuote"></blockquote>
+  <div id="replWrap"><label for="replText">Replace with</label><textarea id="replText"></textarea></div>
+  <label for="noteText" id="noteLbl">Note</label>
+  <textarea id="noteText" placeholder="What's wrong, what you want, or just a reaction"></textarea>
+  <div class="btns"><button id="delBtn">Delete</button><button id="cancelBtn">Cancel</button><button id="saveBtn" class="pri">Save</button></div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const KIND={hl:'Highlight',note:'Note',edit:'Edit'};
+const COL='notes';
+
+let book=null, cur=0, db=null, synced=false, sheetOpen=false, pendingRefresh=false;
+let notes=new Map((LS.get('gl-notes',[])||[]).map(a=>[a.id,a]));
+const prefs=Object.assign({size:19,lh:'1.6',face:'serif'},LS.get('gl-prefs',{}));
+const posMap=LS.get('gl-pos',{});
+let scope='ch', kindFilter='';
+
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),1800)}
+
+/* ---------- prefs ---------- */
+function applyPrefs(){
+  const r=document.documentElement;
+  r.style.setProperty('--fs',prefs.size+'px');r.style.setProperty('--lh',prefs.lh);r.dataset.face=prefs.face;
+  $('#sizeVal').textContent=prefs.size;
+  $$('#lhSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===String(prefs.lh)));
+  $$('#faceSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===prefs.face));
+  LS.set('gl-prefs',prefs);
+}
+
+/* ---------- rendering ---------- */
+const chap=()=>book.chapters[cur];
+const P=i=>$('#text').querySelector(`p[data-i="${i}"]`);
+function textNodes(el){const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const a=[];let n;while((n=w.nextNode()))a.push(n);return a}
+function spanText(sp,so,ep,eo){
+  if(sp===ep){const p=P(sp);return p?p.textContent.slice(so,eo):null}
+  const out=[];
+  for(let i=sp;i<=ep;i++){const p=P(i);if(!p)continue;const t=p.textContent;out.push(i===sp?t.slice(so):i===ep?t.slice(0,eo):t)}
+  return out.join('\n');
+}
+function locate(a){
+  const t=spanText(a.sp,a.so,a.ep,a.eo);
+  if(t!=null&&t===a.quote)return a;
+  if(a.quote&&!a.quote.includes('\n')){
+    const ps=$$('#text p[data-i]');let best=null;
+    for(const p of ps){const k=p.textContent.indexOf(a.quote);if(k>=0){const i=+p.dataset.i;if(!best||Math.abs(i-a.sp)<Math.abs(best.sp-a.sp))best={sp:i,so:k,ep:i,eo:k+a.quote.length}}}
+    return best;
+  }
+  return null;
+}
+function wrap(p,start,end,cls,id){
+  if(end<=start)return;
+  let pos=0;const segs=[];
+  for(const t of textNodes(p)){const L=t.data.length,s=Math.max(start,pos),e=Math.min(end,pos+L);if(e>s)segs.push([t,s-pos,e-pos]);pos+=L}
+  for(const [t,s,e] of segs){let n=t;if(s>0)n=n.splitText(s);if(e-s<n.data.length)n.splitText(e-s);const m=document.createElement('mark');m.className=cls;m.dataset.id=id;n.parentNode.insertBefore(m,n);m.appendChild(n)}
+}
+function chapNotes(id){return [...notes.values()].filter(a=>a.ch===id)}
+function renderText(){
+  const c=chap();
+  const head=`<header class="chap"><p class="status">${esc(c.status)} · ${c.words.toLocaleString()} words</p><h1>${esc(c.label)}</h1>${c.sub?`<h2>${esc(c.sub)}</h2>`:''}</header>`;
+  // paragraph html comes from tools/build-reader.py, already escaped, with <em>/<strong> only
+  $('#text').innerHTML=head+c.paras.map((p,j)=>p.k==='br'?'<hr class="brk">':`<p data-i="${j}">${p.h}</p>`).join('');
+  const list=chapNotes(c.id).sort((x,y)=>(x.sp-y.sp)||(x.so-y.so));
+  for(const a of list){
+    const L=locate(a);a._orphan=!L;if(!L)continue;
+    for(let i=L.sp;i<=L.ep;i++){const p=P(i);if(!p)continue;wrap(p,i===L.sp?L.so:0,i===L.ep?L.eo:p.textContent.length,'a k-'+a.kind,a.id)}
+  }
+}
+function renderChapter(i,restore){
+  cur=Math.max(0,Math.min(book.chapters.length-1,i));
+  const c=chap();
+  $('#loading').hidden=true;
+  renderText();
+  const prev=book.chapters[cur-1],next=book.chapters[cur+1];
+  $('#endnav').innerHTML=(prev?`<button data-go="${cur-1}">← ${esc(prev.label)}</button>`:'')+(next?`<button class="next pri" data-go="${cur+1}">${esc(next.label)} →</button>`:'<span class="next">End of the current draft</span>');
+  $('#where').innerHTML=`${esc(c.label)}${c.sub?': '+esc(c.sub):''}<small>Vodyanoy's Rest</small>`;
+  if(location.hash.slice(1)!==c.id)history.replaceState(null,'','#'+c.id);
+  LS.set('gl-last',c.id);
+  const f=restore?posMap[c.id]:0;
+  requestAnimationFrame(()=>{const max=document.documentElement.scrollHeight-innerHeight;scrollTo(0,f&&max>0?f*max:0);onScroll()});
+  updateCounts();renderToc();if($('#panel').classList.contains('on'))renderList();
+}
+function refresh(){
+  if(sheetOpen||hasSel()){pendingRefresh=true;updateCounts();return}
+  pendingRefresh=false;const y=scrollY;renderText();scrollTo(0,y);updateCounts();renderToc();
+  if($('#panel').classList.contains('on'))renderList();
+}
+function updateCounts(){$('#nbadge').textContent=chapNotes(chap().id).length}
+
+/* ---------- scroll / progress ---------- */
+let st=0;
+function onScroll(){
+  const max=document.documentElement.scrollHeight-innerHeight,f=max>0?Math.min(1,scrollY/max):0;
+  $('#prog').style.width=(f*100)+'%';
+  clearTimeout(st);st=setTimeout(()=>{if(book){posMap[chap().id]=f;LS.set('gl-pos',posMap)}},300);
+}
+addEventListener('scroll',onScroll,{passive:true});
+
+/* ---------- selection ---------- */
+let sel=null, hideT=0, barLock=false;
+const hasSel=()=>{const s=getSelection();return s&&s.rangeCount>0&&!s.isCollapsed&&$('#text').contains(s.anchorNode)};
+function anchorFrom(r){
+  const pa=n=>(n.nodeType===1?n:n.parentElement)?.closest?.('p[data-i]');
+  let sp=pa(r.startContainer),ep=pa(r.endContainer);
+  if(!sp||!ep||!$('#text').contains(sp)||!$('#text').contains(ep))return null;
+  const off=(p,node,o)=>{const x=document.createRange();x.setStart(p,0);x.setEnd(node,o);return x.toString().length};
+  let so=off(sp,r.startContainer,r.startOffset),eo=off(ep,r.endContainer,r.endOffset);
+  let s=+sp.dataset.i,e=+ep.dataset.i;
+  if(e>s&&eo===0){let k=e-1;while(k>s&&!P(k))k--;e=k;eo=P(k).textContent.length}
+  if(s<e&&so>=sp.textContent.length){let k=s+1;while(k<e&&!P(k))k++;s=k;so=0}
+  const quote=spanText(s,so,e,eo);
+  if(!quote||!quote.trim())return null;
+  return {sp:s,so,ep:e,eo,quote};
+}
+document.addEventListener('selectionchange',()=>{
+  const s=getSelection();
+  if(s&&s.rangeCount&&!s.isCollapsed){const a=anchorFrom(s.getRangeAt(0));if(a){sel=a;clearTimeout(hideT);$('#selbar').classList.add('on');return}}
+  if(barLock)return;
+  clearTimeout(hideT);hideT=setTimeout(()=>{if(!sheetOpen){sel=null;$('#selbar').classList.remove('on');if(pendingRefresh)refresh()}},400);
+});
+const bar=$('#selbar');
+bar.addEventListener('pointerdown',e=>{barLock=true;clearTimeout(hideT);e.preventDefault()});
+bar.addEventListener('mousedown',e=>e.preventDefault());
+bar.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-act]');barLock=false;if(!b||!sel)return;
+  const a=Object.assign({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),ch:chap().id,src:chap().src,build:book.commit,kind:b.dataset.act,note:'',repl:'',created:new Date().toISOString()},sel);
+  getSelection().removeAllRanges();bar.classList.remove('on');sel=null;
+  if(a.kind==='hl'){putNote(a);toast('Highlighted')}else openSheet(a,true);
+});
+
+/* ---------- sheet ---------- */
+let editing=null,isNew=false;
+function setKind(k){editing.kind=k;$$('#kindSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===k));$('#replWrap').hidden=k!=='edit';$('#noteLbl').textContent=k==='edit'?'Why (optional)':k==='hl'?'Note (optional)':'Note'}
+function openSheet(a,fresh){
+  editing={...a};isNew=!!fresh;sheetOpen=true;
+  $('#sheetQuote').textContent=a.quote;
+  $('#noteText').value=a.note||'';$('#replText').value=a.kind==='edit'?(a.repl||a.quote):(a.repl||'');
+  setKind(a.kind);$('#delBtn').hidden=isNew;
+  $('#sheet').classList.add('on');$('#scrim').classList.add('on');
+  setTimeout(()=>{(a.kind==='edit'?$('#replText'):$('#noteText')).focus({preventScroll:true})},220);
+}
+function closeSheet(){sheetOpen=false;editing=null;$('#sheet').classList.remove('on');if(!$('#panel').classList.contains('on')&&!$('#toc').classList.contains('on'))$('#scrim').classList.remove('on');if(pendingRefresh)refresh()}
+$('#kindSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!editing)return;if(b.dataset.v==='edit'&&!$('#replText').value)$('#replText').value=editing.quote;setKind(b.dataset.v)});
+$('#cancelBtn').addEventListener('click',closeSheet);
+$('#saveBtn').addEventListener('click',()=>{const a=editing;if(!a)return;a.note=$('#noteText').value.trim();a.repl=a.kind==='edit'?$('#replText').value:'';closeSheet();putNote(a);toast('Saved')});
+$('#delBtn').addEventListener('click',()=>{const a=editing;if(!a)return;closeSheet();delNote(a.id);toast('Deleted')});
+$('#text').addEventListener('click',e=>{const m=e.target.closest('mark.a');if(!m||hasSel())return;const a=notes.get(m.dataset.id);if(a)openSheet(a,false)});
+
+/* ---------- storage ---------- */
+const clean=a=>{const o={};for(const k in a)if(k[0]!=='_')o[k]=a[k];return o};
+const saveLocal=()=>LS.set('gl-notes',[...notes.values()]);
+function setSync(state,msg){const d=$('#sync');d.className=state;$('#syncText').textContent=msg}
+async function putNote(a){
+  a.updated=new Date().toISOString();a._pending=true;notes.set(a.id,a);saveLocal();refresh();
+  if(!db||!synced)return;
+  try{await db.collection(COL).doc(a.id).set(clean(a));a._pending=false;saveLocal()}
+  catch(e){setSync('warn',e&&e.code==='quota_exceeded'?'Sync storage is full. Notes are kept on this device.':'Could not sync that note yet. It is kept on this device.')}
+}
+async function delNote(id){
+  notes.delete(id);saveLocal();refresh();
+  if(db&&synced){try{await db.collection(COL).doc(id).delete();return}catch(e){}}
+  const d=LS.get('gl-deleted',[]);d.push(id);LS.set('gl-deleted',d);
+}
+async function startSync(){
+  setSync('','Connecting to sync…');
+  try{db=await window.claude?.use?.('db')}catch(e){db=null}
+  if(!db){setSync('warn','Sync unavailable here. Notes are saved on this device only; use Copy all as Markdown to send them.');return}
+  const to=setTimeout(()=>{if(!synced)setSync('warn','Sync is not answering yet. Notes are kept on this device meanwhile.')},10000);
+  db.collection(COL).onSnapshot(snap=>{
+    const remote=new Map(snap.docs.map(d=>[d.id,{...d.data(),id:d.id}]));
+    const local=notes;
+    if(!snap.metadata.fromCache&&!synced){
+      synced=true;clearTimeout(to);
+      const dels=LS.get('gl-deleted',[]);LS.set('gl-deleted',[]);
+      (async()=>{
+        for(const id of dels){remote.delete(id);try{await db.collection(COL).doc(id).delete()}catch(e){}}
+        for(const a of local.values())if(a._pending&&(!remote.has(a.id)||(remote.get(a.id).updated||'')<(a.updated||''))){try{await db.collection(COL).doc(a.id).set(clean(a));a._pending=false}catch(e){}}
+        saveLocal();
+      })();
+    }
+    for(const a of local.values())if(a._pending&&!remote.has(a.id))remote.set(a.id,a);
+    for(const id of LS.get('gl-deleted',[]))remote.delete(id);
+    notes=remote;saveLocal();
+    if(synced)setSync('ok',`Synced. ${notes.size} note${notes.size===1?'':'s'} saved where Claude can read them.`);
+    refresh();
+  },err=>{clearTimeout(to);synced=false;setSync('warn','Sync stopped. New notes are kept on this device; reopen the page later to send them.')});
+}
+
+/* ---------- panels ---------- */
+function openDrawer(id){$$('.drawer').forEach(d=>d.classList.toggle('on',d.id===id));$('#scrim').classList.add('on');$('#prefs').classList.remove('on');if(id==='panel')renderList();if(id==='toc')renderToc()}
+function closeDrawers(){$$('.drawer').forEach(d=>d.classList.remove('on'));if(!sheetOpen)$('#scrim').classList.remove('on')}
+$('#tocBtn').addEventListener('click',()=>openDrawer('toc'));
+$('#where').addEventListener('click',()=>openDrawer('toc'));
+$('#notesBtn').addEventListener('click',()=>openDrawer('panel'));
+$$('[data-close]').forEach(b=>b.addEventListener('click',closeDrawers));
+$('#scrim').addEventListener('click',()=>{if(sheetOpen)closeSheet();closeDrawers()});
+function renderToc(){
+  if(!book)return;
+  $('#tocList').innerHTML=book.chapters.map((c,i)=>{const n=chapNotes(c.id).length;return `<button data-go="${i}" class="${i===cur?'cur':''}"><span><b>${esc(c.label)}${c.sub?': '+esc(c.sub):''}</b><small>${esc(c.status)} · ${c.words.toLocaleString()} words</small></span><span class="n">${n?n+' note'+(n>1?'s':''):''}</span></button>`}).join('');
+  const total=book.chapters.reduce((s,c)=>s+c.words,0);
+  $('#tocFoot').textContent=`${book.series} · ${total.toLocaleString()} words · built ${book.built} from ${book.commit}`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-go]');if(!b)return;closeDrawers();renderChapter(+b.dataset.go,true)});
+function filtered(){
+  const order=new Map(book.chapters.map((c,i)=>[c.id,i]));
+  return [...notes.values()].filter(a=>(scope==='all'||a.ch===chap().id)&&(!kindFilter||a.kind===kindFilter))
+    .sort((x,y)=>(order.get(x.ch)-order.get(y.ch))||(x.sp-y.sp)||(x.so-y.so));
+}
+function label(id){const c=book.chapters.find(c=>c.id===id);return c?c.label:id}
+function renderList(){
+  const l=filtered();
+  $('#noteList').innerHTML=l.length?l.map(a=>`<div class="item" data-id="${esc(a.id)}">
+    <div class="meta"><span class="kind ${esc(a.kind)}">${esc(KIND[a.kind]||a.kind)}</span><span>${esc(label(a.ch))} · ¶${a.sp+1}</span>${a._pending?'<span>not synced yet</span>':''}</div>
+    <q>${esc(a.quote.length>260?a.quote.slice(0,260)+'…':a.quote)}</q>
+    ${a.kind==='edit'?`<div class="repl">→ ${esc(a.repl)}</div>`:''}
+    ${a.note?`<div class="txt">${esc(a.note)}</div>`:''}
+    ${a.ch===chap().id&&a._orphan?'<div class="orph">The text here has changed since this note; it can’t be placed.</div>':''}
+    <div class="acts"><button data-jump>Show in text</button><button data-edit>Edit</button></div></div>`).join(''):'<div class="empty">No notes yet. Select any passage in the text to highlight it, add a note, or suggest new wording.</div>';
+}
+$('#noteList').addEventListener('click',e=>{
+  const it=e.target.closest('.item');if(!it)return;const a=notes.get(it.dataset.id);if(!a)return;
+  if(e.target.closest('[data-edit]')){openSheet(a,false);return}
+  if(e.target.closest('[data-jump]')){
+    closeDrawers();const i=book.chapters.findIndex(c=>c.id===a.ch);if(i!==cur)renderChapter(i,false);
+    requestAnimationFrame(()=>{const m=$('#text').querySelector(`mark[data-id="${CSS.escape(a.id)}"]`)||P(a.sp);if(!m)return;m.scrollIntoView({block:'center'});const ms=$$(`#text mark[data-id="${CSS.escape(a.id)}"]`);ms.forEach(x=>x.classList.add('flash'));setTimeout(()=>ms.forEach(x=>x.classList.remove('flash')),1600)});
+  }
+});
+$('#scope').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;scope=b.dataset.v;$$('#scope button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList()});
+$('#kindf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kindFilter=b.dataset.v;$$('#kindf button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList()});
+function markdown(){
+  const order=new Map(book.chapters.map((c,i)=>[c.id,i]));
+  const all=[...notes.values()].sort((x,y)=>(order.get(x.ch)-order.get(y.ch))||(x.sp-y.sp)||(x.so-y.so));
+  let out=`# Reader notes: ${book.title}\n\nBuilt ${book.built} (${book.commit}). ${all.length} notes.\n`;let last='';
+  for(const a of all){
+    if(a.ch!==last){last=a.ch;out+=`\n## ${label(a.ch)} (${a.src})\n\n`}
+    const q=a.quote.replace(/\n/g,' / ');
+    out+=`- **${KIND[a.kind]}**, ¶${a.sp+1}: “${q}”`;
+    if(a.kind==='edit')out+=` → “${a.repl.replace(/\n/g,' / ')}”`;
+    if(a.note)out+=` — ${a.note.replace(/\n/g,' ')}`;
+    out+='\n';
+  }
+  return out;
+}
+$('#copyMd').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(markdown());toast('Copied')}catch(e){toast('Copy was blocked here')}});
+addEventListener('claude:export',e=>{if(!book)return;e.detail.setRows('#noteList',filtered().map(a=>({Chapter:label(a.ch),Paragraph:a.sp+1,Kind:KIND[a.kind],Quote:a.quote,Replacement:a.repl||'',Note:a.note||''})))});
+
+/* ---------- prefs UI ---------- */
+$('#prefBtn').addEventListener('click',e=>{e.stopPropagation();$('#prefs').classList.toggle('on')});
+document.addEventListener('click',e=>{if(!e.target.closest('#prefs')&&!e.target.closest('#prefBtn'))$('#prefs').classList.remove('on')});
+const keepPlace=fn=>{const max=document.documentElement.scrollHeight-innerHeight,f=max>0?scrollY/max:0;fn();applyPrefs();const m2=document.documentElement.scrollHeight-innerHeight;scrollTo(0,f*m2)};
+$('#szDn').addEventListener('click',()=>keepPlace(()=>prefs.size=Math.max(14,prefs.size-1)));
+$('#szUp').addEventListener('click',()=>keepPlace(()=>prefs.size=Math.min(28,prefs.size+1)));
+$('#lhSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)keepPlace(()=>prefs.lh=b.dataset.v)});
+$('#faceSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)keepPlace(()=>prefs.face=b.dataset.v)});
+
+/* ---------- keys / hash ---------- */
+document.addEventListener('keydown',e=>{
+  if(e.target.closest('textarea,input')||!book)return;
+  if(e.key==='Escape'){if(sheetOpen)closeSheet();closeDrawers();$('#prefs').classList.remove('on')}
+  else if(e.key==='ArrowRight'&&cur<book.chapters.length-1)renderChapter(cur+1,true);
+  else if(e.key==='ArrowLeft'&&cur>0)renderChapter(cur-1,true);
+});
+addEventListener('hashchange',()=>{if(!book)return;const i=book.chapters.findIndex(c=>c.id===location.hash.slice(1));if(i>=0&&i!==cur)renderChapter(i,true)});
+
+/* ---------- boot ---------- */
+async function load(){
+  applyPrefs();
+  try{
+    const r=await fetch('book.json');if(!r.ok)throw new Error(r.status);
+    const rd=r.body.getReader();const parts=[];let got=0;
+    for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('#loading').textContent=`Loading the manuscript… ${Math.round(got/1024)} KB`}
+    const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
+    book=JSON.parse(new TextDecoder().decode(buf));
+  }catch(e){$('#loading').textContent='The manuscript could not be loaded. Reload the page to try again.';return}
+  const want=location.hash.slice(1)||LS.get('gl-last','');
+  const i=Math.max(0,book.chapters.findIndex(c=>c.id===want));
+  renderChapter(i,true);
+  startSync();
+}
+load();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

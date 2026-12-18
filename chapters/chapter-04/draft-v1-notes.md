@@ -1,0 +1,30 @@
+# Chapter 4 — Draft v1 Notes
+
+- **Drafted:** 2026-12-17 from `outline.md` (batch, B2). **POV/tense:** Anna, present.
+
+## Word counts
+| Scene | Plan | Actual |
+|---|---|---|
+| S1 The lab bench | 700 | 805 |
+| S2 Down Adit 3 | 900 | 998 |
+| S3 The run | 1,300 | 1,494 |
+| S4 Evening | 400 | ~510 |
+| **Total** | **3,300** | see `tools/wordcount.sh` (≈3,800) |
+
+## Invented details (proposed)
+Anna's half-prefab lab (hot water on the left only; the window onto the next unit; she replaced the Deka desktop picture with plain gray). **Leena Vahter**: tall, fair, about Anna's age, reading glasses on a cord, deadpan; came on the same train; incubator, microscope; basil for the cook; human cell lines (skin, gut, liver), hired to check the water is safe for future residents and what it does to living things; asks for **five liters a week** from clean and ordinary sites; "two kinds of water: the sea and the bog." Anna's line "There's no such thing as river water…" (her old undergraduate line). Anna's **green kiosk notebook**: the four napkin readings copied in; the napkin thrown away. **Zamir's strip** reached her down the table and she kept it; she measured the gaps herself (eleven minutes). Dilya's text. Anna has never been inside a mountain (the rowboat afternoon in an alder flood in grad school). Tatar pop on a radio on the stove. Pasha dives to the Bell ("smells like my grandmother's cellar"). **Maya Orlova**: small, dark, quick, black fleece; hydrophones signed for in Moscow and again at the gate; heard about Anna's questions secondhand; "folk acoustics"; "He's still wrong." The sonar map growing like a root. Anna's conductivity trace keeps falling past the Bell, lower than any natural water she has recorded. Maya's sound picture (blue to yellow). **Generators off for five minutes**, authorized by Eva over the up-adit field phone. The hum: a long rise, a few shorter swells, a quiet stretch, **repeating about every eleven minutes, drifting**; sped up it sounds like a finger round a glass rim; louder at Babushka than at the Bell, so **ahead, to the southeast**. Ben: "So the mountain hums… It's not shaking." Anna's margin note on the strip. Anna fills Leena's bottles.
+
+## Self-check
+Pattern sweep per scene ("the way" tic reduced; corrective "isn't a band, it's…" rewritten). Knowledge logic: Maya wasn't at the meeting, so she heard about Anna's questions secondhand. Lay science: "how much of anything is dissolved," the sound picture, "earthquakes don't repeat." Causal checklist: hum observed only; no source, no meaning; purity not linked to anything. Bechdel: Anna–Leena (water, cells), Anna–Maya (the signal).
+
+## In-place edits
+From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per fix.
+- **R1** Data path: the reading comes by way of Pasha's relay and the telephone wire (pairs with Ch. 2 R4).
+- **R2** Hydrophones: cut the microphone description and checklist; "Kitchen" changed to "Lampshell hydrophones" (consistent with Ch. 3).
+- **R3** Cut the second reveal of the falling line (l. 168).
+- **R4** Cut "Nothing at home ever went down."; "The hours go by." in place of the stock phrase.
+- **R5** Cut "He's been drinking it for months." (restraint: reads as a plant for the unstated healing).
+- **R6** Orphan "those houses" changed to "the villages down the valley"; cut "in three days" and "yesterday evening" (timeline).
+- **R7** Strip account simplified; cut "The notebook she keeps on her."
+- **R8** Break the Ch. 2 limestone-film repeat; cut "keeps thinking that" and "as other people might hum".
+- **FMT1** Scene-break formatting: added the missing blank line before 3 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.

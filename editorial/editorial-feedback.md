@@ -169,3 +169,12 @@ Added a cast and interior-balance line to the `plan-chapter` checks.
 | **The line came from the author's own supplied snippet.** Author lines get the same AI-pattern scrutiny as the writer's (extends 2026-10-14, "usable isn't mandatory") | Universal (process) | Before using supplied text, run the same checks on it, and list any edits to his lines in the notes | n/a |
 
 RECURRING: the voice profile flagged tricolons and doublets (C2) at setup, and the prologue review counted clipped one-liners. Now enforced with a detector in `editorial-review`.
+
+### 2026-12-17 — Batch request: Ch. 1 finish, Ch. 2–10
+
+> "A good rule of thumb for chapter length in adult fiction is 2,000 to 4,000 words per chapter, but the beat sheets should drive what each chapter accomplishes."
+
+| Note | Class | In practice | When it doesn't apply |
+|---|---|---|---|
+| Chapter length 2,000–4,000; the beat decides the length | Project | Plans budget to the beat's dramatic material inside that range. CLAUDE.md §4 and principles §7 updated | A chapter whose beat genuinely needs more (a climax) can run over; say so in the notes |
+| Straight-through drafting for a batch, questions asked in chat | Project (process) | Plans filed, not gated (B2). Stop only for canon or story choices | Reverts to per-chapter gates unless he says otherwise for the next batch |
