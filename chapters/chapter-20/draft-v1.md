@@ -78,7 +78,7 @@ She goes past him to the door. Halfway there she stops by the Bathtub and looks 
 
 Then she goes out into the daylight, and the hangar door bangs, and he stands at the bench among Deka's tools.
 
-He's still standing there when he hears the helicopter.
+The helicopter starts up while he's still standing there.
 
 He goes to the door. It's the blue one with the white stripe, Brandt's, warming up on the white H beyond the cylinder racks, its rotors turning slowly and then faster, the grass beginning to lie down flat. There are two Granit men by the door of it in their gray, and Sokolov with his clipboard, and between them, with her coat buttoned and a bag over her shoulder, small, very upright, Anna Morozova.
 
