@@ -38,9 +38,9 @@ At three thirty-four Rustam rings and says *one pull*, which means they're comin
 
 "Still going down." She hears him breathe. "We're going back in."
 
-At three fifty the VALLEY phone rings, and it's Zamir, a long way off, with a great noise behind him like wind.
+At four o'clock the VALLEY phone rings, and it's Zamir, a long way off, with a sound behind him like a great many small waters.
 
-"The fourth one's open," he says. "That's all of them. We're coming out."
+"The fourth one's open," he says. "That's all of them. We're outside. The springs are running."
 
 "Is everyone all right?"
 
