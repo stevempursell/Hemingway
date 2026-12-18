@@ -1,0 +1,32 @@
+# Chapter 19 — Draft v1 Notes
+
+- **Drafted:** 2026-12-18 from `outline.md` (batch, B4). **POV/tense:** Anna, present.
+- **Written to recommended O11** (Antonov's road: she reports, is shut down, hands her notebook to Zamir, ends confined and writing). Redraft if the author picks otherwise.
+
+## Word counts (tools/wordcount.sh)
+| Scene | Plan | Actual |
+|---|---|---|
+| S1 The inspectorate | 1,200 | ~1,385 |
+| S2 The trucks | 1,300 | ~1,300 |
+| S3 The door | 1,100 | ~1,170 |
+| **Total** | **3,600** | **3864** |
+
+## Timeline
+- Day 21 (Fri): Anna asks Sokolov to send the report (outgoing traffic now reviewed). Day 22 (Sat): Eva: referred to the **joint working group** (Ministry, republic, Deka), set up Monday, chaired by Eva. Saturday evening at the weir: the handoff; Zamir leaves that night. Day 23 (Sun) dawn: the trucks. Day 24: Leena; Ben.
+
+## Invented details (proposed)
+- **Granit:** a private security firm; gray uniforms, a white stylized-mountain shoulder patch, slung rifles; eleven gray canvas-backed trucks and two four-by-fours, parked by the white H.
+- **Collection:** phones, laptops, drives, cameras into sealed named bags with receipts; Dilya's yellow logger and **Anna's old meter** ("an instrument; it goes with the site material") taken. Galina keeps her kettle. Leena's phone case held **a photo of her daughter** (invented).
+- **Wave-2 billets ended:** staff moved to camp beds in the station's upper floor; the village out of bounds, families compensated. Anna's bag returned from the Yulaevs, packed by someone else.
+- **Search:** two men and a woman; the woman finds **Antonov's notebook**, looks at the inside-cover date, and puts it back. Anna tells Sokolov her field notebook was "lost the night of the go."
+- **Confinement:** a 3 × 4 m room in the prefab, a window on the generator shed; meals brought; two accompanied hours in the yard; a guard. Sokolov: "Nobody's been arrested… I know the distinction isn't much use to you."
+- **The handoff at the weir:** Anna gives Zamir the green notebook; he shows her a blue exercise book ("Yours will be among stories"); "I'll be gone for a while." He calls her **Anya** (canon endearment), and says of Antonov, "He was right… somebody in this valley read him." (Doesn't say whether they met.)
+- **Anna's Minsk memory extended:** she was in the third row and laughed a moment after everyone else (consistent with her public distancing, bible §II).
+- **Leena:** her incubators, cultures and Anna's pre-cut river water taken in a refrigerated van ("Ten times the samples. I never got to do it."). Dilya went past Zamir's house: empty, Niva gone, left Saturday night.
+- **Ben:** a new dark-blue Deka fleece; has arranged that she won't be charged; "Not yet" (signed); "If it isn't me, it's somebody who hasn't." Anna: "That's what Eva said to you."
+- **Ending:** she holds Antonov's notebook unopened, understands why he kept writing, and starts a new record from memory on the backs of Deka notices: *Day 1*, "with the river."
+
+## Self-check
+- **Pattern sweep:** fragment-run detector; four runs merged.
+- **Causal checklist:** nothing about the structure's nature, the failure or planetary function. Authority captured lawfully.
+- **Known weaknesses:** S1 runs long with Eva's explanation; the "court that hadn't been built yet" callback to Ch. 16 is deliberate but may be one echo too many.
