@@ -36,3 +36,4 @@
 - **RV2** Review: the "Because…" triplet and Ch. 16 callbacks cut.
 - **RV3** Review: knowledge: Anna wasn't on the weir with Ben and Zamir.
 - **RV4** Review: Zamir's link to Antonov unprepared; cut "I read him."
+- **RV5** Review: day counts (notebook carried more than a week; no signal since the pulse).

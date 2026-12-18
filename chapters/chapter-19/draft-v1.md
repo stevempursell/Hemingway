@@ -56,7 +56,7 @@ Zamir nods, and doesn't seem surprised. He seems, if anything, a little sad for 
 
 She takes the green notebook out of the inside pocket of her coat.
 
-She has been carrying it for four days. She has thought about it a great deal, on the stool in the gauge house and lying awake in the prefab. It isn't evidence, not on its own. It's a hydrologist's field notebook, in pencil, with her handwriting going to pieces in the middle of a long night: times and phone calls and pencil marks off a builder's tape and the word *climbing* written over and over. No court would want it. No journal would print it. But it's the only record of that night that isn't on a Deka drive in a Deka envelope with her signature across the seal, and it's hers.
+She has been carrying it for more than a week. She has thought about it a great deal, on the stool in the gauge house and lying awake in the prefab. It isn't evidence, not on its own. It's a hydrologist's field notebook, in pencil, with her handwriting going to pieces in the middle of a long night: times and phone calls and pencil marks off a builder's tape and the word *climbing* written over and over. No court would want it. No journal would print it. But it's the only record of that night that isn't on a Deka drive in a Deka envelope with her signature across the seal, and it's hers.
 
 "I want you to have this," she says.
 
@@ -98,7 +98,7 @@ It's done in the canteen, at eight, at a row of tables pushed together, with Sok
 
 Nobody argues. She watches them not argue. The contractors in their orange overalls, who have been through three weeks of this place and have stopped expecting anything else. Galina with her binder, who hands over her dead phone and her dead laptop and her electric kettle, and is told the kettle can stay. Leena, in two jumpers, who puts her phone in the bag and then, after a moment, the photograph of her daughter that was in its case. Dilya, ahead of Anna in the line, who hands over her phone and her laptop and her yellow logger, and watches the logger go into its bag with an expression Anna has never seen on her, and says nothing at all.
 
-Anna gives them her phone, which hasn't had a signal for a week, and the borrowed laptop with the cracked corner, and her old meter, the one with the dead row of pixels and the tape round the case, which she has had since her doctorate. She hadn't expected to mind about the meter. The Granit man holds it up to Sokolov with a question in his face, and Sokolov looks at it and at Anna and says, after a moment, "It's an instrument. It goes with the site material." And it goes into a bag.
+Anna gives them her phone, which hasn't had a signal since the pulse, and the borrowed laptop with the cracked corner, and her old meter, the one with the dead row of pixels and the tape round the case, which she has had since her doctorate. She hadn't expected to mind about the meter. The Granit man holds it up to Sokolov with a question in his face, and Sokolov looks at it and at Anna and says, after a moment, "It's an instrument. It goes with the site material." And it goes into a bag.
 
 "Is there anything else, Dr. Morozova?" Sokolov asks. "Notebooks? Paper records?"
 
