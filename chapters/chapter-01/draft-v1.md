@@ -10,7 +10,7 @@ She finds a glass on the nightstand she didn't notice in the dark last night. So
 
 Only then does she reach for the notebook, which is on the nightstand too, where she put it before sleep, out of habit more than intention — she does this everywhere, hotel rooms, layovers, the back of trucks. It's small and black, its cover softened with age and handling, and it is Lev Antonov's, not hers. She has never quite let herself think of it as hers, even six years on, even though no one else would know what to do with it and no one else has asked for it back.
 
-She doesn't open it, only holds it a moment, the way you'd hold something to check it's still there, and then she gets up to face the day.
+She doesn't open it, only holds it a moment, the way you'd hold something to check it's still there, and then she gets up.
 
 The stairs are steep enough that she takes them sideways, a hand on the wall. The kitchen at the bottom is warm and smells of fried dough and woodsmoke, and it's smaller than it sounded from upstairs. A woman in a cardigan is at the stove with her back to the door. A small boy sits at the table with a spoon in his fist, watching the doorway as if he has been waiting for Anna specifically and is a little disappointed by what has arrived.
 
