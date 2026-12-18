@@ -2,7 +2,7 @@
 
 Anna awakes thinking, as she almost always is, about water. Her mouth is dry as chalk and her tongue feels too large for it, and some animal part of her brain is already reaching for a glass that isn't there.
 
-She surfaces slowly. The room resolves around her in pieces: a low ceiling of dark timber, a narrow window with the curtain not quite closed, a wedge of gray morning light lying across a quilt she doesn't recognize. For a moment she doesn't know where she is, only that she traveled a long way to get here and that her body has not forgiven her for it yet. Then it comes back to her that she is in the Yulaevs' guest room, in a village in Bashkortostan.
+The room resolves around her in pieces: a low ceiling of dark timber, a narrow window with the curtain not quite closed, a wedge of gray morning light lying across a quilt she doesn't recognize. For a moment she doesn't know where she is, only that she traveled a long way to get here and that her body has not forgiven her for it yet. Then it comes back to her that she is in the Yulaevs' guest room, in a village in Bashkortostan.
 
 She sits up carefully, the way you do in an unfamiliar bed, testing the give of the mattress before committing her weight to it. Somewhere below her, through floorboards that don't quite meet the walls, she can hear the low domestic clatter of a kitchen already awake — a pan set down, water running, a child's voice asking something in Bashkir that gets answered in the same language, too fast for her to follow.
 
