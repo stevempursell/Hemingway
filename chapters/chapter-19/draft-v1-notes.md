@@ -12,7 +12,7 @@
 | **Total** | **3,600** | **3864** |
 
 ## Timeline
-- Day 21 (Fri): Anna asks Sokolov to send the report (outgoing traffic now reviewed). Day 22 (Sat): Eva: referred to the **joint working group** (Ministry, republic, Deka), set up Monday, chaired by Eva. Saturday evening at the weir: the handoff; Zamir leaves that night. Day 23 (Sun) dawn: the trucks. Day 24: Leena; Ben.
+- Day 26 (Fri, after Zamir's delivery that morning): Anna asks Sokolov to send the report (outgoing traffic now reviewed). Day 27 (Sat): Eva: referred to the **joint working group** (Ministry, republic, Deka), set up on Monday, chaired by Eva. Saturday evening at the weir: the handoff; Zamir leaves that night. Day 28 (Sun) dawn: the trucks. Day 29 (Mon): Leena; Ben; the debrief that night. (Weekdays anchored on Ch. 16's Thursday report, Day 18.)
 
 ## Invented details (proposed)
 - **Granit:** a private security firm; gray uniforms, a white stylized-mountain shoulder patch, slung rifles; eleven gray canvas-backed trucks and two four-by-fours, parked by the white H.

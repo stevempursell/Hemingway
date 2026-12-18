@@ -1,7 +1,7 @@
 # Chapter 18 — Plan (Zamir)
 
 **Status:** batch plan (B4), not gated. Arc: `editorial/arc-plan-ch11-20.md`.
-**POV:** Zamir, present. **When:** Days 20–21.
+**POV:** Zamir, present. **When:** Days 23–26 (Tuesday to Friday).
 **Beat (grid):** Realizes his models are a threat to the corporate plan; begins copying his data. (Synopsis: "fragments of his geological models through encoded field notes.")
 
 ## Knowledge and concerns

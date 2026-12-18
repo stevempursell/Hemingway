@@ -1,7 +1,7 @@
 # Chapter 19 — Plan (Anna)
 
 **Status:** batch plan (B4), not gated. Arc: `editorial/arc-plan-ch11-20.md`.
-**POV:** Anna, present. **When:** Days 21–23.
+**POV:** Anna, present. **When:** Days 26–29.
 **Beat (grid):** Corporate lockdown; armed agents seize the camp; Anna under house arrest. *Realizing she can no longer trust any established authority.*
 **Written to recommended O11:** she tries to report, is shut down, and hands her proof to Zamir; she ends confined, choosing Antonov's road.
 
