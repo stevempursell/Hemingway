@@ -37,6 +37,7 @@ The answer is eleven minutes, near enough, as he said.
 She takes it out now and looks at it again, and then puts it back. Through the wall she can hear Leena humming to her microscope, slightly off-key.
 
 At nine her phone buzzes on the bench, and it's a message from somebody called Sabitova D. that says only *Kitchen 10:00, bring warm clothes, Ben says you can watch*, and then, a moment later, *and find a hat that fits*.
+
 ***
 
 She has never been inside a mountain. She has been under a great many things, bridges and weirs and the concrete aprons of dams, up to her chest in water that was going somewhere in a hurry, and once, in her second year of graduate school, trapped for an afternoon under an overturned rowboat in a flooded alder wood while a thunderstorm went over, which she still counts among the happiest afternoons of her life. But the marshes she grew up in lie flat, and their water is all on top.
@@ -86,6 +87,7 @@ Maya considers this for a moment, and then, unexpectedly, grins. "All right," sh
 Pasha goes down a little after ten. He pulls his mask on, gives the room a thumbs-up and a short speech in Russian that Anna gathers is about the bravery of the Russian working man, and slides into the sump on his belly along the guideline. For a few seconds his light glows under the black water, green and then gold and then gone. The orange telephone wire twitches where it enters the water. Nobody says anything. Ben stands at the edge with his arms folded, watching the place where the light was, and his face doesn't change at all, and it's only when the field telephone on the table finally clicks, after what feels to Anna like a very long time, and a voice in it says loudly *Kitchen, Bell, I'm in, it's beautiful, it smells like my grandmother's cellar*, that he unfolds his arms.
 
 "Okay," he says. "Let's go swimming."
+
 ***
 
 For the first hour there's nothing to see but the machines going away.
@@ -159,6 +161,7 @@ The cable on the ceiling starts humming again as the camp comes back. On Maya's 
 Ben stands looking at the screen for a little while longer, his hand on the back of Maya's chair. Then he straightens up.
 
 "Okay," he says, mostly to himself. "So the mountain hums. It was humming last week. It hummed before we got here." He looks at the depth readout on Babushka's screen, and the battery readout beside it. "It's not shaking. Nothing's shaking. Babushka's got another forty minutes before she has to turn around." He goes back to his chair. "Let's see how far she gets."
+
 ***
 
 Babushka comes home a little before five with Anna's logger still clipped under her hinge and a long brown smear of cave mud down one side, and Dilya, who has been very quiet since the generators came back on, wipes the mud off with a rag as tenderly as if it were a child's face.
