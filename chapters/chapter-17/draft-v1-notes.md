@@ -31,3 +31,4 @@
 - **RV2** Review: cut the orphaned medical helicopter (the camp had no air link).
 - **RV3** Review: Kitchen-to-chamber distance corrected (several hundred meters of passage).
 - **RV4** Review: "who was in the room" said once in this chapter (kept in S3).
+- **RV5** Review: the Zamir "hand over a mouth" echo cut from S3.
