@@ -110,7 +110,7 @@ Brandt shifts very slightly in his chair by the window and says nothing.
 
 "Or you close the adit."
 
-"Or we close the adit," Eva agrees. "And you go home, and so do I, and somebody else comes. Because they will, Ben. You know that. Not next month, perhaps not next year. But this valley isn't a secret anymore. Two hundred people have been here and the half of them have families, and there were Ministry trucks on that bridge on Monday, and a van to Ufa, and a woman from Saint Petersburg in it." She says it very quietly. "The question isn't whether anyone ever goes back into that chamber. It's who, and how careful they are, and whether they've read Dr. Morozova's report."
+"Or we close the adit," Eva agrees. "And you go home, and so do I, and somebody else comes. Because they will, Ben. You know that. Not next month, perhaps not next year. But this valley isn't a secret anymore. Two hundred people have been here and the half of them have families, and there were Ministry trucks on that bridge last week, and a van to Ufa, and a woman from Saint Petersburg in it." She says it very quietly. "The question isn't whether anyone ever goes back into that chamber. It's who, and how careful they are, and whether they've read Dr. Morozova's report."
 
 Brandt speaks for the first time. He has a soft voice and very good English. "There's also considerable preliminary interest," he says, "in what the material is."
 
