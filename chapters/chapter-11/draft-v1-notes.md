@@ -32,3 +32,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits
 - **RV1** Review: cut the tether drum origin (Tolstoy already had a tether in Ch. 8).
+- **RV2** Review: the HANGAR line from Ch. 10 is carried down to the Kitchen, so the Kitchen keeps its own phone; the 02:10 warning comes on it.

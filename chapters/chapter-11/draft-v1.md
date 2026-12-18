@@ -66,7 +66,7 @@ Someone has hung a second string of battery lamps from the old roof bolts in the
 
 They roll the Bathtub to the water's edge on the cart and let it sit there, nose to the pool, as if it were thinking about it.
 
-Dilya has the tether drum on the floor beside the stove: a steel spool the size of a cartwheel, wound with a thin black cable no thicker than a bootlace, more of it than Ben would have believed they had. She bolts the drum's frame to the stove leg with two clamps and a length of chain, and then she sits cross-legged on the stone with the end of the cable in her lap and the open case of the KITCHEN telephone beside her, and strips and twists and tapes, with her tongue between her teeth, until the bare wires from the drum and the bare wires from the gauge house are married.
+Dilya has the tether drum on the floor beside the stove: a steel spool the size of a cartwheel, wound with a thin black cable no thicker than a bootlace, more of it than Ben would have believed they had. She bolts the drum's frame to the stove leg with two clamps and a length of chain, and then she sits cross-legged on the stone with the end of the cable in her lap and the open case of the KITCHEN telephone beside her, and strips and twists and tapes, with her tongue between her teeth, until the bare wires from the drum and the bare wires from the gauge house are married. Rustam has already carried the HANGAR line down the adit on its reel and hung its handset on a nail beside the stove, so the Kitchen still has a telephone of its own.
 
 "Say something," she says, and holds out the handset.
 
@@ -196,7 +196,7 @@ He calls Pasha at a quarter past and Pasha doesn't answer for a long time, and t
 
 At one forty-five the mark is a few millimeters lower. Ben looks at it for a long time. A few millimeters is nothing. A few millimeters is the width of the pencil line. He writes it down and doesn't say anything to Dilya, and she sees his face and doesn't ask.
 
-At two ten the gauge-house phone rings, the handset on its own wire, and Dilya snatches it up, and it's Maya, and she says one word, and Dilya says it after her into the Kitchen: "Climbing."
+At two ten the HANGAR phone rings on its nail, and Dilya snatches it up, and it's Maya, and she says one word, and Dilya says it after her into the Kitchen: "Climbing."
 
 They've done this before. Ben goes back from the water to the far wall. Dilya puts the manual down flat on the stone and puts her hands on it. Nobody says anything. In the pool the surface has gone very smooth, the way it does, as though somebody had laid a sheet of glass over it, and then, from nowhere and from everywhere, the shove comes.
 
