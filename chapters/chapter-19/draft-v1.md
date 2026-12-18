@@ -152,11 +152,11 @@ Leena brings her breakfast the next morning, on a tray, past the young man at th
 
 Anna drinks the tea.
 
-"There's something else," Leena says, more quietly, and glances at the door. "Dilya went down to Nurgali last night. She's not supposed to, nobody is, but she went with the minibus driver when he took the last of the bags back, and she went past Zamir's house." She stops.
+"There's something else," Leena says, more quietly, and glances at the door. "Dilya went down to Nurgali last night. She's not supposed to, nobody is, but she went with the minibus driver when he went down for the last of the bags, and she went past Zamir's house." She stops.
 
 "And?"
 
-"It's empty. The door's locked and the curtains are open and there's nothing on the table. And his car's gone." Leena turns her mug in her hands. "The old man next door told her he left on Saturday night. Late. He didn't say where." She looks at Anna. "Did you know?"
+"It's empty. The door's locked and the curtains are open and there's nothing on the table. And his car's gone." Leena turns her mug in her hands. "The old man three houses down told her he left on Saturday night. Late. He didn't say where." She looks at Anna. "Did you know?"
 
 "He said he'd be gone for a while."
 
