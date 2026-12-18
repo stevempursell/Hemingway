@@ -152,7 +152,7 @@ She moves the peg past the Bell. Past the Bell, Dilya's map turns from a road to
 
 "Then he did it." The thrusters whine. "Okay. Turning back south. I'm out of it."
 
-The low note is stronger now. It's on the line under his voice, a dull pulsing hum, slow and regular, that comes and goes and comes, as if someone a long way off were drawing a bow across a single deep string. At first she thinks it's the thrusters. Then she understands it's the wire. The tether is lying in the water all the way from the Kitchen to the bubble, a hundred and more meters of it, and the water is full of the hum, and the wire is picking it up the way Pasha's bare microphone picked it up, and bringing it up the hill into the gauge house with Ben's voice riding on top of it.
+The low note is stronger now. It's on the line under his voice, a dull pulsing hum, slow and regular, that comes and goes and comes, as if someone a long way off were drawing a bow across a single deep string. At first she thinks it's the thrusters. Then she understands it's the hull. Ben's handset is in the bubble with him, and the bubble is sitting in water full of the hum, and the whole sub is ringing with it faintly, the way a glass rings when someone hums near it, and the microphone at his mouth is picking it up and sending it up the wire with his voice riding on top.
 
 "Ben, can you hear that?"
 
@@ -164,7 +164,7 @@ The low note is stronger now. It's on the line under his voice, a dull pulsing h
 
 "It's the hum. It's coming up the cable." She picks up Maya's handset. "Maya. What's it doing?"
 
-"Steady." Maya's voice is calm and quick. "Same as it's been for an hour. Every eleven minutes, like a clock. I can hear it on Ben's line too, through the floor. Your cable's a very long microphone."
+"Steady." Maya's voice is calm and quick. "Same as it's been for an hour. Every eleven minutes, like a clock. I can hear it on Ben's line too. That's his hull. He's sitting inside a drum."
 
 "Is it louder?"
 

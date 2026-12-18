@@ -37,3 +37,4 @@
 - **RV4** Review: Maya reaches the Kitchen while Ben is climbing in, and says so (Ch. 14 knowledge).
 - **RV5** Review: cut Ben's "Later" tease; he first sees the healed seam in Ch. 14.
 - **RV6** Review: Dilya keeps Pasha in the Bell until Ben comes back (matches Ch. 14).
+- **RV7** Review: physics fix: the low note on the line is the sub's hull ringing, picked up by Ben's handset, not the wire acting as a microphone.
