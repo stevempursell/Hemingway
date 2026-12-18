@@ -32,3 +32,4 @@
 - **RV2** Review: cut mechanism explanations at the climax (backup bus, hull penetrator); keep Dilya's label.
 - **RV3** Review: Ben saw Maya in the Kitchen as he climbed in (Ch. 13).
 - **RV4** Review: Pasha's wave-pointing appears once, at the end.
+- **RV5** Review: planning day number out of the prose.
