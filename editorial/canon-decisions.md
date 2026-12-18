@@ -78,3 +78,6 @@
 | O8 | **Sub comms: tether.** The Bathtub pays out a thin cable from the Kitchen, so Anna has a wired line from mission control. The Ch. 13 interference is pulse noise on the wire, plus snag risk | Author card |
 | O6 | **Pasha's fate: deferred.** Keep it open in Ch. 11 planning; ask again at the Ch. 11 plan | Author card: "You decide later" |
 | B4 | **Ch. 11–20 drafted straight through** without polishing earlier chapters; plans filed, not gated; story choices on cards. Arc: `editorial/arc-plan-ch11-20.md` | "finish the current draft without stopping to polish the early chapters" |
+| O6 | **Pasha lives; Dilya gets him out** (after Ben's return, Ch. 14–15) | Author card: "Lives; Dilya gets him out" |
+| O9 | **Village men go into the north gallery with Zamir; Maya dies in Ch. 13** in the Kitchen | Author card: "Village men; Maya dies Ch. 13" |
+| O10 | **Book 1's danger: blowout flood.** The pulses crack the mountain's plumbing; the river could burst out of the hillside as in 1957 and flood the camp and Nurgali | Author card: "Blowout flood" |

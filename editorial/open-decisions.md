@@ -43,11 +43,11 @@ Full wording and defaults are in `chapters/prologue/outline.md` §8.
 | O3 | Radioactive legacy: canon? source? link to Zamir's father? | OPEN |
 | O4 | Burned-valley tributary: Book 1 slot and POV | OPEN |
 | O5 | Confirm the writer's reading that the healing is bounded and weakening | CLOSED 2026-10-15: yes, bounded |
-| O6 | Pasha's rescue (Ch. 11+): does he get out, how, and when? He's on his last canister at the Ch. 10 go; the team arrives a day after his air runs out (Ch. 8) | OPEN; asked on a card 2026-12-18 |
+| O6 | Pasha's rescue (Ch. 11+): does he get out, how, and when? He's on his last canister at the Ch. 10 go; the team arrives a day after his air runs out (Ch. 8) | CLOSED 2026-12-18: lives; Dilya gets him out (canon-decisions O6) |
 | O7 | The Bathtub's route to the chamber past the narrows slab (Ch. 8): clear the slab, another way in, or something else? | CLOSED 2026-12-18: clear the slab (canon-decisions O7) |
 | O8 | How Anna talks to Ben in the sub (tether, through-water phone, other); Ch. 13 has "comms interference" | CLOSED 2026-12-18: tether (canon-decisions O8) |
-| O9 | Who goes into the north gallery with Zamir (Ch. 12), and where Maya dies (C5a) | OPEN (raised 2026-12-17; card 2026-12-18) |
-| O10 | Book 1's concrete danger to the valley, river and people | OPEN (card 2026-12-18) |
+| O9 | Who goes into the north gallery with Zamir (Ch. 12), and where Maya dies (C5a) | CLOSED 2026-12-18: village men; Maya dies in Ch. 13 |
+| O10 | Book 1's concrete danger to the valley, river and people | CLOSED 2026-12-18: blowout flood |
 | O11 | Anna's ending: what she chooses in Ch. 19 | OPEN (card 2026-12-18) |
 
 ## Style (2026-10-19)
