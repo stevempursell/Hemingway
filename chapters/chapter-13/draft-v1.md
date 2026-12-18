@@ -230,7 +230,7 @@ Anna puts Zamir down and picks her up.
 
 "Maya. Get back from the water. Now."
 
-"I need the top of it," Maya says. "It's right there, Anna. I can hear it coming up the cable like it's in the room. One minute. Rustam's here. He's got my coat."
+"I need the top of it," Maya says. "It's right there, Anna. I can hear it coming up the cable like it's in the room. One minute. Rustam's here. He's holding on to me."
 
 On the KITCHEN line Ben says something about the arm. On the wall the clothes peg sits on the paper chamber, where Anna put it. In the gauge house the lamp is burning and Leena is standing with her hands pressed flat on the plank, and outside the window, below the weir, the river is still roaring, and Anna realizes, with a cold drop of her stomach, that the floor under her feet has begun, very faintly, to hum.
 
@@ -246,10 +246,10 @@ Then the KITCHEN line is dead. There's no hiss on it now, and no hum. She says *
 
 On the HANGAR line, Rustam comes back to the phone. She can hear him breathing like a man who has been running uphill.
 
-"The pool," he says. "The pool came up. It came up over everything, over the table, I was on the wall, I held the stove. Then it went back. It went back down the hole very fast, like a bath, like when you pull the plug." He stops. His voice is shaking. "She was at the edge with her microphone. I had her coat. I was holding her coat. It came out of my hands."
+"The pool," he says. "The pool came up. It came up over everything, over the table, I was on the wall, I held the stove. Then it went back. It went back down the hole very fast, like a bath, like when you pull the plug." He stops. His voice is shaking. "She was at the edge with her microphone. I had her by the coat. My coat, she was wearing it. I held on. It came off her."
 
 "Rustam."
 
-"I've got her coat," he says. "I've only got the coat."
+"I've got the coat," he says. "I've only got the coat."
 
 Anna stands in the broken glass with a receiver at each ear, one of them silent. On the floor at her feet the clothes peg lies where it fell. She doesn't pick it up. She looks at her watch, because she's been doing it all night and her hand does it on its own, and it's five fifty-two, and she writes it down.
