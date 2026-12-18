@@ -29,3 +29,4 @@
 
 ## In-place edits
 - **RV1** Review: Dilya learns of the list from Eva's request, not from Sokolov.
+- **RV2** Review: "a list for a week" matches the dates (since the night in the hangar).

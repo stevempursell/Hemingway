@@ -32,7 +32,7 @@ He saw. *Base Glubina.* Glubina: the deep, the depth. Somebody in Frankfurt or M
 
 "You'll want people," says Eva. "Tell me who."
 
-He has a list. He has had a list for a week, since the night in the hangar with the whiteboard. Most of the names on it are people he has never met: specialists, acoustic engineers, a man in Bergen who builds hydrophones for oil companies and is the best in the world at it. But at the top of it is a name he has known since wave one.
+He has a list. He has had one since the night in the hangar with the whiteboard. Most of the names on it are people he has never met: specialists, acoustic engineers, a man in Bergen who builds hydrophones for oil companies and is the best in the world at it. But at the top of it is a name he has known since wave one.
 
 "Dilya Sabitova," he says. "Before anyone. If she says no, I want to know why."
 
