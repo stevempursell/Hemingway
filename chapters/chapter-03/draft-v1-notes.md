@@ -26,3 +26,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R6** Cut the good-dog forecast and "That's the trouble with Ben… He means all of it."
 - **R7** Cut the repeated legends-as-measurement line and the repeated breathing image.
 - **R8** "less settled" changed to "closer to moving" (the beat's "imminent"); cut the window-handle justification.
+- **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
