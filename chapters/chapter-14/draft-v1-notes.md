@@ -31,3 +31,4 @@
 - **RV1** Review: the breaker decision is made in the Kitchen after the 02:10 pulse, where Dilya said "it was off."
 - **RV2** Review: cut mechanism explanations at the climax (backup bus, hull penetrator); keep Dilya's label.
 - **RV3** Review: Ben saw Maya in the Kitchen as he climbed in (Ch. 13).
+- **RV4** Review: Pasha's wave-pointing appears once, at the end.
