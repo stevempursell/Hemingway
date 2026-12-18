@@ -42,7 +42,7 @@ Up close, in his own lights, it doesn't look like anything he has words for, and
 
 Kefir is where they left him, on a ledge at the foot of the wall, a yellow shell tipped on its side with its arm still out and the dull flake of pale stuff still in its grip. One of its lamps is cracked. Its tag is still on its nose, KEFIR in Pasha's handwriting in marker. Ben brings the Bathtub past it, close enough to read the tag, and doesn't stop.
 
-The cut is ten meters further along, at the foot of the seam, at the height of the ledge. He knows exactly where it is. He watched the arm go in on the screens, the blade biting, the flake coming free, the little cloud of pale dust. He has watched the footage forty times since. There ought to be a notch there, raw, a hand's width across, a bright scar where Kefir took his piece.
+The cut is an arm's length from Kefir, at the foot of the seam, at the height of the ledge. He knows exactly where it is. He watched the arm go in on the screens, the blade biting, the flake coming free, the little cloud of pale dust. He has watched the footage forty times since. There ought to be a notch there, raw, a hand's width across, a bright scar where Kefir took his piece.
 
 There isn't one.
 
