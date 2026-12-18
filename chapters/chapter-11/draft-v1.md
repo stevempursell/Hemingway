@@ -180,7 +180,7 @@ Every fifteen minutes he takes the pencil from behind his ear and kneels at the 
 
 At twelve thirty the mark is where it was at twelve fifteen. At twelve forty-five it's the same.
 
-At one o'clock Anna rings down. "The second gate's open," she says. "He had to take the wheel off and use a bar. One of the men has hurt his hand. Not badly." He hears the paper again. "He says the water behind the third one is louder than the others. He's going to rest the men for half an hour and then do it."
+At one o'clock Anna rings down. "The second gate's open," she says. "He had to take the wheel off and use a bar. One of the men has hurt his hand. Not badly." He hears the paper again. "He says the next one is further in, in the rock. He's going to rest the men for an hour and then do it."
 
 "Tell him the tape hasn't moved for forty-five minutes."
 
