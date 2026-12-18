@@ -134,7 +134,7 @@ Eva reads it in the gauge house at eight in the morning, standing.
 
 She came herself. Anna had expected Sokolov, or a request to send it by the link, but at a few minutes before eight there was Eva in the doorway in her good coat, with a cardboard cup of coffee in each hand, one of which she put down on the shelf by Anna without a word. She takes the printout and reads it where she stands, by the cracked window, holding the pages up to the light. She reads all four pages. Then she turns back to the first and reads that again.
 
-Anna waits. She has known Eva for seventeen days. She has seen her calm in the canteen and calm at the adit mouth with the sat link dead and calm in the doorway of this room on the night of the go, and she has never seen her look anything else. She doesn't now.
+Anna waits. She has known Eva for eighteen days. She has seen her calm in the canteen and calm at the adit mouth with the sat link dead and calm in the doorway of this room on the night of the go, and she has never seen her look anything else. She doesn't now.
 
 "Thank you," Eva says. "This is very clear."
 

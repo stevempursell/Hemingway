@@ -26,3 +26,6 @@
 - **Pattern sweep:** fragment-run detector; three runs merged. The "as though whatever had been taking them out" clause cut (it implied a purifying mechanism, forbidden #2/#3).
 - **Causal checklist:** regrowth measured, not explained; the river's decline after the cut is harm (accelerant), not failure (T3); healing never stated.
 - **Known weaknesses:** S1 is short; the grief is deliberately underplayed and may read as cold.
+
+## In-place edits
+- **RV1** Review: Eva known eighteen days, not seventeen.
