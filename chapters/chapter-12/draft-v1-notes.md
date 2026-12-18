@@ -33,3 +33,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 
 ## In-place edits
 - **RV1** Review: VALLEY wire matches Ch. 10 (laid this morning, three kilometers).
+- **RV2** Review (arc-plan Q2): the danger to the village put on the page: Nurgali's lights and the 1957 flood.
