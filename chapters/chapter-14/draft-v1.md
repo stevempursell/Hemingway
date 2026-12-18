@@ -56,11 +56,11 @@ Some part of him that isn't frightened, the part that has always been there unde
 
 "Okay," he says aloud, to no one. "Okay, Dilya. Where do you want it."
 
-She wanted it at the seam, as close as he could get, and pointed in. He brings the nose of the Bathtub down to the ledge, slowly, a hand at a time, until the bubble is almost touching the wall and he can see the fine layering in the surface in front of his face, each fold as thin as a fingernail. The arm works off the backup bus. Dilya made sure of it, three nights ago, rewiring by headlamp, and he hadn't asked her why. He unfolds it. The coffee can comes down out of its fold in the arm's claw on its hose clips and its tape, gray and ugly and perfect, and he lays it against the ledge with its open face toward the seam, and wedges it with the claw, and holds it there.
+She wanted it at the seam, as close as he could get, and pointed in. He brings the nose of the Bathtub down to the ledge, slowly, a hand at a time, until the bubble is almost touching the wall and he can see the fine layering in the surface in front of his face, each fold as thin as a fingernail. He unfolds the arm. The coffee can comes down out of its fold in the arm's claw on its hose clips and its tape, gray and ugly and perfect, and he lays it against the ledge with its open face toward the seam, and wedges it with the claw, and holds it there.
 
 Behind him, on the box by the thrusters, is the red switch under its hinged cover.
 
-There's a pull handle for it in the cockpit. Dilya ran a cable through the hull penetrator so he wouldn't have to do anything clever, and taped a label beside it, and the label says DILYA too, and under that, in smaller letters, *pull = arm. Box does the rest. Don't touch anything else.* He pulls it. Something thunks behind him, and a small green light comes on in the box's window, which he can see if he turns his head right round, and then starts, very slowly, to blink.
+There's a pull handle for it in the cockpit, and beside it Dilya has taped a label that says DILYA too, and under that, in smaller letters, *pull = arm. Box does the rest. Don't touch anything else.* He pulls it. Something thunks behind him, and a small green light comes on in the box's window, which he can see if he turns his head right round, and then starts, very slowly, to blink.
 
 It's armed and listening. When the hum climbs, the box will hear it climb, and at the top of the climb it will play Anna's numbers into the water through Maya's can, the opposite shape, the shove met with a pull. That's the theory. He has never once in his life trusted a theory he couldn't test, and he's sitting in a dead submarine at the bottom of a mountain betting on this one.
 

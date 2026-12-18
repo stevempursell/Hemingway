@@ -29,3 +29,4 @@
 
 ## In-place edits
 - **RV1** Review: the breaker decision is made in the Kitchen after the 02:10 pulse, where Dilya said "it was off."
+- **RV2** Review: cut mechanism explanations at the climax (backup bus, hull penetrator); keep Dilya's label.
