@@ -56,7 +56,7 @@ The nurse says that's enough, and they lift him into the back, wheelchair and al
 
 He's still standing there when he hears the helicopter.
 
-It comes in low over the ridge to the east, a dark blue machine with a white stripe, much bigger than the little yellow medical one that took the first casualties out, and the sound of it fills the valley and comes back off the hills. It circles the camp once, slowly, as if it were looking the place over, and then it settles on the flat ground beyond the cylinder racks where Deka painted a white H in wave one, back when everyone thought they'd need it for the brochure. The grass lies down flat round it. The door opens.
+It comes in low over the ridge to the east, a dark blue machine with a white stripe, and the sound of it fills the valley and comes back off the hills. It circles the camp once, slowly, as if it were looking the place over, and then it settles on the flat ground beyond the cylinder racks where Deka painted a white H in wave one, back when everyone thought they'd need it for the brochure. The grass lies down flat round it. The door opens.
 
 "That's not the hospital," says Dilya, beside him.
 

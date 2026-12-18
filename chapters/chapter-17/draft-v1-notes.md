@@ -28,3 +28,4 @@
 ## In-place edits
 - **TL1** Timeline: Ben takes longer than two days (he signs on Day 30), so Eva leaves the time open.
 - **RV1** Review: timeline: chapter set on Monday, Day 22 (Ministry trucks were "last week").
+- **RV2** Review: cut the orphaned medical helicopter (the camp had no air link).
