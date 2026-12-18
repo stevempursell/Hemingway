@@ -39,3 +39,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **RV5** Review: Timka has been through three days of pulses; his line changed.
 - **RV6** Review: cut the rats (nothing could live behind a door sealed thirty years; back-to-back creature scenes).
 - **RV7** Review: Anna can't ask Zamir about the tape (it's in the Kitchen).
+- **RV8** Review: the fourth-gate approach waits for the third gate's surge to drain (physically impossible against the torrent).
