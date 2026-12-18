@@ -29,3 +29,6 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **Pattern sweep:** fragment detector run; six hits merged into sentences ("Then they come to the fall," "which surprises him," etc.). Remaining short lines are dialogue or single deliberate beats (the ship-voice orders are diegetic speech).
 - **Causal checklist:** the gates are plumbing; the pulse is observed, not explained; nothing about the structure. Electronics question left open ("find out which kind it is").
 - **Known weaknesses:** "Walk on" closes S1 as an echo; may read as a button. Pasha's "I want to see" is close to sentimental.
+
+## In-place edits
+- **RV1** Review: cut the tether drum origin (Tolstoy already had a tether in Ch. 8).
