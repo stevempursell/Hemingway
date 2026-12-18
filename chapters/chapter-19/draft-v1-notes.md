@@ -30,3 +30,6 @@
 - **Pattern sweep:** fragment-run detector; four runs merged.
 - **Causal checklist:** nothing about the structure's nature, the failure or planetary function. Authority captured lawfully.
 - **Known weaknesses:** S1 runs long with Eva's explanation; the "court that hadn't been built yet" callback to Ch. 16 is deliberate but may be one echo too many.
+
+## In-place edits
+- **RV1** Review: Anna's realization no longer borrows Ben's "the room" thesis.
