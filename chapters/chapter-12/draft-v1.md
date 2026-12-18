@@ -168,13 +168,7 @@ The third gate is at the end of the right-hand branch, where the concrete stops.
 
 "No."
 
-The wheel turns. Timka and Ilgiz are on the bars and it turns, stiff and steady, and the chain takes up, and it's as the door begins to move that the rats come.
-
-They come out of the drain slots along the bottom of the collar, long dark bodies pouring out of the holes into the water ahead of the flood, dozens of them, swimming, climbing. They know what's behind the door better than the men do. They come at the lamps and round the lamps and over the men's boots and up the men's legs in a scrabbling, squealing flood, and Ilgiz shouts and kicks and nearly lets go of his bar, and Zamir feels claws through the wet cloth of his trousers and a weight hit his chest and his shoulder and be gone, over him, into the dark behind. Fanis beats at the water with his ash stick. Timka holds on to the bar with both hands and stamps and screams at them with words Zamir has not heard since the army.
-
-"Hold the bar," Zamir shouts. "Hold it. They're going. Let them go."
-
-They go. The water's full of them and then it isn't, and the squealing goes away down the gallery the way the bats went.
+The wheel turns. Timka and Ilgiz are on the bars and it turns, stiff and steady, and the chain takes up, and the door begins to move.
 
 And then the door is a hand's breadth up, and the roar comes through it.
 
