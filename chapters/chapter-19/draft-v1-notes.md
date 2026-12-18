@@ -33,3 +33,4 @@
 
 ## In-place edits
 - **RV1** Review: Anna's realization no longer borrows Ben's "the room" thesis.
+- **RV2** Review: the "Because…" triplet and Ch. 16 callbacks cut.
