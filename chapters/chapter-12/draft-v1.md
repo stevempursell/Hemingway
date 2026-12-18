@@ -184,7 +184,7 @@ Fanis sits on the walkway with his grandson's arms round him and coughs up a lot
 
 He has, and he finds he doesn't mind. He knows where the last door is.
 
-He rings Anna. He has to shout over the noise, and he tells her about the third gate, and that it knocked a man down, and that the water's going out of the gallery like the river in spring. She asks about the tape, and he can't tell her. She rings back while they are still sitting on the walkway, and her voice is still flat, and faster, and she tells him what Ben has told her, that the pool in the Kitchen is going down.
+He rings Anna. He has to shout over the noise, and he tells her about the third gate, and that it knocked a man down, and that the water's going out of the gallery like the river in spring. She rings back while they are still sitting on the walkway, and her voice is still flat, and faster, and she tells him what Ben has told her, that the pool in the Kitchen is going down.
 
 Zamir puts the receiver down and sits for a moment with his eyes shut.
 
