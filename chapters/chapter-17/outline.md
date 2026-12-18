@@ -1,7 +1,7 @@
 # Chapter 17 — Plan (Ben)
 
 **Status:** batch plan (B4), not gated. Arc: `editorial/arc-plan-ch11-20.md`.
-**POV:** Ben, present. **When:** Day 19.
+**POV:** Ben, present. **When:** Monday, Day 22 (moved from Day 19 in the calendar pass; Ministry trucks were the previous week).
 **Beat (grid):** Deka's executive offer; rationalizes he can manage the resource. ("He saved the world once; maybe he can manage the resource to save it again.")
 
 ## Knowledge and concerns

@@ -21,12 +21,25 @@
     | 10 | 3,192 |
   - **None are approved.** Each waits for the author's read.
 
-- **Chapters 11–20 (B4, straight through, 2026-12-18):** arc plan `editorial/arc-plan-ch11-20.md`. Ch. 11–14 drafted (v1), independently reviewed, review fixes applied in place (RV commits). Ch. 15–20 in progress. Written to the recommended options on the four open cards (O6, O9, O10, O11); redraft affected scenes if he picks otherwise.
+- **Chapters 11–20 (B4, straight through, 2026-12-18):** arc plan `editorial/arc-plan-ch11-20.md`; ending check `chapters/chapter-20/ending-assessment.md`. **First draft complete, Prologue–Ch. 20.** All ten drafted (v1), independently reviewed, review fixes applied in place (RV commits). Written to O6/O9/O10 as answered and to the recommended option on O11 (Anna takes Antonov's road); redraft Ch. 19 S1/S3 and parts of Ch. 20 if he picks otherwise.
+    | Ch. | Words |
+    |---|---|
+    | 11 | 4,287 |
+    | 12 | 4,182 |
+    | 13 | 3,624 |
+    | 14 | 3,290 |
+    | 15 | 3,083 |
+    | 16 | 3,188 |
+    | 17 | 3,215 |
+    | 18 | 3,012 |
+    | 19 | 3,833 |
+    | 20 | 2,806 |
+    Total Ch. 11–20: 34,520. **None are approved.**
 
 ## Waiting on the author
 1. Ch. 2–10: his read. The invented cast and layout in `editorial/arc-plan-ch02-10.md` are proposed, not canon. These include Dilya, Pasha, Bortnik, Gleb, Galina, the Kitchen, the Bell, the north-gallery sluice gates and the Bathtub.
-2. **Story questions for Ch. 11+:** O7 (clear the slab) and O8 (tether) were answered 2026-12-18. O6 (Pasha's fate) is deferred: ask at the Ch. 11 plan. O9 (who goes into the gallery with Zamir) is open: ask at the Ch. 11 plan.
+2. **O11** (Anna's ending) card is open. Also unconfirmed: the arc plan's reading of "lethal to extract" (every cut provokes a reflex that kills). Proposed project instructions await his OK.
 3. Standing open items: C2, C3, O3, O4 (`editorial/open-decisions.md`).
 
 ## Next planned action
-Wait for the author's read of Ch. 2–10 (approve for Draft, or notes). When he asks for Ch. 11, run `plan-chapter chapter-11` and put O6 and O9 to him in the plan's question cards.
+Wait for the author's read of the full first draft (Ch. 2–20). Record O11 when answered. Then, on his word, the end-of-draft revision (R) chapter by chapter.
