@@ -95,3 +95,8 @@ Yes. The run is genuinely tense for a scene in which people mostly watch laptops
 6. **(a)** l. 15: "for the people who'll eventually live in those houses down the valley" → "for the people in the villages down the valley". l. 5: cut ", in three days,". l. 3: cut "yesterday evening".
 7. **(b)** l. 33: "She didn't decide to keep it. In the meeting it came to her… and it has stayed there." → "She didn't decide to keep it; when the meeting ended it was still under her hand." l. 31: "The napkin is in the bin. The notebook she keeps on her." → "The napkin is in the bin."
 8. **(b)** l. 44: "It's wet everywhere, a film of water moving so slowly over the limestone that it shines, and when she lifts" → "It's wet everywhere, and when she lifts" (breaks the Ch. 2 repeat). l. 46: cut "She keeps thinking that, and keeps being unable to stop thinking it." l. 93: cut ", as other people might hum".
+
+## Delta review, 2026-12-19 (momentum edits, L2)
+- Edits are logged under "In-place edits" in the notes. Each adds trouble with a clock, or plants a stake, using only incidental invention: no new plot, nothing explained, and the causal checklist passes. The Ch. 4 snag is ordinary cave trouble with no link to the hum.
+- Knowledge checked: Ben and Dilya know the machines; Zamir knows the district (Granit's man is a stranger to him); Anna learns about the snag first-hand.
+- Watch in the end-of-draft pass: Ch. 2 grew by about 600 words. If it reads long, trim the karst-as-plumbing paragraph first.

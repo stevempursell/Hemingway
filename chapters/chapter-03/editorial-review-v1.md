@@ -99,3 +99,8 @@ Yes. The meeting is a real scene with comedy and a turn, and the car park is two
 6. **(b)** l. 32: cut "Zamir watches him do it with pleasure and something like sorrow, the way you might watch a good dog run toward a road." and l. 72: cut "That's the trouble with Ben, Zamir thinks. He means all of it."
 7. **(a)** l. 52: cut "People without instruments notice things. They just write them down as stories." l. 11: cut ", as if somebody very large were breathing slowly in their sleep somewhere a long way down" (his speech at l. 44 carries the image).
 8. **(b)** l. 56, the beat's "imminent": "I think the ground there is less settled than it looks." → "I think the ground there is closer to moving than it looks." Also l. 139: "He rolls the window down, because the handle sticks and it's easier to talk through it open than to fight it closed." → "He rolls the window down."
+
+## Delta review, 2026-12-19 (momentum edits, L2)
+- Edits are logged under "In-place edits" in the notes. Each adds trouble with a clock, or plants a stake, using only incidental invention: no new plot, nothing explained, and the causal checklist passes. The Ch. 4 snag is ordinary cave trouble with no link to the hum.
+- Knowledge checked: Ben and Dilya know the machines; Zamir knows the district (Granit's man is a stranger to him); Anna learns about the snag first-hand.
+- Watch in the end-of-draft pass: Ch. 2 grew by about 600 words. If it reads long, trim the karst-as-plumbing paragraph first.

@@ -100,3 +100,8 @@ Yes. This is the most alive of the three chapters: people working, teasing, and 
 6. **(b)** l. 145: cut "and that nobody on this site has any intention of getting into" and "It's the right height." → "…bought from a brochure. It makes a good table."
 7. **(b)** l. 17: cut ", the way his grandfather used to after ice fishing in Minnesota, swearing about it in Norwegian he didn't otherwise speak"; l. 19: "That particular cold always takes him somewhere he doesn't want to go. It goes to a steel deck" → "The cold takes him to a steel deck". Also l. 149: cut "She moves the way some officers… before it saw you."
 8. **(a)** l. 45: cut "He thinks about that more than he should." l. 94: "It's half a liter of milk." → "It's less than half a liter of milk." l. 155: cut "There's the ghost wall in the tank and how Dilya killed it."
+
+## Delta review, 2026-12-19 (momentum edits, L2)
+- Edits are logged under "In-place edits" in the notes. Each adds trouble with a clock, or plants a stake, using only incidental invention: no new plot, nothing explained, and the causal checklist passes. The Ch. 4 snag is ordinary cave trouble with no link to the hum.
+- Knowledge checked: Ben and Dilya know the machines; Zamir knows the district (Granit's man is a stranger to him); Anna learns about the snag first-hand.
+- Watch in the end-of-draft pass: Ch. 2 grew by about 600 words. If it reads long, trim the karst-as-plumbing paragraph first.
