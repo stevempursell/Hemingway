@@ -37,3 +37,4 @@
 - **RV7** Review (Ch. 16 continuity): the cut is an arm's length from Kefir, so the two can be measured in one frame.
 - **RV8** Review: button cut.
 - **RV9** Review: echo pair merged.
+- **RV10** Review: telling button cut after "That's the theory."

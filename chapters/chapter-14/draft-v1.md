@@ -62,7 +62,7 @@ Behind him, on the box by the thrusters, is the red switch under its hinged cove
 
 There's a pull handle for it in the cockpit, and beside it Dilya has taped a label that says DILYA too, and under that, in smaller letters, *pull = arm. Box does the rest. Don't touch anything else.* He pulls it. Something thunks behind him, and a small green light comes on in the box's window, which he can see if he turns his head right round, and then starts, very slowly, to blink.
 
-It's armed and listening. When the hum climbs, the box will hear it climb, and at the top of the climb it will play Anna's numbers into the water through Maya's can, the opposite shape, the shove met with a pull. That's the theory. He has never once in his life trusted a theory he couldn't test, and he's sitting in a dead submarine at the bottom of a mountain betting on this one.
+It's armed and listening. When the hum climbs, the box will hear it climb, and at the top of the climb it will play Anna's numbers into the water through Maya's can, the opposite shape, the shove met with a pull. That's the theory.
 
 He turns his lamps off.
 
