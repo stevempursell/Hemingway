@@ -36,3 +36,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **RV3** Review: Zamir hasn't reached the third gate yet, so it isn't "louder"; rest is an hour.
 - **RV4** Review: cut the Ostrander thesis line (Ch. 14 carries the report).
 - **RV5** Review: narrator vouching aside cut.
+- **RV6** Review: stock stage simile swapped for Ben's world; echo pair joined.
