@@ -2,11 +2,11 @@
 
 Anna has crossed out every line of the list in her notebook except the one at the top. The others were things she could find out, or work around, or guess at well enough. The top one she can't. It says *the pulse, close*, and she has underlined it so many times that the pencil has gone through the paper.
 
-"Everything I've got is from the river," she says. "Or from Gleb's farm. I can tell you when it came, and roughly how big. I can't tell you its shape."
+"Everything I've got is from the river," she says. "Or from Gleb's farm. It's like trying to work out what somebody said from the sound through three walls. I can tell you somebody spoke, and roughly how loud. I can't tell you the words."
 
-She's in the hangar with Maya and Dilya, at the end of the workbench, in the middle of the morning, with a pot of the canteen's coffee between them that nobody is drinking. Ben is down in the Kitchen. Zamir went straight from the meeting back up the side valley with the Niva full of crowbars, and a few of Ben's crew in the back of a Deka pickup behind him, and a reel of field wire on the pickup's tailgate paying out behind them up the track.
+She's in the hangar with Maya and Dilya, at the end of the workbench, early in the morning, with a pot of the canteen's coffee between them that nobody is drinking. Ben is down in the Kitchen. Zamir left at dawn for the side valley with the Niva full of crowbars, and a few of Ben's crew in the back of a Deka pickup behind him, and a reel of field wire on the pickup's tailgate paying out behind them up the track.
 
-"Nothing works past the slab," Dilya says. "Every hydrophone on that side of it was on a Lampshell or on the relay."
+"Nothing works down there," Dilya says. "Babushka's dead. Kefir's dead. Tolstoy's dead. Every hydrophone we had was on a Lampshell or on the relay."
 
 Maya looks up.
 
@@ -28,9 +28,9 @@ Anna looks at Dilya. Dilya has gone very still, as she does when she's thinking 
 
 Dilya looks at her for a moment and nods. "No phone," she says. "While we're listening, he can't talk to us, and we can't talk to him."
 
-They go down together, the three of them, in borrowed hard hats and lamps. The new falls in the adit have been cleared enough to walk through, crouching, and somebody has hung a string of battery lanterns along the worst of it like a garden party. In the Kitchen the brown pool is rising and falling as it was yesterday, slowly, up and down the tape measure screwed to the rock, and a boy from Ben's crew is sitting on a crate beside it with the clipboard on his knee. Ben is at the far end of the chamber with his sleeves rolled up, among a great many cases, and lifts a hand to them without coming over.
+They go down together, the three of them, in borrowed hard hats and lamps. The new falls in the adit have been cleared enough to walk through, crouching, and somebody has hung a string of battery lanterns along the worst of it like a garden party. In the Kitchen the brown pool is breathing as it was yesterday, slowly, up and down the tape measure screwed to the rock, and a boy from Ben's crew is sitting on a crate beside it with the clipboard on his knee. Ben is at the far end of the chamber with his sleeves rolled up, among a great many cases, and lifts a hand to them without coming over.
 
-Maya talks to Pasha, and Anna stands beside her and listens to the small voice in the receiver. It stops to breathe in the middle of sentences. Maya closes her eyes for a moment the first time it happens.
+Maya talks to Pasha, and Anna stands beside her and listens to the small voice in the receiver. It stops to breathe in the middle of sentences. Maya, who has been talking to it for two days, closes her eyes for a moment the first time it happens.
 
 "The relay box," Maya says. "On the shelf, by the cache. The big gray one."
 
@@ -64,7 +64,7 @@ It takes him twenty minutes. He talks the whole time, between breaths, to himsel
 
 "Done. I think. It's done."
 
-Dilya is crouched at the Kitchen end of the line with her own wires bared and her data logger open in her lap, a scuffed yellow box she uses for recording voltages, which was switched off in a drawer when the first pulse came and has worked ever since. She has plugged a pair of headphones into it. She looks at Maya, and Maya looks at Anna.
+Dilya is crouched at the Kitchen end of the line with her own wires bared and her data logger open in her lap, a scuffed yellow box she uses for recording voltages, which was switched off in a drawer when the first pulse came and has worked ever since. She has spliced a pair of headphones onto the line beside it. She looks at Maya, and Maya looks at Anna.
 
 Anna takes the receiver. She has never spoken to him before. "Pasha," she says. "This is Anna. The hydrologist. Thank you."
 
@@ -78,7 +78,7 @@ Dilya takes the line wires off the Kitchen phone and puts them on her logger, an
 
 ***
 
-There's only the one pair of headphones, and after a moment's wordless negotiation Maya takes one earpiece and Anna the other, their heads close together over the yellow box, while Dilya watches the numbers on its screen.
+There's only the one pair of headphones on the line, and after a moment's wordless negotiation Maya takes one earpiece and Anna the other, their heads close together over the yellow box, while Dilya watches the numbers on its screen.
 
 At first there's only hiss, and Anna's heart sinks. Then Dilya turns a knob on the box, and the hiss drops away, and through it, small and close and astonishingly clear, comes the Bell.
 
@@ -122,15 +122,15 @@ Behind her she can hear Maya telling him that he did it right, that he did it pe
 
 By the middle of the afternoon the gauge house is no longer Zamir's.
 
-Dilya's crew found the field telephones in the station's basement, in a locked cage behind the boiler, under a tarpaulin and decades of dust: a dozen of the old green sets in their steel cases, the same model as the ones in the Kitchen, with spare handsets wrapped in oiled paper. Some of them are now screwed to a plank on the gauge-house wall, side by side, each with a strip of tape above it and a word on the tape in Dilya's capitals: KITCHEN, VALLEY, HANGAR. From each one a pair of wires runs out through the door. The KITCHEN line goes up the hill to the adit and down to Ben. The VALLEY line was laid this morning off the back of a pickup, three kilometers of it along the track and up the side valley to the concrete door, and at the end of it, at the gallery door, is Zamir.
+Dilya's crew found the field telephones in the station's basement, in a locked cage behind the boiler, under a tarpaulin and a quarter of a century of dust: a dozen of the old green sets in their steel cases, the same model as the ones in the Kitchen, with spare handsets wrapped in oiled paper. Some of them are now screwed to a plank on the gauge-house wall, side by side, each with a strip of tape above it and a word on the tape in Dilya's capitals: KITCHEN, VALLEY, HANGAR. From each one a pair of wires runs out through the door. The KITCHEN line goes up the hill to the adit and down to Ben. The VALLEY line was laid this morning off the back of a pickup, three kilometers of it along the track and up the side valley to the concrete door, and at the end of it, on a sentry box with no front, is Zamir.
 
-Maya has the folding stool by the slot in the floor, with her hydrophone back in the river and a laptop on her knees, listening. Anna has the shelf, and she has cleared Zamir's dead instrument off it, carefully, and put his paper strips in a box, and spread out her own things in their place: her notebook, the green one, now nearly full; a borrowed laptop with a cracked corner; Dilya's logger with the Bell recording on it; Gleb's strip; a calculator from the canteen that she suspects was used for the till; and a great many sheets of paper.
+Maya has the folding stool by the slot in the floor, with her hydrophone back in the river and a laptop on her knees, listening. Every so often, without seeming to know it, she hums along under her breath, a low note somewhere beneath the river's. When Anna looks up she stops. "Choir," she says, not looking up from the screen. "Tuesdays, in a church off the Arbat that's freezing nine months of the year. Second alto. We get the notes nobody else wants." She settles the headphones again. Anna has the shelf, and she has cleared Zamir's dead instrument off it, carefully, and put his paper strips in a box, and spread out her own things in their place: her notebook, the green one, now nearly full; a borrowed laptop with a cracked corner; Dilya's logger with the Bell recording on it; Gleb's strip; a calculator from the canteen that she suspects was used for the till; and a great many sheets of paper.
 
 She has been working since noon.
 
-It isn't hard, the idea of it. The pulse, as it comes out of the Bell, is a shape: a push, and then a smaller push, and then a smaller one again, each a copy of the last.
+It isn't hard, the idea of it. The pulse, as it comes out of the Bell, is a shape: a push, and then a smaller push, and then a smaller one again, each a copy of the last, as a bell rings after it's been struck. To cancel it you make the same shape upside down. Where it pushes, you pull. Where it pulls, you push. If the two meet at the same moment, in the same water, they flatten each other out.
 
-The difficulty is the doing. She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to work out how it would have looked a little further on, in the chamber, where it starts, and that's a guess. She has to turn it upside down. She has to work out how loud the answer must be, and how long it has to last, and most of all when it has to start, because a cancellation that arrives a fraction late only adds a second pulse to the first.
+The difficulty is the doing. She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to work out how it would have looked a little further on, in the chamber, where it starts, and that's a guess, but it's a guess she can make better than anyone else here, because she knows how water carries things. She has to turn it upside down. She has to work out how loud the answer must be, and how long it has to last, and most of all when it has to start, because a cancellation that arrives a fraction late only adds a second pulse to the first.
 
 That last part frightens her, and she has been honest about it. The only warning they get is the hum rising, and it rises for a few minutes every time before the pulse comes. If the emitter is listening for that rise and starts its answer at the right point in it, it may work. If it starts at the wrong point, it'll make things worse.
 
@@ -146,11 +146,11 @@ She has brought soup in two enamel mugs, and bread, and a little dish of salt, a
 
 "I'm sorry."
 
-"Don't be. It's very ordinary, losing cells. You lose a dish, you start another." She takes the empty mug. "There. That's my news, and it's ordinary. I thought you might like some."
+"Don't be. It's very ordinary, losing cells. You lose a dish, you start another." She takes the empty mug. "I wanted to tell you something ordinary. Everything today is so extraordinary. I thought you might like one ordinary thing."
 
-Anna laughs, and it hurts her throat. "Thank you."
+Anna laughs, and it hurts her throat. "Thank you. I would."
 
-"Eat the bread."
+"Then that's my ordinary thing. Eat the bread."
 
 By early evening the light outside the gauge-house door has gone gold and long, and Anna has a column of numbers. It's the pulse turned upside down, as well as she can make it, written out in her own small square figures on two sheets of paper, with the timing worked out beside it in a second column, and a note at the bottom in capitals for Dilya: *START HERE. NOT BEFORE.* She has checked it more times than is useful.
 
@@ -160,7 +160,7 @@ Dilya comes up from the hangar to collect it. She has been building the emitter 
 
 "I don't know," Anna says. "Nobody's ever done it. If it's in the right place, and it starts at the right time, I think it'll take most of it away. Near itself, at least. I can't tell you how near."
 
-Dilya nods, once, and goes.
+Dilya nods, once, as if that's the answer she expected and the one she'd have given herself. Then she goes.
 
 Eva comes at dusk and doesn't come in. She stands in the doorway of the gauge house with the last of the light behind her, in her coat, and looks at the three telephones on their plank, and the papers, and Maya on her stool with her headphones on, and Anna at the shelf.
 
@@ -172,7 +172,7 @@ Anna turns to the plank. She cranks the handle of the telephone marked KITCHEN a
 
 "Ben."
 
-"Here." He sounds tired and very calm. "Bathtub's still in the hangar. We start moving it tonight. Dilya's got your numbers. Pasha says hi, he says tell the hydrologist she's got a nice voice." A pause. "We're not ready yet. We're ready for the first part. He's on his last canister, Anna."
+"Here." He sounds tired and very calm. "Bathtub's still in the hangar. We start moving it tonight. Dilya's got your numbers. Pasha says hi, he says tell the hydrologist she's got a nice voice." A pause. "We're not ready yet. We're ready for the first part."
 
 "Thank you. Stay on."
 
