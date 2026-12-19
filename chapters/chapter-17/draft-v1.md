@@ -1,6 +1,6 @@
 # CHAPTER SEVENTEEN
 
-The port thruster comes apart in Ben's hands like a cheap watch.
+The port thruster gives up its last bolt at a quarter past seven in the morning.
 
 He's on his back under the Bathtub on a creeper board, with a lamp clipped to the hull above his face and Dilya's feet beside his head, and he has taken off the shroud and the propeller and the six bolts that hold the motor to its mount, and the motor slides out into his hands with a little trickle of water and lies there on his chest, dead. It doesn't smell burned or look damaged. It looks exactly like a thruster motor, which is what makes him want to throw it across the hangar.
 
