@@ -35,3 +35,4 @@
 - **RV5** Review §2/§5: page-number stack cut (only p. 22 kept); Ben's eight-day delay acknowledged as the doubt beat.
 - **RV6** Review §3: 'He saw.' merged; tense slip and recycled 'Frankfurt or Moscow… room' fixed.
 - **RV7** Review §3/§5: 'board' (collides with Deka's board) to 'sign'; array inventory de-numbered.
+- **RV8** Review §3: flake tense ('went to Frankfurt').
