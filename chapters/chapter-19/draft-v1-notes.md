@@ -41,3 +41,4 @@
 - **RV7** Review: Sokolov's bare desk described once (Ch. 18).
 - **RV8** Review: button line cut (the slung rifles already show it).
 - **RV9** Review: echo pair trimmed.
+- **RV10** Review: room dimensions cut (numerals).

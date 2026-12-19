@@ -120,7 +120,7 @@ The woman looks at the pages for a while. Then she looks at the inside cover, an
 
 "Thank you, Dr. Morozova," she says, and they go.
 
-At four Sokolov comes. He stands in the doorway of her room, which is a box three meters by four with a bed and a locker and a window that looks out at the back of the generator shed, and he tells her, in his flat correct voice, that pending her debrief by the working group she is asked to remain in her quarters. It's for her own safety. Meals will be brought. She may walk in the yard behind the prefab for an hour in the morning and an hour in the afternoon, accompanied. If she needs anything she should ask the man at the door.
+At four Sokolov comes. He stands in the doorway of her room, which is a box with a bed and a locker and a window that looks out at the back of the generator shed, and he tells her, in his flat correct voice, that pending her debrief by the working group she is asked to remain in her quarters. It's for her own safety. Meals will be brought. She may walk in the yard behind the prefab for an hour in the morning and an hour in the afternoon, accompanied. If she needs anything she should ask the man at the door.
 
 "Is there a man at the door?"
 
