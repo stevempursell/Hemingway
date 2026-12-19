@@ -40,3 +40,4 @@
 - **RV6** Review: Fanis lives three houses down, not next door; the bags went the other way.
 - **RV7** Review: Sokolov's bare desk described once (Ch. 18).
 - **RV8** Review: button line cut (the slung rifles already show it).
+- **RV9** Review: echo pair trimmed.
