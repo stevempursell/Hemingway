@@ -36,3 +36,4 @@
 - **RV5** Review: "a wall that grows back" said once (kept at the end of S3).
 - **RV6** Review: "The springs are running." no longer a one-line paragraph (echo of Ch. 12).
 - **RV7** Review: third use of "a great many small waters" cut; end on the act.
+- **D1** Developmental step 2 (L3): Ch. 15 gets a problem. A Ministry engineer, worried about the cracked Nurgali bridge pier, wants the gates shut. Zamir argues them open and signs for it, so the gates are now his name on paper (feeds 'Somebody local to see they are' and Ch. 18).
