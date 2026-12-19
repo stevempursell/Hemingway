@@ -166,7 +166,7 @@ It isn't dramatic. The line of her track on the big screen simply stops growing,
 
 Ben puts the sandwich down. "Babushka," he says, in the voice of a man speaking to a dog that has gone into a hedge.
 
-Dilya already has the camera up. It shows rock, very close, brown and fluted, and a wash of silt drifting across the light. The passage here is a pinch about an hour back from the Bell, low and wide like a letterbox, and Babushka came through it on the way in with her belly almost on the floor. On the way back she has come in a little high, and the ceiling has a lip on it, and her own thrusters, pushing her forward and up, have jammed her under it like a cork.
+Dilya already has the camera up. It shows rock, very close, brown and fluted, and a wash of silt drifting across the light. The passage here is a pinch a few minutes past the Bell, low and wide like a letterbox, and Babushka came through it on the way in with her belly almost on the floor. On the way back she has come in a little high, and the ceiling has a lip on it, and her own thrusters, pushing her forward and up, have jammed her under it like a cork.
 
 "Stop," Ben says. "All stop."
 
@@ -186,4 +186,4 @@ She backs out from under the lip like a crab out of a crack, an inch at a time, 
 
 "I'll write it on your forehead," says Dilya.
 
-On the telephone from the Bell, Pasha wants to know what that noise was, because for five minutes something on the other side of the wall has been grinding its teeth. At the end of the table Maya takes her headphones off and says that whatever it was, it's all over her recording, and she would like it known that she has been very patient.
+On the telephone from the Bell, Pasha wants to know what that noise was, because for five minutes something in the relay's hydrophone has been grinding its teeth. At the end of the table Maya takes her headphones off and says that whatever it was, it's all over her recording, and she would like it known that she has been very patient.

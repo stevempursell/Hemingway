@@ -33,3 +33,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **M3** Data path (Ch. 4 review fix 1a, missed in the first pass): Lampshells are untethered, so Anna's trace comes up by the Bell relay and the telephone wire.
 - **M4** Evening coda trimmed (P2): terrace paragraph carries the snag; question-mark beat cut.
 - **M5** Pasha's sump trip carries a little real risk: the count before the phone clicks.
+- **M6** Snag geography: the pinch is just past the Bell, so Pasha can hear it on the relay hydrophone.
