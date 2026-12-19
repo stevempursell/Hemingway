@@ -4,7 +4,7 @@ The Ministry divers find her on the second day.
 
 Anna isn't there when it happens. She's in the gauge house with her loggers, because the river is still doing things she needs to write down, and Leena comes to the door at a little after two in the afternoon with her hat in her hands and says, "They've found her," and nothing else, and waits.
 
-They walk up to the adit together. Everybody is there, or seems to be: the contractors in their orange overalls standing in a loose crowd by the cylinder racks, the cook with his apron on, Galina with her binder held against her chest like a shield. Dilya is by the barrier with Pasha, who is in a wheelchair from the clinic in Beloretsk that he refuses to admit he needs, with a blanket over his knees and his face turned toward the tunnel. Ben is a little apart from everyone, by himself. Zamir is beside him.
+They walk up to the adit together. Everybody is there, or seems to be: the contractors in their orange overalls standing in a loose crowd by the cylinder racks, the cook with his apron on, Galina with her binder held against her chest like a shield. Dilya is by the barrier with Pasha, who is in a wheelchair from the clinic in Beloretsk that he refuses to admit he needs, with a blanket over his knees and his face turned toward the tunnel. Ben and Zamir stand a little apart from everyone.
 
 It takes a long time. The rescue team are careful people, very quiet, in black drysuits with the Ministry's crest on the shoulder, and they come up out of the tunnel slowly, four of them, with the stretcher between them in a gray bag. Anna has seen a body before. Her grandfather, in the front room in Pinsk, with the mirrors covered. This isn't like that. This is a shape, and the shape is too small.
 
