@@ -47,3 +47,4 @@
 - **RV14** Review: notebook provenance repeat cut.
 - **RV15** Review: over-signaled sentence plainer.
 - **RV16** Review fix left from the first pass: corrective/echo run at the river sound.
+- **D1** Developmental step 6 (Ch. 11 review open item): the Bathtub's launch into the pool shown in one clause, in Maya's call.
