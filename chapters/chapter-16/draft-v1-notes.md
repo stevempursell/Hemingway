@@ -34,3 +34,4 @@
 - **RV4** Review: self-contradiction ("by himself / Zamir is beside him").
 - **RV5** Review: corrective pair merged.
 - **RV6** Review: Kefir specification justification cut.
+- **RV7** Review: "hurt" to "cut" (Anna's word; no anthropomorphizing).

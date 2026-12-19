@@ -74,7 +74,7 @@ They sit and look at it.
 
 "So what is it?"
 
-Anna shakes her head. It's the question she has been asking since the first day, in one form or another, since she stood on the weir with her old meter and the reading came out wrong, and every answer she has had since has only been a better description of not knowing. It grows and it hums, and it answers when you hurt it, and the answer kills people. That's a description. It isn't what it is.
+Anna shakes her head. It's the question she has been asking since the first day, in one form or another, since she stood on the weir with her old meter and the reading came out wrong, and every answer she has had since has only been a better description of not knowing. It grows and it hums, and it answers when you cut it, and the answer kills people. That's a description. It isn't what it is.
 
 "I don't know," she says. "I know what it does."
 
