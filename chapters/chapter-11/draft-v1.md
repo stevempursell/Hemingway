@@ -26,7 +26,7 @@ Galina opens the binder. "Section nine," she says. "Movement of heavy equipment 
 
 Adit 3 slopes into the hill at a gentle grade, and for the first fifty meters it's still Deka's tunnel, with the rubber matting and the cables clipped along the ceiling, though the lamps are dead now and they go by head torch. The cart rolls easily. Rustam and another man walk in front with a rope around a post to brake it, and the others walk behind, and Ben walks beside the bubble with his hand on the hull as if it were a horse that might shy.
 
-He finds he's talking the way he talked on ships. Short and clear, with nothing wasted. *Easy. Hold. Left a little. Good. Walk on.* He hasn't used that voice since he was thirty-five, and it comes out of him whole, as if it had been waiting in a locker, and the men respond to it the way men always do. He doesn't like noticing that he's doing it, and he notices anyway.
+He finds he's talking the way he talked on ships. Short and clear, with nothing wasted. *Easy. Hold. Left a little. Good. Walk on.* He hasn't used that voice since he left the Navy, and it comes out of him whole, as if it had been waiting in a locker, and the men respond to it the way men always do.
 
 Past the last of the matting the tunnel turns old: bare rock, Soviet steel arches every two meters, a drainage channel running down the left side with water in it that wasn't there a week ago. Then they come to the fall.
 
