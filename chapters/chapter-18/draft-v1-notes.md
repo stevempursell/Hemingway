@@ -31,3 +31,4 @@
 - **RV4** Review: cut the sentence that names the book's own device.
 - **P1** Whole-book pass: Zamir meets the name Shulganite in the letter and knows what Frankfurt doesn't (Shulgan, the brother who chose the dark).
 - **RV5** Review: 1957 is the grandmother's flood (Ch. 12), not a second event.
+- **RV6** Review: second "thirty years" in the paragraph varied.
