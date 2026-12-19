@@ -42,3 +42,4 @@
 - **RV8** Review: button line cut (the slung rifles already show it).
 - **RV9** Review: echo pair trimmed.
 - **RV10** Review: room dimensions cut (numerals).
+- **RV11** Payoff of the Ch. 3 Granit seed (P4): Anna knows the patch from the man at the gate.
