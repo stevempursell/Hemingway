@@ -81,3 +81,8 @@
 | O6 | **Pasha lives; Dilya gets him out** (after Ben's return, Ch. 14–15) | Author card: "Lives; Dilya gets him out" |
 | O9 | **Village men go into the north gallery with Zamir; Maya dies in Ch. 13** in the Kitchen | Author card: "Village men; Maya dies Ch. 13" |
 | O10 | **Book 1's danger: blowout flood.** The pulses crack the mountain's plumbing; the river could burst out of the hillside as in 1957 and flood the camp and Nurgali | Author card: "Blowout flood" |
+
+## 2026-12-19: Book 1 length and the Faustian bargain
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| L1 | Book 1 stays near its current length (about 77k). Don't expand the aftermath: a long Book 1 aftermath would hurt Book 2's pacing. Fix the bargain by putting the prize on the page in Ch. 16–17 | Card: "Add the prize only"; author chat 2026-12-19 | Book 1 |

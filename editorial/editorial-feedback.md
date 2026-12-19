@@ -188,3 +188,7 @@ RECURRING: the voice profile flagged tricolons and doublets (C2) at setup, and t
 | Finish the first draft straight through; don't stop to polish earlier chapters | Project (process) | Ch. 11–20 drafted straight through (B4). Earlier chapters wait for the end-of-draft revision | Canon gaps and story choices still go to him on cards |
 | A reader must be able to answer the five questions by the end | Project (likely Universal for this series) | `editorial/arc-plan-ch11-20.md` §1 maps each question to chapters. Plans check it | The answers are what characters can know; the lore beyond that stays unexplained |
 | Endings complete character journeys, not lore | Universal | Each POV's last chapter turns on a choice the character makes. Lore appears only as what they can see | n/a |
+
+## 2026-12-19: length, aftermath, Faustian bargain
+- Author: "34,520 words and only 20 chapters is sort of short for a novel." Then: "we don't want to spend so long in book 1s aftermath that we hurt book 2s pacing. Also wasn't the point of the end of 1 to be that there was a Faustian bargain being struck by Deka?"
+- Lesson (structural): Book 1's ending is a handoff to Book 2. Keep the aftermath lean. The bargain needs both sides on the page: the cost *and* the prize. The Ch. 16–20 draft showed the cost only.

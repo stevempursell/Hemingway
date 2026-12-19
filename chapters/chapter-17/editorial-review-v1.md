@@ -103,3 +103,10 @@ Per 1,000 words (3,244 total):
 
 ## Does it read like a novel?
 Yes, in S1 and S3, which are scenes about people doing things with their hands while their lives change. S2 reads partly like a memo of terms. That's the one place the reader should be inside the seduction, and right now they're handed a summary of it.
+
+## Delta review, 2026-12-19 (P1–P2, the prize)
+- **Knowledge:** Ben built Kefir and knows its compass trace. His superconductor reference comes from his own past (a helium-cooled magnetometer on a survey ship), not from exposition. Brandt claims nothing himself; he reports what the physicists say, with their doubt attached. Eva has already seen the sheet, which is consistent with her not raising it.
+- **Causal model:** this names a property of the material (bible §IV: Shulganite is a room-temperature superconductor) as Deka's unconfirmed reading. It doesn't explain the hum, the pulse, the purity or the regrowth, and it doesn't link the compass to the pulse. Checklist: pass.
+- **Continuity:** Ch. 6 shows Kefir holding the flake before the cut, with live data up the wire. Ch. 20's flake going to Frankfurt now reads as the test. Ch. 15's "So what's it worth?" now gets its answer two chapters later.
+- **Risk:** "twenty years away for sixty years" is a familiar joke. It suits Ben, but cut it if it reads as glib. The P2 list of uses is three items long; it's the one place the book lets the miracle be imagined, so I kept it.
+- Words: 3,215 → 3,695.
