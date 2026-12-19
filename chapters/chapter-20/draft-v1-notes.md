@@ -37,3 +37,4 @@
 - **RV7** Review §3/§5: 'board' (collides with Deka's board) to 'sign'; array inventory de-numbered.
 - **RV8** Review §3: flake tense ('went to Frankfurt').
 - **RV9** Review §3: drift arithmetic made consistent (12 s at about a second a day = twelve days); number run trimmed.
+- **D1** Developmental step 3 / P5: the signing costs him; Maya (Rustam's coat) is in his head and doesn't leave. No speech.

@@ -18,7 +18,7 @@ Brandt leans over from his chair, without getting up, and reads it upside down. 
 
 Ben initials it.
 
-He signs on the last page. Eva signs below him, and Brandt below her, as witness, and then Eva takes one of the folders and squares it on the desk and puts her hand flat on it for a moment, the way Zamir used to put his hand on the weir.
+Before he signs, he finds he's thinking about Rustam's coat, and how far down it came on her, to the knees. He waits for the thought to go, because he isn't going to sign with it in his head. Then he understands that it isn't going to go, and he signs with it there, on the last page. Eva signs below him, and Brandt below her, as witness, and then Eva takes one of the folders and squares it on the desk and puts her hand flat on it for a moment, the way Zamir used to put his hand on the weir.
 
 "Thank you," she says.
 
