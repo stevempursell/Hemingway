@@ -30,3 +30,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **M1** Momentum: gauge-house opening tightened (lock history and instrument trimmed); closing philosophical button cut.
 - **M2** Momentum follow-through: Ben's meeting report carries Ch. 2's drowned motor (and the oven).
 - **M3** Stakes sooner (P2): Zamir's warning names the village and the 1957 flood, which Ch. 12 and Ch. 18 pay off.
+- **M4** Seed the institutional power early (P4): the man at the gate is Granit's, a contractor Deka pays; nobody remarks on it.

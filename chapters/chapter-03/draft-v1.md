@@ -88,7 +88,7 @@ She writes that down too, and then a small note beside it that he can't read ups
 "Of course," Bortnik says, and makes a note, and the meeting moves on to the canteen, where somebody has been stealing the yogurt.
 ***
 
-His car is a green Niva older than most of Deka's staff, parked where he always parks it, outside the fence at the edge of the gravel where the road turns down toward the bridge. He prefers to leave it there. The young man in the guard hut waves him through the gate in both directions and has stopped asking why.
+His car is a green Niva older than most of Deka's staff, parked where he always parks it, outside the fence at the edge of the gravel where the road turns down toward the bridge. He prefers to leave it there. The young man in the guard hut waves him through the gate in both directions and has stopped asking why. He isn't Deka's. He wears a gray jacket with a small white mountain on the shoulder and the word GRANIT under it in Latin letters, the patch of a company Deka pays to watch its gate, and Zamir, who knows most of the young men in the district, has never seen him before the summer.
 
 He has the door open and one foot in when he hears someone coming fast across the gravel behind him, and turns, and it's the hydrologist, with her notebook under her arm and her hard hat in her hand.
 
