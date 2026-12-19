@@ -26,7 +26,7 @@ He signs on the last page. Eva signs below him, and Brandt below her, as witness
 
 "I'm going to anyway." She takes her hand off the folder. "The board has approved a name for the site, for its new phase. It's on the second page. I don't know if you saw."
 
-He saw. *Base Glubina.* Glubina: the deep, the depth. Somebody in Frankfurt or Moscow had sat in a room and chosen it, and he supposes it was a good choice, as these things go. It sounds like a place where serious people do serious things. It sounds nothing like a Soviet stove in a cave with a pool in front of it that breathes.
+He saw: *Base Glubina.* Glubina: the deep, the depth. Somebody in Frankfurt has chosen it, and he supposes it was a good choice, as these things go. It sounds like a place where serious people do serious things. It sounds nothing like a Soviet stove in a cave with a pool in front of it that breathes.
 
 "I saw," he says.
 
