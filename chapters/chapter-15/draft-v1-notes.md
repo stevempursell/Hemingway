@@ -34,3 +34,4 @@
 - **RV3** Review: cut the repeated coral comparison (Ch. 14, 16 keep it).
 - **RV4** Review: theme summary sentence cut ("Thirty years of other people's laughter").
 - **RV5** Review: "a wall that grows back" said once (kept at the end of S3).
+- **RV6** Review: "The springs are running." no longer a one-line paragraph (echo of Ch. 12).
