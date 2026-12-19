@@ -2,15 +2,15 @@
 
 His kitchen table in Nurgali was made by his grandfather out of a single larch board, and it's the biggest flat thing in the house. By midnight it isn't big enough. Zamir has had to bring in the ironing board from the hall and set it up at the end, at its lowest, to take the overflow.
 
-Ben's tape sheets are at one end, squared into a pile, with a river stone on them. Dilya's maps are in the middle. She printed them for him on the hangar's one working printer, sheet by sheet, the whole green tangle of passages the yellow machines drew before they were lost, and taped the sheets together edge to edge in a long ragged strip that runs from the Kitchen at one end down to the chamber at the other. She wrote the scale on it in red pen, and the north arrow.
+Ben's tape sheets are at one end, squared into a pile, with a river stone on them. Dilya's maps are in the middle. She printed them for him on the hangar's one working printer, sheet by sheet, the whole green tangle of passages the yellow machines drew before they were lost, and taped the sheets together edge to edge in a long ragged strip that runs from the Kitchen at one end down to the chamber at the other. She wrote the scale on it in red pen, and the north arrow, and at the end, beside the chamber, a small cross. He didn't ask her what the cross meant.
 
 His own maps are on the ironing board. Under them, in two stacks on the floor, are his father's books.
 
-He hasn't opened the books in some years. They're the survey volumes his father brought home from the station when it closed, in gray card covers with the corners worn round, a whole shelf of them, which he kept in the flat in Ufa and then in this house. When his father died Zamir read them all, one long winter, and learned a great deal about where the station's engineers had driven their tunnels and how much concrete they'd poured. They are very dull books.
+He hasn't opened the books in some years. They're the survey volumes his father brought home from the station when it closed, in gray card covers with the corners worn round, a whole shelf of them, which he was not supposed to bring home and did. He read them all the winter his father died, and learned where the station's engineers had driven their tunnels and how much concrete they'd poured, and nothing else. They are very dull books. He's always been grateful for that.
 
 He has found the one he wants. It's open on the larch board in front of him, held flat with the teapot, at a folded plan that opens out to the size of a tablecloth.
 
-It's the plan of the drainage. After the flood in the fifties, the one he used to lecture about until people stopped coming, the station's engineers decided they didn't want the river coming up their adits again. So they drove galleries, long tunnels lower than the adits, out under the hill to the north, and brought them out in the side valley right behind the springs, so that the water that had always come out there came out through the galleries instead. When the water in the mountain rose, it would find the galleries before it found the adits, and run out along them into the side valley, and away. And at the valley end, so they could control it, they built gates. Sluices, his father's plan calls them, steel doors in steel frames, raised and lowered by an iron wheel, one at the mouth and more inside, at the junctions, so the engineers could choose which gallery ran and which didn't. He has walked up the side valley in his life and seen the concrete mouth in the hillside, with its rusted door, and the wheel in its housing. Most people who walk up there think it's a bunker.
+It's the plan of the drainage. After the flood in the fifties, the one he used to lecture about until people stopped coming, the station's engineers decided they didn't want the river coming up their adits again. So they drove galleries, long tunnels lower than the adits, out under the hill to the north, into the side valley, where the ground falls away. When the water in the mountain rose, it would find the galleries before it found the adits, and run out along them into the side valley, and away. And at the valley end, so they could control it, they built gates. Sluices, his father's plan calls them, steel doors in steel frames, raised and lowered by an iron wheel, one at the mouth and more inside, at the junctions, so the engineers could choose which gallery ran and which didn't.
 
 He takes Dilya's long strip of maps and lays it over his father's plan.
 
@@ -28,7 +28,7 @@ His own maps are the work of thirty years and look it. They're old topographic s
 
 What he hasn't done, in thirty years, is set the crosses beside the water.
 
-Now he gets out a pencil and a clean sheet and makes a list. He puts down every drowning, every one taken, with its year, and beside each one everything he knows about the water that year, from his own notes and the station's old gauge records and the newspapers in the district library, where he has spent more winter afternoons than he'd like to admit: the spring the ice jammed in the gorge below Nurgali and the river backed up into the village, the flood of 1957, the wet summer before the war. It takes him until nearly three.
+Now he gets out a pencil and a clean sheet and makes a list. Every drowning, every one taken, with its year. Beside them, everything he knows about the water in those years, from his own notes and the station's old gauge records and the newspapers in the district library, where he has spent more winter afternoons than he'd like to admit. The spring the ice jammed in the gorge below Nurgali and the river backed up into the village. The flood of 1957. The wet summer before the war. It takes him until nearly three.
 
 When he's finished, he sits looking at the list for a long time.
 
@@ -36,9 +36,11 @@ It isn't perfect, because stories aren't. There are crosses with no flood beside
 
 He gets his grandmother's version out of his own memory, where it has always been. She told it at this table, on this board, shelling peas into a bowl. *The master of the water is patient,* she said. *Block his ways and he'll drown you. Leave his doors open and he sleeps.* Zamir was eight years old and asked her where the doors were, and she told him, without looking up from the peas. Up the side valley, she said, where the water comes out of the hill in spring. Everybody knew that. The springs in the side valley were his doors.
 
+They've been dry since the station closed.
+
 He has walked past them, like everyone else: a line of stony hollows along the side valley below the concrete mouth with its rusted door, furred with old white lime where water used to run, full of nettles. He knows when they went dry, because it's in one of the gray books on the floor at his feet, in his father's hand, in a column of routine closures when the station was shut down: *Gallery gates N1–N4 closed and secured.* A line in a list. Somebody walked up the side valley with a key and wound the wheels down, because that's what you do when you close a station, and went home.
 
-He doesn't believe in the vodyanoy, and never has. He believes that people who lived beside this river for a thousand years without instruments noticed things, and remembered them the only way they could, and that a story told to a child over a bowl of peas will outlast any survey book.
+He doesn't believe in the vodyanoy, and never has. His grandmother didn't know about pressure. She knew where the doors were.
 
 The kettle has boiled and gone cold again. He doesn't remember turning it off.
 
@@ -120,7 +122,7 @@ Ben looks as if he wants to argue, and doesn't. Eva nods slowly, once, and turns
 
 "And you," she says. "Dr. Orlova tells me you think it can be switched off."
 
-Anna closes her notebook on her pencil. She tells them about the waves in the glass tank, and about noise-cancelling headphones, simply, in words anyone could follow. A wave and its mirror image, meeting, cancel each other out. If you can make the opposite of the pulse, at the right moment, in the right place, you can flatten it.
+Anna closes her notebook on her pencil. She tells them about the waves in the glass tank, and about the headphones on the plane, simply, in words anyone could follow. A wave and its mirror image, meeting, cancel each other out. If you can make the opposite of the pulse, at the right moment, in the right place, you can flatten it.
 
 "But it has to be close," she says. "I can't do it from here. By the time it gets to the river it's been through so much rock that it's a different shape. You'd be cancelling the wrong thing. You'd have to make the opposite noise right where it starts." She hesitates. "And I'd need to hear it there first. Properly. I don't have that yet."
 
@@ -132,11 +134,11 @@ Anna closes her notebook on her pencil. She tells them about the waves in the gl
 
 He pulls the corner of the tarp back. Underneath it's white and blunt and absurd, a fat little hull with a bubble of clear acrylic at the front, like a bathtub with a lid.
 
-"It's a toy," Ben says. "It's a brochure. The crew call it the Bathtub."
+"It's a toy," Ben says. "It's a brochure. Some vice-president bought it."
 
 "It's rated for caves," Dilya says. "I read the manual. Somebody had to." She doesn't look at him. "It's rated deeper than anything here."
 
-Ben is looking at the bubble. "One person," he says, to himself more than anyone. "It takes one person."
+"It goes past the Bell," Ben says. He's talking to himself now. "To get to the chamber it has to go past the Bell. If the water's quiet. If we can do something about that slab." He stops. "One person. It takes one person."
 
 He looks up, round the ring of faces, and lands on Eva.
 
