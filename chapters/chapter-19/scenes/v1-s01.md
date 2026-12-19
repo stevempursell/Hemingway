@@ -2,7 +2,7 @@
 
 "Of course," Sokolov says. "Write it down for me, please. The address, and what you want to send."
 
-He's at his desk in the admin prefab, the one at the end of the corridor with nothing on it but a lamp and a clipboard, and behind him, stacked against the wall, there are four cardboard boxes from a shop and a plastic map tube and a shoebox, with typed labels on them. Anna doesn't ask what they are. She writes the address of the regional environmental inspectorate in Ufa on the pad he gives her, copied from a letterhead she found on the Ministry rescue team's paperwork, and under it, *Report: Observations at Shulgan Station, A. Morozova, 4 pp.*, and gives it back.
+He's at his desk in the admin prefab, the one at the end of the corridor, and behind him, stacked against the wall, there are four cardboard boxes from a shop and a plastic map tube and a shoebox, with typed labels on them. Anna doesn't ask what they are. She writes the address of the regional environmental inspectorate in Ufa on the pad he gives her, copied from a letterhead she found on the Ministry rescue team's paperwork, and under it, *Report: Observations at Shulgan Station, A. Morozova, 4 pp.*, and gives it back.
 
 Sokolov reads it. "I'll add it to the queue," he says.
 

@@ -38,3 +38,4 @@
 - **RV4** Review: Zamir's link to Antonov unprepared; cut "I read him."
 - **RV5** Review: day counts (notebook carried more than a week; no signal since the pulse).
 - **RV6** Review: Fanis lives three houses down, not next door; the bags went the other way.
+- **RV7** Review: Sokolov's bare desk described once (Ch. 18).
