@@ -42,4 +42,4 @@
 3. Standing open items: C2, C3, O3, O4 (`editorial/open-decisions.md`).
 
 ## Next planned action
-Wait for the author's read of the full first draft (Ch. 2–20). Record O11 when answered. Then, on his word, the end-of-draft revision (R) chapter by chapter.
+Wait for the author's read of the full first draft (Ch. 2–20). Whole-book pass done 2026-12-19 (`editorial/whole-book-pass-2026-12-19.md`; total 77,119 words; L1 keeps the length). Record O11 when answered. Then, on his word, the end-of-draft revision (R) chapter by chapter.

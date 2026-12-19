@@ -102,3 +102,9 @@
 - `tools/assemble.sh draft` produced `manuscript/book1-draft-approved-20261218-052708.md` (prologue plus Ch. 1, 9,188 words).
 - Made `tools/*.sh` executable (approve.sh calls wordcount.sh directly).
 - Next: wait for the author's read of Ch. 2–10. Ch. 11 planning only on his ask, with O6 and O9 asked in the plan cards.
+
+## 2026-12-19 (continued session)
+- First draft complete (Ch. 11–20 drafted and reviewed 2026-12-18).
+- Length: the author chose "Add the prize only" (L1). Ch. 17 P1–P2 add Kefir's compass trace and Ben's reasoning about the prize.
+- Whole-book pass: `editorial/whole-book-pass-2026-12-19.md`. Shulganite named (Ch. 17 P3, Ch. 18 P1). About 50 unapplied review fixes applied across Ch. 11–20. Total 77,119 words.
+- Open: O11 (Anna's ending) card; "lethal to extract" reading; proposed project instructions.
