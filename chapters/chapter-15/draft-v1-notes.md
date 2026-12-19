@@ -35,3 +35,4 @@
 - **RV4** Review: theme summary sentence cut ("Thirty years of other people's laughter").
 - **RV5** Review: "a wall that grows back" said once (kept at the end of S3).
 - **RV6** Review: "The springs are running." no longer a one-line paragraph (echo of Ch. 12).
+- **RV7** Review: third use of "a great many small waters" cut; end on the act.
