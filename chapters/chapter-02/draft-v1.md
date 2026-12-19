@@ -83,7 +83,7 @@ Dilya looks at him. "It's been in the river."
 
 Adit 3 goes into the hill from the back of the old station, behind a steel door that Deka has painted blue and fitted with a keypad and that still has the Soviet stencil showing through the paint underneath, a number and a word Ben has been told means *ventilation*. Inside, the tunnel is just high enough to walk upright if you're not him. He walks it with his head tipped forward like a man looking for his keys, a cable drum on his shoulder, Dilya ahead of him with the trolley and the batteries, and the new lights Deka strung along the ceiling in the spring throwing his shadow down the floor in front of him and then behind, over and over.
 
-The rock sweats. That's the thing nobody believes until they come down here. The walls are wet all the time, every season, a film of water moving so slowly over the gray limestone that it looks like varnish until you put a finger in it, and the air smells like the inside of a well. The Soviets shored it with timber and then, when the timber rotted, with steel arches, and in the spring Deka's people shored it again with mesh and bolts wherever the old arches had given up. Ben has walked it maybe a hundred times. He still checks the mesh as he goes, the way you check the rigging on a boat that isn't yours.
+The rock sweats. That's the thing nobody believes until they come down here. The walls are wet all the time, every season, a film of water moving so slowly over the gray limestone that it looks like varnish until you put a finger in it, and the air smells like the inside of a well. The Soviets shored it with timber and then, when the timber rotted, with steel arches, and in the spring Deka's people shored it again with mesh and bolts wherever the old arches had given up. Ben has walked it maybe a hundred times. Today he walks it with half his mind on a drowned motor in a plastic tub in the hangar, and he still checks the mesh as he goes, the way you check the rigging on a boat that isn't yours.
 
 The tunnel runs straight for a long way and then bends and starts down, and a few minutes after that the walls open out and they're in the Kitchen.
 
@@ -208,13 +208,13 @@ It's a nice thing to say, and he knows it's a nice thing to say, and it works on
 
 "Went where the latrines were always going to go. He thinks slow. Doesn't mean he's wrong. Just means you have to wait for him to get there, and Bortnik doesn't wait for anybody."
 
-"No," Eva agrees. She tucks the tablet back under her arm. "Bortnik asked me this afternoon whether Saturday is still Saturday." She tucks the tablet back under her arm. "I told him I'd ask you. Don't stay up too late with your thruster."
+"No," Eva agrees. "Bortnik asked me this afternoon whether Saturday is still Saturday." She tucks the tablet back under her arm. "I told him I'd ask you. Don't stay up too late with your thruster."
 
 "I won't."
 
 She goes out the way she came, and the canvas door flap falls closed behind her, and the hangar is just the hum of the lights again and the river beyond the fabric. Ben drinks the rest of his coffee, which has gone cold, and goes to get his tools.
 
-Dilya and Pasha come back after dinner, as he knew they would, and the three of them take the motor apart down to the windings on a clean towel. Pasha talks the cook out of the canteen oven, which takes a bottle of something from Murmansk and a promise that nothing will smell, and the motor's housing and its stator spend two hours at sixty degrees on a baking tray between a tray of tomorrow's bread rolls and the cook's own lunch, while Dilya sits on an upturned crate in front of the oven door with a thermometer, like a woman waiting for a cake. Ben goes over every seal and seat in the pod with a lamp and a magnifier, looking for the way the water came in.
+Dilya and Pasha come back after dinner, as he knew they would, and the three of them take the motor apart down to the windings on a clean towel. Pasha talks the cook out of the canteen oven, which takes a bottle of something from Murmansk and a promise that nothing will smell, and the motor's housing and its stator spend two hours at sixty degrees on a baking tray between the cook's dough for tomorrow's rolls and a pan of something he says is for nobody, while Dilya sits on an upturned crate in front of the oven door with a thermometer, like a woman waiting for a cake. Ben goes over every seal and seat in the pod with a lamp and a magnifier, looking for the way the water came in.
 
 It turns out to be a hair. An actual hair, dark and long, Dilya's or Pasha's or his own, nobody will admit to it, caught in the seal seat where it would have let a bead of oil out every hour and then, once the torque went on this morning and pressed the seal down crooked over it, let the river in. He holds it up to the work light between thumb and finger and laughs out loud, and Dilya says something in Bashkir that he's fairly sure is about him.
 
@@ -224,4 +224,4 @@ The water is black now, with the work lights from the terrace lying across it in
 
 There's no rainbow on it anywhere, and the seal is dry.
 
-He goes back into the hangar, wipes the yellow box off the board with the side of his fist, and writes it in again in green.
+He goes back into the hangar, wipes the red box off the board with the side of his fist, and writes it in again in green.

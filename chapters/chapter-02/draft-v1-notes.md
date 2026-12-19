@@ -33,3 +33,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
 - **M1** Momentum (L2, author OK 2026-12-19): Tolstoy's thruster floods in the test tank; no spare; Bortnik's Saturday diamond won't move. Calendar fix: the first run is Saturday (Day 6), not Thursday.
 - **M2** Momentum: hangar scene carries the drowned motor and the deadline; the night rebuild with Dilya and Pasha (canteen oven); quote formatting merged.
+- **M3** Momentum follow-through: duplicate stage direction fixed; oven tray detail; board box red, not yellow; Ben carries the drowned motor into the Kitchen scene.
