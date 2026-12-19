@@ -36,3 +36,4 @@
 - **RV6** Review §3: 'He saw.' merged; tense slip and recycled 'Frankfurt or Moscow… room' fixed.
 - **RV7** Review §3/§5: 'board' (collides with Deka's board) to 'sign'; array inventory de-numbered.
 - **RV8** Review §3: flake tense ('went to Frankfurt').
+- **RV9** Review §3: drift arithmetic made consistent (12 s at about a second a day = twelve days); number run trimmed.
