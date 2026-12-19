@@ -16,7 +16,7 @@ Something knocks gently against the bubble, a slow hollow tock, and then scrapes
 
 Nothing in the earpiece. He says it again, and then he stops, because he's using air.
 
-Okay, he knows what happened. The pulse came and it was a big one, and it went through every drop of water in the system, and he was sitting in the middle of it in a machine. And the machine is the kind that dies. That's one question answered.
+Okay, he knows what happened. The pulse came and it was a big one, and it went through every drop of water in the system, and he was sitting in the middle of it in a machine. And the machine is the kind that dies.
 
 He lets his hands do what they know. Left hand down past the seat to the floor of the cockpit, where it should be. It's above him, so it's up. His fingers find the edge of the panel, and below the panel, in the dark, a row of three breakers under a guard, and the third one is the one he left open.
 
