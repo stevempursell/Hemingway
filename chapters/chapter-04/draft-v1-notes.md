@@ -32,3 +32,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **M2** Lab scene trimmed (P2 cuts); Ch. 4 review fixes left from the first pass: 'in three days' (Leena arrived Day 1) and the future-residents hint at Base Glubina.
 - **M3** Data path (Ch. 4 review fix 1a, missed in the first pass): Lampshells are untethered, so Anna's trace comes up by the Bell relay and the telephone wire.
 - **M4** Evening coda trimmed (P2): terrace paragraph carries the snag; question-mark beat cut.
+- **M5** Pasha's sump trip carries a little real risk: the count before the phone clicks.
