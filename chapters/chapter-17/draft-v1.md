@@ -72,7 +72,7 @@ Two people get out. One of them is a man in a dark coat with a briefcase, who st
 
 ***
 
-Eva's office is the end room of the admin prefab, the one with the window that looks down at the weir. Ben has been in it perhaps a dozen times since the spring and it has never changed: a desk, three chairs, a filing cabinet, a print of a lake on the wall that came with the unit, and nothing of Eva's at all, not a photograph, not a plant. She runs a site of two hundred people from a room that could belong to anyone.
+Eva's office is the end room of the admin prefab, the one with the window that looks down at the weir. Ben has been in it perhaps a dozen times since the spring and it has never changed: a desk, three chairs, a filing cabinet, a print of a lake on the wall that came with the unit, and nothing of Eva's at all, not a photograph, not a plant. She runs the whole site from a room that could belong to anyone.
 
 The man from the helicopter is called Brandt. He shakes Ben's hand across the desk, firmly and briefly, and sits down in the chair by the window and opens his briefcase on his knees, and then doesn't take anything out of it. He's about sixty, gray, with the kind of good plain suit that costs more than it looks, and he has the stillness of a man who's paid to listen in rooms. Eva introduces him as being from the Frankfurt office. She doesn't say what he does there. Ben has met lawyers before.
 
