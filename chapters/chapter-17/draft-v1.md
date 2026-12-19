@@ -116,7 +116,19 @@ Brandt speaks for the first time. He has a soft voice and very good English. "Th
 
 "You don't have any of it."
 
-"No," Brandt agrees pleasantly. "That's rather the difficulty."
+"No," Brandt agrees pleasantly. "That's rather the difficulty. What we have is your footage, and the numbers that came up the wire with it." He takes a single sheet out of the briefcase at last and leans across to lay it on the desk in front of Ben, turned the right way round. "Some people in Frankfurt have been looking at the numbers nobody here had time to look at. I'm told this is the compass."
+
+It is. Ben knows the trace before he knows why he knows it: Kefir's heading, second by second, from the afternoon of the cut, the same flat line every Lampshell draws when it's holding station with its thrusters ticking over. Then the grab closes on the flake, and the line jumps. Kefir didn't turn. He remembers the picture on the screen, steady as a table. But the compass swung twenty degrees, as if somebody had walked past it with a magnet, and stayed there, wobbling, for as long as the arm had the flake in its fingers. Somebody has drawn a pencil bracket round that stretch, and beside it, in small neat handwriting, *field excluded from sample?? at 4°C??*
+
+He looks at the question marks for a while.
+
+He has seen a thing push a magnetic field out of itself once before. It was on the survey ship, years ago: a magnetometer in the instrument room, the best in the world at the time, sitting in a steel flask of liquid helium the size of a beer keg, with a technician who wouldn't let anybody stand inside the yellow line. That's what it takes. Cold that's nearly the end of cold. Nobody has ever made anything that does it in water you could stand in for ten minutes.
+
+"It could be the arm," he says. "Steel fingers. Current in the motor. Kefir's compass was never calibrated with the grab out."
+
+"That's exactly what they say." Brandt takes the sheet back and puts it in the briefcase and closes the lid on it. "They also say that if it isn't the arm, there's nothing on earth worth what that ledge is worth. I'm not a physicist, Mr. Carter. I write down what physicists say, in a form they can be held to. They've asked me to be very careful, and I'm being very careful."
+
+Eva says nothing. She's looking at the window, and Ben understands that she has seen the sheet before, and that this is the part of the offer she didn't want to make herself.
 
 Ben looks at the window. Down below, the weir, the long smooth curve of the river going over the lip. Zamir isn't on it this morning. He thinks about Zamir on that concrete with the warm beer, saying *you put your hand over its mouth.* He thinks about Anna's report. He thinks about the *Ostrander*, which he has been thinking about for a week and can't stop, and about the room where they decided what his three pages meant, and the people in it, careful, reasonable, none of whom had been in the water, all of whom had already made up their minds.
 
