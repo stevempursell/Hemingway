@@ -43,3 +43,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **RV9** Review: most of the bats leave by the vent shaft; the rest come down the gallery.
 - **RV10** Review: relayed tape exchange no longer repeats Ch. 11 word for word.
 - **RV11** Review: narrator hydrology gloss cut.
+- **RV12** Review: bat-habitat explanation and noun-fragment run cut.
