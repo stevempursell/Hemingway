@@ -1,7 +1,7 @@
 # Revision plan: publisher-level review (2026-12-19)
 
 **Source:** `editorial/external/publisher-review-2026-12-19.md`, the author's upload of a publisher-level review of the Dec 19 draft (77,119 words by `tools/wordcount.sh`; the review says "roughly 77,400").
-**Status:** PROPOSED. No chapter text changes until the author answers priority 1 (card posted 2026-12-19) and approves this plan.
+**Status:** Priority 1 ANSWERED 2026-12-19: "Survival, then the bargain struck" (L2). The rest of the plan is proposed. Read-only audits (the P2 momentum sheet, the P6 timeline) start now; chapter edits follow the author's OK on the audit.
 **Written to:** the recommended answer on priority 1, "Survival, then the bargain struck". It matches the bible §I and §III Book 1 ending (canon). The plan notes where the other answers would change it.
 
 ## Constraints that still hold
