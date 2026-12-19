@@ -166,4 +166,4 @@ Sokolov brings the drive at eleven, a small black thing in a padded envelope wit
 
 He looks at the envelope and then at the shelf behind her, where her green notebook lies with its pencil in the spine. It's full now. Every call, every pulse, every pencil mark from the Kitchen tape, the night of the go from the first ring to *05:52*. He looks at it for a second, no longer.
 
-He doesn't ask for it. She doesn't offer it. He thanks her, and writes the time on his clipboard, and goes away up the gravel toward the comms unit with the envelope under his arm, and Anna stands in the doorway and watches him go, and then goes back in and puts the notebook in the inside pocket of her own coat, where she kept the napkin on the first night.
+He doesn't ask for it, and she doesn't offer it. He thanks her, and writes the time on his clipboard, and goes away up the gravel toward the comms unit with the envelope under his arm, and Anna stands in the doorway and watches him go, and then goes back in and puts the notebook in the inside pocket of her own coat, where she kept the napkin on the first night.

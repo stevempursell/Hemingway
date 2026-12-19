@@ -36,3 +36,4 @@
 - **RV6** Review: Kefir specification justification cut.
 - **RV7** Review: "hurt" to "cut" (Anna's word; no anthropomorphizing).
 - **RV8** Review: "none of her usual hedges" contradicted the hedged paragraph before it.
+- **RV9** Review: staged pair joined.
