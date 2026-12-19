@@ -232,7 +232,7 @@ Anna puts Zamir down and picks her up.
 
 "I need the top of it," Maya says. "It's right there, Anna. I can hear it coming up the cable like it's in the room. One minute. Rustam's here. He's holding on to me."
 
-On the KITCHEN line Ben says something about the arm. On the wall the clothes peg sits on the paper chamber, where Anna put it. In the gauge house the lamp is burning and Leena is standing with her hands pressed flat on the plank, and outside the window, below the weir, the river is still roaring, and Anna realizes, with a cold drop of her stomach, that the floor under her feet has begun, very faintly, to hum.
+On the KITCHEN line Ben says something about the arm. On the wall the clothes peg sits on the paper chamber, where Anna put it. In the gauge house the lamp is burning and Leena is standing with her hands pressed flat on the plank, and outside the window, below the weir, the river is still roaring, and under her feet the floor has begun to hum.
 
 "Maya."
 
