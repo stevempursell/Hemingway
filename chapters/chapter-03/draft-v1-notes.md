@@ -27,3 +27,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R7** Cut the repeated legends-as-measurement line and the repeated breathing image.
 - **R8** "less settled" changed to "closer to moving" (the beat's "imminent"); cut the window-handle justification.
 - **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
+- **M1** Momentum: gauge-house opening tightened (lock history and instrument trimmed); closing philosophical button cut.

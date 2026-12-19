@@ -1,14 +1,14 @@
 # CHAPTER THREE
 
-Zamir Khasanov has a key to the gauge house that nobody gave him. He had it before Deka came, before Deka's fence and Deka's keypads and Deka's young men in blue overalls, from the years when the station stood empty and the only people who came up this valley were hunters, mushroom pickers, and a geologist with a bad back who wanted somewhere dry to leave his instruments. When the company arrived in the spring they changed every lock on the site except this one, because nobody thought to ask whether the gauge house had a lock, and Zamir has not felt it necessary to point it out.
+The gauge house was built to measure the river, and in its way it still does. Zamir Khasanov has a key to it that nobody gave him. He had it from the years when the station stood empty, and when the company arrived in the spring they changed every lock on the site except this one, because nobody thought to ask whether the gauge house had a lock, and Zamir has not felt it necessary to point it out.
 
-Inside, it's a concrete room the size of a village bathhouse, with a slot in the floor where the Soviet float gauge used to ride up and down on its wire, and the river loud underneath. The old gauge is long gone. His own instrument sits on the floor beside the slot, bolted to the bare concrete: a gray box about the size of a loaf of bread, with a cable running to a battered laptop on a shelf. It cost him most of a year's consulting fees, a long time ago. It feels the ground move. It doesn't care whether the movement comes from a truck on the road, a rockfall three valleys over, or an earthquake on the far side of the world, and it writes them all down with the same patience, which is a quality Zamir admires in instruments and has never been able to find in people.
+Inside, it's a concrete room the size of a village bathhouse, with a slot in the floor where the Soviet float gauge used to ride up and down on its wire, and the river loud underneath. The old gauge is long gone. His own instrument sits on the floor beside the slot, bolted to the bare concrete: a gray box about the size of a loaf of bread, with a cable running to a battered laptop on a shelf. It feels the ground move, and it writes down a truck on the road and an earthquake on the far side of the world with the same patience, which is a quality Zamir admires in instruments and has never been able to find in people.
 
 He could read the night on the screen, but he prefers paper, and he prints it out on the little printer he keeps wrapped in a plastic bag against the damp, and spreads the long strip out on the shelf, and pins the ends down with a pair of river stones he keeps there for the purpose, and gets out his pencil.
 
 Most of it is nothing. The trace runs along like a thread on a loom, with the small fuzz of the river in it and the generators and the trucks. Late in the evening a heavy truck crossed the bridge, and he can see it come and go, and later still someone dropped a load of something in the yard. And then, a little after four, there's a string of them.
 
-They're small, too small for anyone on the site to have felt. They aren't the sharp, crowded scribble of a rockfall, or the long ringing of a distant earthquake. Each one is a short, low swell in the line, rising and falling away, and then there's another, and another, evenly spaced. He counts the gaps with the pencil. He knows the spacing before he's finished counting, because he's been counting it, on and off, for most of his life, but he finishes anyway, and writes the time in the margin, and draws a small mark beside it that means *again*.
+They're small, too small for anyone on the site to have felt. They aren't the sharp, crowded scribble of a rockfall, or the long ringing of a distant earthquake. Each one is a short, low swell in the line, rising and falling away, and then there's another, and another, evenly spaced, as if somebody very large were breathing slowly in their sleep somewhere a long way down. He counts the gaps with the pencil. He knows the spacing before he's finished counting, because he's been counting it, on and off, for most of his life, but he finishes anyway, and writes the time in the margin, and draws a small mark beside it that means *again*.
 
 He takes his glasses off and sits back on the folding stool.
 
@@ -23,14 +23,13 @@ On one of the mesh bolts beside the gap, a short end of yellow cord was still kn
 He didn't tell Deka. When they came in the spring with their contracts and their maps, he signed what they put in front of him and took their money, because he's not a rich man and they were paying to be told about the ground, and the ground is what he knows. But nobody asked him about a chamber the size of a room behind a slab in a flood channel on the wrong side of the reserve. And if they had asked, he isn't sure what he'd have told them: that a student's numbers had come out wrong, that a bottle had tapped on a bench in the middle of the night, that the water was gray when he got there and somebody's cord had been cut. He doesn't know what that adds up to, only that it isn't nothing.
 
 He puts his glasses back on and rolls the strip of paper up carefully, from the four-o'clock end, and puts a rubber band around it. It goes in his jacket, inside, against his chest, with the others. At eight o'clock he has ten minutes in front of people who stopped listening to him in May, and he intends to use every one of them.
-
 ***
 
 The meeting is in the old hall on the ground floor of the station, the room where, in Zamir's father's time, the hydrologists held their party meetings and their New Year dances and, once a year, a lecture from somebody important who had driven up from Ufa to tell them their work mattered. Deka has filled it with folding tables and a projector and a coffee urn, and replaced the windows, but they couldn't do anything about the mural, which covers the whole end wall and is made of small glazed tiles, and is going nowhere. A young woman in a white coat and a headscarf stands thigh-deep in a blue river, holding a striped measuring pole upright against the current, while behind her a red sun rises over a dam. Zamir has always liked her. She's the only person in the building who has clearly been in a river.
 
 He sits under her, near the end of the long table, with his rolled-up paper strips in his lap, and waits through the first half hour.
 
-There's a great deal to get through. Bortnik, the operations director, runs the meeting like a man driving a truck downhill with weak brakes: steadily, and without any wish to stop. They get through power and road repairs, a shipment of wave-two equipment delayed at Chelyabinsk, and a complaint from the district about Deka trucks using the school road. The safety officer reports sprained ankles and a tick bite. Ben Carter reports that the Lampshells are ready for tomorrow, and that there was a problem with one of the thrusters, and that the problem was a hair, and people laugh. Ben has the gift of making a room feel that it's in on something.
+There's a great deal to get through. Bortnik, the operations director, runs the meeting like a man driving a truck downhill with weak brakes: steadily, and without any wish to stop. They get through power and road repairs, a shipment of wave-two equipment delayed at Chelyabinsk, and a complaint from the district about Deka trucks using the school road. The safety officer reports sprained ankles and a tick bite. Ben Carter reports that the Lampshells are ready for tomorrow, and that there was a problem with one of the thrusters, and that the problem was a hair, and people laugh. Ben has the gift of making a room feel that it's in on something. Zamir watches him do it with pleasure and something like sorrow, the way you might watch a good dog run toward a road.
 
 Eva Reinhardt sits halfway down the table with her tablet and says almost nothing. The new hydrologist, Morozova, sits opposite Zamir with a notebook open and a pencil. She has written nothing yet.
 
@@ -50,17 +49,17 @@ He has their attention, for the moment. They're scientists, most of them, and a 
 
 Ben nods, and it's an interested nod rather than a polite one.
 
-"Then I'll say something you'll like less." Zamir puts the strip down. "There's another way to find where a sound comes from, if you don't have instruments, and that's to ask people where they've heard it. I've done that too. For thirty years. Beekeepers, hunters, old women in villages that aren't on your maps anymore. In this valley, people talk about a stone under the mountain that hums. Some say it sings. They say that the water has a master, who lives below where the river goes under the mountain, and who is patient for a long time, and then is not. Russians would call him the vodyanoy. My grandmother had her own name for him. The stories say that if you block his ways, he drowns you." He spreads his hands. "I'm not telling you there's a spirit under the river. I'm telling you that I marked on a map every place where an old person told me they had heard the mountain sing, and every place where somebody was said to have been taken by the water, and the marks fall on the same ground as my instruments' swells."
+"Then I'll say something you'll like less." Zamir puts the strip down. "There's another way to find where a sound comes from, if you don't have instruments, and that's to ask people where they've heard it. I've done that too. For thirty years. Beekeepers, hunters, old women in villages that aren't on your maps anymore. In this valley, people talk about a stone under the mountain that hums. Some say it sings. They say that the water has a master, who lives below where the river goes under the mountain, and who is patient for a long time, and then is not. Russians would call him the vodyanoy. My grandmother had her own name for him. The stories say that if you block his ways, or take what belongs to him, he drowns you." He spreads his hands. "I'm not telling you there's a spirit under the river. I'm telling you that I marked on a map every place where an old person told me they had heard the mountain sing, and every place where somebody was said to have been taken by the water, and the marks fall on the same ground as my instruments' swells. People without instruments notice things. They just write them down as stories."
 
 There is a silence of the particular kind he knows well. It's the silence of a room that has been following him and has, at the word *vodyanoy*, quietly stopped.
 
-He doesn't let that hurry him. "So I'm asking for two things. The swells are strongest under your target. When they come close together, rock moves. I've seen it on my strips after spring floods, little falls of stone that follow them. I think the ground there is closer to moving than it looks. I'm asking you to listen for a month before you go in. Put proper instruments around the zone, and hear what it does, before you put machines into it. And I've written this down, as a formal warning, so that it's in your records." He takes a folded sheet from his jacket and puts it on the table. "That's all."
+He doesn't let that hurry him. "So I'm asking for two things. The swells are strongest under your target. When they come close together, rock moves. I've seen it on my strips after spring floods, little falls of stone that follow them. I think the ground there is less settled than it looks. I'm asking you to listen for a month before you go in. Put proper instruments around the zone, and hear what it does, before you put machines into it. And I've written this down, as a formal warning, so that it's in your records." He takes a folded sheet from his jacket and puts it on the table. "That's all."
 
 He sits down, with a minute to spare.
 
 "Thank you, Dr. Khasanov," Bortnik says. "Very interesting. Comments?"
 
-The man from Novosibirsk, whose name Zamir has been told twice, has the strip from the left side of the table. He holds it up to the light from the new windows. "It's lovely data," he says, kindly. "Truly. I'd love to sit down with it properly. But with respect, at that frequency, in a river valley, near a weir, with this much water moving, the simplest explanation is that you're hearing the water. Every river makes it. A regular period, well, regular things make regular noise. A pump. A siphon emptying and filling in the rock. I've seen exactly this sort of thing in the Altai."
+The man from Novosibirsk, whose name Zamir has been told twice, has the strip from the left side of the table. He holds it up to the light from the new windows. "It's lovely data," he says, kindly. "Truly. I'd love to sit down with it properly. But with respect, at that frequency, in a river valley, near a weir, with this much water moving, the simplest explanation is that you're hearing the water. Flow-induced noise. Microseisms. Every river makes them. A regular period, well, regular things make regular noise. A pump. A siphon emptying and filling in the rock. I've seen exactly this sort of thing in the Altai."
 
 "I've been hearing it since before the weir was repaired," Zamir says. "And before there were pumps on this site. And I've heard it when the river was frozen."
 
@@ -69,6 +68,8 @@ The man from Novosibirsk, whose name Zamir has been told twice, has the strip fr
 "Ben," Bortnik says. "Anything that changes tomorrow?"
 
 Ben leans forward. He addresses Zamir directly, which Zamir appreciates. "Zamir, I'll tell you what we've got. Every Lampshell is carrying hydrophones and pressure sensors. If the ground so much as sneezes down there, we'll hear it before you do, with respect, because we'll be sitting on top of it. If it shakes, we back off. We're not drilling. We're not blasting. We're swimming. We're about as gentle a thing as that cave has ever had in it." He smiles. "And I'll send you everything we record. You can have it all. I'd honestly like to know what you make of it."
+
+That's the trouble with Ben, Zamir thinks. He means all of it.
 
 "Dr. Morozova?" Bortnik says, without much hope, already turning a page.
 
@@ -85,7 +86,6 @@ She writes that down too, and then a small note beside it that he can't read ups
 "Thank you," Eva Reinhardt says, from halfway down the table. She has the folded sheet; it has been passed to her somehow, the way paper finds the person in charge in any room. "I'll make sure this goes into the record, Dr. Khasanov. Formally, as you asked." She looks at Bortnik. "And I'd like the Lampshell acoustic data shared with Dr. Khasanov as Ben said. All of it."
 
 "Of course," Bortnik says, and makes a note, and the meeting moves on to the canteen, where somebody has been stealing the yogurt.
-
 ***
 
 His car is a green Niva older than most of Deka's staff, parked where he always parks it, outside the fence at the edge of the gravel where the road turns down toward the bridge. He prefers to leave it there. The young man in the guard hut waves him through the gate in both directions and has stopped asking why.
@@ -126,7 +126,7 @@ She looks up sharply.
 
 He watches her decide not to tell him, and then decide to tell him a little. "It was clean," she says.
 
-"Yes," Zamir says. "It's very clean, this river." He doesn't ask how clean. He has his own idea of how clean, and he can see in her face that whatever number she got is sitting inside her somewhere like a swallowed stone, and that she isn't going to hand it to a man the room stopped listening to half an hour ago, which he thinks is very sensible of her. "Write it down," he says. "Wherever you write the things you keep."
+"Yes," Zamir says. "It's very clean, this river." He doesn't ask how clean. He has his own idea of how clean, and he can see in her face that whatever number she got is sitting inside her somewhere like a swallowed stone, and that she isn't going to hand it to a man the room laughed at half an hour ago, which he thinks is very sensible of her. "Write it down," he says. "Wherever you write the things you keep."
 
 For a moment he thinks she's going to ask him what he means. Then her eyes go past him, over his shoulder, to the road down to the bridge and the river under it, and stay there, and he understands that she has already done it.
 
@@ -136,7 +136,7 @@ For a moment he thinks she's going to ask him what he means. Then her eyes go pa
 
 "And if they hear something, Ben will back off. He said so."
 
-"He did say so." Zamir gets into the car. He rolls the window down. "He's a good engineer, Ben. He'll do exactly what he said. That's what I'm afraid of."
+"He did say so." Zamir gets into the car. He rolls the window down, because the handle sticks and it's easier to talk through it open than to fight it closed. "He's a good engineer, Ben. He'll do exactly what he said. That's what I'm afraid of."
 
 She frowns at that. He doesn't explain it, partly because he isn't sure he could, and partly because the engine has caught, on the third try, and the noise of it makes conversation a matter of shouting.
 
