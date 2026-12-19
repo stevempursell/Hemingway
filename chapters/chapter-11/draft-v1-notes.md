@@ -41,3 +41,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **RV8** Review: corrective pair and button cut.
 - **RV9** Review: staged short pair joined.
 - **RV10** Review: explanatory sentence and corrective beat removed from the turn.
+- **D1** Developmental step 1: Maya present on the night before Ch. 13 (a call about Pasha and the chocolate).
