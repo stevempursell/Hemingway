@@ -192,3 +192,7 @@ RECURRING: the voice profile flagged tricolons and doublets (C2) at setup, and t
 ## 2026-12-19: length, aftermath, Faustian bargain
 - Author: "34,520 words and only 20 chapters is sort of short for a novel." Then: "we don't want to spend so long in book 1s aftermath that we hurt book 2s pacing. Also wasn't the point of the end of 1 to be that there was a Faustian bargain being struck by Deka?"
 - Lesson (structural): Book 1's ending is a handoff to Book 2. Keep the aftermath lean. The bargain needs both sides on the page: the cost *and* the prize. The Ch. 16–20 draft showed the cost only.
+
+## 2026-12-19: publisher review and "fun and active"
+- Author uploaded a publisher-level review (`editorial/external/publisher-review-2026-12-19.md`) and said: "It needs to just be still fun and active on its own two feet. We can't list audience attrition" (read as: can't risk losing readers).
+- Lesson (structural, strong): patience is not a defense for a slow opening. Book 1 must be entertaining on its own terms, chapter by chapter, not only as a series opener. Literary restraint applies to *explanation*, not to *momentum*.
