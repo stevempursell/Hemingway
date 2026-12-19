@@ -36,3 +36,4 @@
 - **RV6** Review: Ben's guess recast in engineering terms (a governor hunting), away from the structure as a living thing.
 - **RV7** Review (Ch. 16 continuity): the cut is an arm's length from Kefir, so the two can be measured in one frame.
 - **RV8** Review: button cut.
+- **RV9** Review: echo pair merged.
