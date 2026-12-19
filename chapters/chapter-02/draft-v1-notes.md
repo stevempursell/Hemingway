@@ -31,3 +31,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R7** "That particular cold always takes him somewhere…" changed to "The cold takes him to a steel deck"; cut the officers simile (l. 149). The grandfather line is kept: it's character, not explanation.
 - **R8** Small cuts: "He thinks about that more than he should."; "less than half a liter"; the ghost-wall recap.
 - **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
+- **M1** Momentum (L2, author OK 2026-12-19): Tolstoy's thruster floods in the test tank; no spare; Bortnik's Saturday diamond won't move. Calendar fix: the first run is Saturday (Day 6), not Thursday.
