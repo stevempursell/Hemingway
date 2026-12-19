@@ -212,7 +212,7 @@ Dilya is already up and shining her torch on the hull. It sits on its cart where
 
 "I know."
 
-Then they wait, because afterward is the part that matters. After every pulse for two days the pool has done the same thing: it has heaved and slopped and run back and settled, and when it has settled the mark on the tape has been higher. That's the whole of Zamir's argument, written in pencil on a piece of wood. Ben kneels at the edge and holds his torch flat to the water and watches it come down. It comes down to where it was before the pulse. It doesn't stop there. It keeps on coming down, very slowly, for a long minute, the brown water sliding back off the stone like a sheet being drawn off a bed, until it's below the last pencil line. And then below the one before.
+Then they wait, because afterward is the part that matters. After every pulse for two days the pool has done the same thing: it has heaved and slopped and run back and settled, and when it has settled the mark on the tape has been higher. Ben kneels at the edge and holds his torch flat to the water and watches it come down. It comes down to where it was before the pulse and keeps on coming, very slowly, for a long minute, the brown water sliding back off the stone like a sheet being drawn off a bed, until it's below the last pencil line. And then below the one before.
 
 He marks it. His hand is shaking and the mark comes out crooked.
 

@@ -40,3 +40,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **RV7** Review: noticing loop cut; age made a word.
 - **RV8** Review: corrective pair and button cut.
 - **RV9** Review: staged short pair joined.
+- **RV10** Review: explanatory sentence and corrective beat removed from the turn.
