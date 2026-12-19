@@ -37,3 +37,4 @@
 - **P3** Whole-book pass: the name Shulganite (Book 2's title) never appeared; Brandt gives Frankfurt's name for the material.
 - **RV6** Review: opening image contradicted the action (the thruster slides out whole).
 - **RV7** Review: duplicate "two hundred people" cut from the office description.
+- **D1** Developmental step 3 / P5 (L3): Ben's reckoning. Dilya's point (a perfect net makes extraction sustainable) reaches him first, unwelcome; paid for by trimming the Ostrander duplicate.
