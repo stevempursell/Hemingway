@@ -34,3 +34,4 @@
 - **RV5** Review: the Zamir "hand over a mouth" echo cut from S3.
 - **P1** Author choice (2026-12-19, 'Add the prize only'): Brandt shows Ben Kefir's compass trace; Frankfurt's reading points to room-temperature superconductivity, as Deka's claim, unconfirmed.
 - **P2** Author choice (2026-12-19): Ben's night reasoning now weighs the prize (lossless cables, reactor magnets) against the cost, so the bargain reads as a bargain.
+- **P3** Whole-book pass: the name Shulganite (Book 2's title) never appeared; Brandt gives Frankfurt's name for the material.
