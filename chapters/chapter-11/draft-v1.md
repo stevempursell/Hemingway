@@ -176,7 +176,7 @@ There's a sound in the receiver that takes him a moment to recognize, because it
 
 After midnight the Kitchen settles into the shape of a watch. Ben has stood a great many of them and he recognizes it: the long stretches when nothing happens and everybody is listening for the thing that might, and the small jobs people find for their hands. Rustam and the others have gone back up the adit to wait at the fall, where there's a phone and room to sit. Dilya has the manual open on her knees and isn't reading it. Ben reads the tape.
 
-Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the wood, and writes the time. It's a stupid instrument and the best one they have. Zamir looked at two days of these pencil marks and saw a mountain that couldn't drain, and Ben, who has built machines that cost more than this whole valley, finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
+Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the wood, and writes the time. It's a stupid instrument and the best one they have. Zamir looked at two days of these pencil marks and saw a mountain that couldn't drain, and Ben finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
 
 At twelve thirty the mark is where it was at twelve fifteen. At twelve forty-five it's the same.
 
