@@ -39,3 +39,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **RV6** Review: stock stage simile swapped for Ben's world; echo pair joined.
 - **RV7** Review: noticing loop cut; age made a word.
 - **RV8** Review: corrective pair and button cut.
+- **RV9** Review: staged short pair joined.
