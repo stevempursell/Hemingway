@@ -44,3 +44,4 @@
 - **RV11** Review: planning day numbers taken out of the prose.
 - **RV12** Review: Maya's last words are about the work.
 - **RV13** Review: coat continuity (Maya is wearing Rustam's coat; it comes off her in his hands).
+- **RV14** Review: notebook provenance repeat cut.
