@@ -33,3 +33,4 @@
 - **RV2** Review: the weir interior trimmed of thesis and body/permanence language (forbidden #3/#5 risk).
 - **RV3** Review: cut the repeated coral comparison (Ch. 14, 16 keep it).
 - **RV4** Review: theme summary sentence cut ("Thirty years of other people's laughter").
+- **RV5** Review: "a wall that grows back" said once (kept at the end of S3).
