@@ -26,11 +26,9 @@ Seryozha slides his bar between two spokes and Timka does the same on the other 
 
 "It's not going anywhere fast," says Seryozha, and they lean.
 
-The wheel groans, and moves, and groans, and moves. Every quarter turn they stop and pull the bars out and set them again. Somewhere inside the housing a chain is taking up slack, link by link, and he can hear it, a slow rattle like somebody pulling a bucket up a well. The door doesn't move. Then it does: a shiver of rust down the face of the plate, and a sound from inside the hill like a big animal shifting its weight, and a line of black appears under the bottom edge of the steel, and thickens.
+The wheel groans, and moves, and groans, and moves. Every quarter turn they stop and pull the bars out and set them again. Somewhere inside the housing a chain is taking up slack, link by link, and he can hear it, a slow rattle like somebody pulling a bucket up a well. The door doesn't move until, all at once, a shiver of rust down the face of the plate, and a sound from inside the hill like a big animal shifting its weight, and a line of black appears under the bottom edge of the steel, and thickens.
 
-Water comes out of it.
-
-It comes over the sill in a smooth black sheet no thicker than a finger, then two fingers, then a hand. It's cold enough that he feels it on his face from where he stands. It pours over the lip of the sill and down the concrete apron in front of the portal and into the first of the dry hollows below, the old spring-bed, where it puddles among the stones and the nettles, and finds the way the water always used to go, and runs.
+Water comes over the sill in a smooth black sheet no thicker than a finger, then two fingers, then a hand. Cold comes off it into his face. It pours over the lip of the sill and down the concrete apron in front of the portal and into the first of the dry hollows below, the old spring-bed, where it puddles among the stones and the nettles, and finds the way the water always used to go, and runs.
 
 "That's enough," Zamir says. "Hold it there."
 
