@@ -1,10 +1,10 @@
 # CHAPTER TWENTY
 
-The contract is forty-one pages long, and Ben reads all of them.
+The contract is long, and Ben reads all of it. He has kept them waiting eight days for this, and nobody has said so.
 
 He reads them in Eva's office on Tuesday morning, at her desk, with Eva across from him and Brandt in his chair by the window with his briefcase on his knees, and nobody hurries him. Eva has brought coffee. Brandt has brought the contract, two copies, in blue folders with the Deka logo on the front, and a pen, which he has laid on the desk beside them, parallel to the edge, and not touched since.
 
-It's a good contract. He knew it would be. He has signed a few in his life and been on the wrong end of most of them, and he can tell the difference between one that's been written to trap you and one that's been written by people who want you to stay. This is the second kind. The money is on page three and he reads past it quickly, the way you'd walk past someone you know in the street when you don't want to stop. The confidentiality is on pages nine to fourteen, and he reads those slowly, twice, and understands that once he signs, he won't be able to tell his sister in Norfolk, Virginia, what he does for a living, and that this is normal, and that he has signed things like it before for the Navy, and that it feels different.
+It's a good contract. He knew it would be. He has signed a few in his life and been on the wrong end of most of them, and he can tell the difference between one that's been written to trap you and one that's been written by people who want you to stay. This is the second kind. The money is near the front and he reads past it quickly, the way you'd walk past someone you know in the street when you don't want to stop. The confidentiality runs for pages, and he reads those slowly, twice, and understands that once he signs, he won't be able to tell his sister in Norfolk, Virginia, what he does for a living, and that this is normal, and that he has signed things like it before for the Navy, and that it feels different.
 
 Page twenty-two is the veto.
 
@@ -18,7 +18,7 @@ Brandt leans over from his chair, without getting up, and reads it upside down. 
 
 Ben initials it.
 
-He signs on page forty-one. Eva signs below him, and Brandt below her, as witness, and then Eva takes one of the folders and squares it on the desk and puts her hand flat on it for a moment, the way Zamir used to put his hand on the weir.
+He signs on the last page. Eva signs below him, and Brandt below her, as witness, and then Eva takes one of the folders and squares it on the desk and puts her hand flat on it for a moment, the way Zamir used to put his hand on the weir.
 
 "Thank you," she says.
 

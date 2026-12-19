@@ -32,3 +32,4 @@
 - **RV2** Review: "a list for a week" matches the dates (since the night in the hangar).
 - **RV3** Review: the helicopter line no longer repeats Ch. 17 word for word.
 - **RV4** Review: "didn't answer" made unambiguous.
+- **RV5** Review §2/§5: page-number stack cut (only p. 22 kept); Ben's eight-day delay acknowledged as the doubt beat.
