@@ -50,7 +50,7 @@ She writes it down. She turns to tell Maya, and finds Maya with her headphones h
 
 "What?"
 
-"The river." Maya holds out one side of the headphones, and Anna leans in and puts her ear to it. It's the sound she has learned over two weeks to hear as silence, the deep rushing hiss of the Shulgan going over the weir, the pebbles ticking on the bed. Except that it's louder. It's much louder, and rougher, a great churning roar like a road in the rain, and under it there's a kind of boom, irregular, like doors slamming far away in a big building.
+"The river." Maya holds out one side of the headphones, and Anna leans in and puts her ear to it. It's the sound she has learned over two weeks to hear as silence, the deep rushing hiss of the Shulgan going over the weir, but louder now and rougher, a great churning roar like a road in the rain, and under it there's a kind of boom, irregular, like doors slamming far away in a big building.
 
 "That's the water from the gallery," Anna says. "It's coming down the side valley into the river."
 

@@ -46,3 +46,4 @@
 - **RV13** Review: coat continuity (Maya is wearing Rustam's coat; it comes off her in his hands).
 - **RV14** Review: notebook provenance repeat cut.
 - **RV15** Review: over-signaled sentence plainer.
+- **RV16** Review fix left from the first pass: corrective/echo run at the river sound.
