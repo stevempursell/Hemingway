@@ -158,7 +158,7 @@ Then it's over. The lamps are still swinging.
 
 "The reason we're here," says Zamir.
 
-He stands up. His knees tell him what they think of it. He shines his lamp down the left-hand branch, and the water coming out of it is running harder than it was, much harder, and browner, and it's still running harder when he counts sixty, and a hundred. That's the drain clearing: water that has nowhere else to go, and has found the door.
+He stands up. His knees tell him what they think of it. He shines his lamp down the left-hand branch, and the water coming out of it is running harder than it was, much harder, and browner, and it's still running harder when he counts sixty, and a hundred.
 
 "Third gate," he says. "Now."
 

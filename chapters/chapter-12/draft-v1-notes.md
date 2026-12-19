@@ -42,3 +42,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **RV8** Review: the fourth-gate approach waits for the third gate's surge to drain (physically impossible against the torrent).
 - **RV9** Review: most of the bats leave by the vent shaft; the rest come down the gallery.
 - **RV10** Review: relayed tape exchange no longer repeats Ch. 11 word for word.
+- **RV11** Review: narrator hydrology gloss cut.
