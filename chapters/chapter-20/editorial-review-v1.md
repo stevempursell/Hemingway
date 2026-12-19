@@ -99,3 +99,7 @@ Per 1,000 words (2,807 total):
 
 ## Does it read like a novel?
 Yes. It ends the way commercial literary thrillers end when they're confident: a man in a lit room doing his job well, an unexplained number, a machine coming over a bridge. It completes Ben rather than the lore. Its flaws are surface-level (numbers, a duplicated line, one timing slip) and one dependency on a word in Ch. 18.
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

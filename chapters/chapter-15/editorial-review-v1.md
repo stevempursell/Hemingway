@@ -100,3 +100,7 @@ Actual 3,150 against 3,400. The length is fine. The shortfall is S3, and S3 does
 
 ## Does it read like a novel?
 Mostly, yes. S1 is fully a novel: people moving through a morning after a death, doing small things, saying little. S2 starts that way (two men, two beers, the river) and then the narration takes over and tells the reader what the book means. The strongest version of this chapter trusts the beer, the coffee-can line and "nobody to cut" to do that work.
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

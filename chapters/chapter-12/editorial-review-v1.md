@@ -177,3 +177,7 @@ Yes. This is the most novelistic of the four: a team of mismatched men doing har
 - The notes say times "match Ch. 11." Mostly true, but the N3 clause, the 01:30 relay, the half-hour rest and the 04:00 call don't (§4).
 - The notes' own "known weakness" (bats then rats, a monster-movie rhythm) agrees with this review. Recommend the cut, not the trim.
 - The notes call N4 "fully submerged," with the wheel on a pillar above. That's fine. The problem is the approach through the torrent, which the notes don't address.
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

@@ -182,3 +182,7 @@ Yes. This is a strong chapter. It turns the batch's least promising beat ("relay
 - The notes flag Maya's "Oh, it's beautiful" and Rustam's doubled coat line as weaknesses. Agreed on both; fixes in §1 and §4.
 - The notes treat "Your cable's a very long microphone" as the O8 interference. The interference beat is right; the mechanism the line gives is wrong.
 - The notes' timeline is accurate to the draft. The problems are where it meets Ch. 11, 12 and 14 (master table, §4).
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

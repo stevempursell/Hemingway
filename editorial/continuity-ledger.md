@@ -114,3 +114,9 @@ Details in `editorial/arc-plan-ch11-20.md` and each chapter's `draft-v1-notes.md
 | 1957 | Zamir's meeting warning: the water came out of the hill in one night, through lower Nurgali to the windowsills; grandmother's stove mark | proposed (2026-12-19) | Ch. 3, 12, 18 |
 | The letterbox | A low, wide pinch a few minutes past the Bell with a lip in the ceiling; Babushka jams under it on Day 6 and is backed out by sinking her ("low and slow through the letterbox") | proposed (2026-12-19) | Ch. 4 |
 | Frankfurt board | Eva (Day 9): "The board sits a week on Monday" (Day 15), so the retrieval has a deadline | proposed (2026-12-19) | Ch. 5 |
+| Maya's choir | Second alto in a church choir off the Arbat, Tuesdays, "freezing nine months of the year" | proposed (2026-12-19) | Ch. 10 |
+| Maya's bet | Bet with the cook that Pasha hasn't eaten the last chocolate (she loses) | proposed (2026-12-19) | Ch. 11 |
+| Generator log | Eva logs the Day 6 generator shutdown as Anna's request; the cook is given her name | proposed (2026-12-19) | Ch. 4 |
+| Gulnara Rashitovna | Emergencies Ministry officer with the cave-rescue convoy (Day 16). The Nurgali pier is cracked through. Zamir signs a carbon form (pink copy kept in his notebook): gates N1–N4 to remain open on his advice | proposed (2026-12-19) | Ch. 15 |
+| Timka's hand | Caught between the bar and the gate frame at N2 | proposed (from Ch. 12) | Ch. 12 |
+| Bathtub launch | Rolled off its cart into the Kitchen pool on a ramp, with everyone left in the Kitchen on the ropes | proposed (2026-12-19) | Ch. 13 |

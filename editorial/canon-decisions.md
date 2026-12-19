@@ -87,3 +87,4 @@
 |---|---|---|---|
 | L1 | Book 1 stays near its current length (about 77k). Don't expand the aftermath: a long Book 1 aftermath would hurt Book 2's pacing. Fix the bargain by putting the prize on the page in Ch. 16–17 | Card: "Add the prize only"; author chat 2026-12-19 | Book 1 |
 | L2 | Book 1 promises survival and resolves it; it ends on the bargain struck, as a finished choice that costs each lead something. The extraction fight belongs to Book 2. The first third must be fun and active on its own (author: "on its own two feet") | Card "Survival, then the bargain struck", 2026-12-19; author chat | Book 1 |
+| L3 | Developmental-pass next steps 1–4 and 6 approved; **Ch. 1 stays untouched** (no edit, no proposal) | Author chat 2026-12-19: "All approved except the CH1 edit is not allowed." | Book 1 |

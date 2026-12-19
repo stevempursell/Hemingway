@@ -100,3 +100,7 @@ Yes. The run is genuinely tense for a scene in which people mostly watch laptops
 - Edits are logged under "In-place edits" in the notes. Each adds trouble with a clock, or plants a stake, using only incidental invention: no new plot, nothing explained, and the causal checklist passes. The Ch. 4 snag is ordinary cave trouble with no link to the hum.
 - Knowledge checked: Ben and Dilya know the machines; Zamir knows the district (Granit's man is a stranger to him); Anna learns about the snag first-hand.
 - Watch in the end-of-draft pass: Ch. 2 grew by about 600 words. If it reads long, trim the karst-as-plumbing paragraph first.
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

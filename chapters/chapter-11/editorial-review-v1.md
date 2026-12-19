@@ -172,3 +172,7 @@ Yes, mostly. This is a chapter of people working with their hands at night, and 
 - The notes give the drum's source as "Lampshell spares." That's the Ch. 8 contradiction above.
 - The notes flag "Walk on" closing S1 as a possible button. Agreed, mildly. It works as Ben's voice; keep it if the l29 explanation goes.
 - The notes offer the Beloretsk pancake talk and Galina's binder as cut candidates. **Disagree:** both are the chapter's incidental life. Cut the walkaround inventory and the explanations instead.
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

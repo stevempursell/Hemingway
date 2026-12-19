@@ -110,3 +110,7 @@ Yes, in S1 and S3, which are scenes about people doing things with their hands w
 - **Continuity:** Ch. 6 shows Kefir holding the flake before the cut, with live data up the wire. Ch. 20's flake going to Frankfurt now reads as the test. Ch. 15's "So what's it worth?" now gets its answer two chapters later.
 - **Risk:** "twenty years away for sixty years" is a familiar joke. It suits Ben, but cut it if it reads as glib. The P2 list of uses is three items long; it's the one place the book lets the miracle be imagined, so I kept it.
 - Words: 3,215 → 3,695.
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.
