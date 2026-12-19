@@ -47,3 +47,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **RV13** Review: corrective pair and one-line paragraph folded; cold moved to the air.
 - **RV14** Review: echo pair joined.
 - **RV15** Echo control after Ch. 3 M3: the 1957 flood is now told in Ch. 3, so Ch. 12 calls back to it rather than retelling it.
+- **RV16** Developmental step 6: Zamir's N2 call no longer repeats Ch. 11's relayed lines word for word.

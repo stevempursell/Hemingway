@@ -112,7 +112,7 @@ Zamir finds the field telephone on its strap round his neck, where it has been a
 
 "Gauge house," says Anna.
 
-"The second one's open," he says. "We had to take the wheel off. One of the men has hurt his hand. Not badly." He looks at the plan, which has stayed dry inside his jacket, and at the water running past his knees. "The next one is in the rock. I want to rest them an hour."
+"Two," he says. "Open. The wheel's off, we're on bars. Timka's hand got between the bar and the frame. He can move the fingers." He looks at the plan, which has stayed dry inside his jacket, and at the water running past his knees. "The next one is in the rock. I want to rest them an hour."
 
 "I'll tell Ben," she says. Then, after a moment, in a different voice: "Is everyone all right?"
 
@@ -182,7 +182,7 @@ Fanis sits on the walkway with his grandson's arms round him and coughs up a lot
 
 He has, and he finds he doesn't mind. He knows where the last door is.
 
-He rings Anna. He has to shout over the noise, and he tells her about the third gate, and that it knocked a man down, and that the water's going out of the gallery like the river in spring. She rings back while they are still sitting on the walkway, and her voice is still flat, and faster, and she tells him what Ben has told her, that the pool in the Kitchen is going down.
+He rings Anna. He has to shout over the noise, and he tells her about the third gate, and that it knocked a man down, and that the gallery is running like a millrace. She rings back while they are still sitting on the walkway, and her voice is still flat, and faster, and she tells him what Ben has told her, that the pool in the Kitchen is going down.
 
 Zamir puts the receiver down and sits for a moment with his eyes shut.
 
