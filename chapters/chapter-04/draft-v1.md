@@ -1,8 +1,8 @@
 # CHAPTER FOUR
 
-Anna's laboratory is half of a white prefab unit on the terrace, with a sink that runs hot only on the left, a fume hood that hums a note slightly flatter than the generator, and a window that looks straight onto the side of the next unit, close enough to touch if she opened it. She has a bench and a stool and a fridge and a shelf, and on the shelf, at last, her own instruments, out of their crates and blinking. The laptop came back from IT yesterday evening with a new background picture of the Deka logo over a waterfall and a folder of software she didn't ask for. She has already changed the picture to a plain gray.
+Anna's laboratory is half of a white prefab unit on the terrace, with a sink that runs hot only on the left, a fume hood that hums a note slightly flatter than the generator, and a window that looks straight onto the side of the next unit, close enough to touch if she opened it. She has a bench and a stool and a fridge and a shelf, and on the shelf, at last, her own instruments, out of their crates and blinking.
 
-The other half of the unit belongs to Leena Vahter, who arrived on the same train and has filled her side of the room, in three days, with an incubator the size of a wardrobe, a microscope worth more than Anna's apartment, and a row of potted herbs on the windowsill that nobody has asked her about yet.
+The other half of the unit belongs to Leena Vahter, who arrived on the same train and has filled her side of the room with an incubator the size of a wardrobe, a microscope worth more than Anna's apartment, and a row of potted herbs on the windowsill that nobody has asked her about yet.
 
 "They're for the canteen," Leena says, when Anna looks at them. "I'm going to give the cook basil and see what happens."
 
@@ -12,7 +12,7 @@ The other half of the unit belongs to Leena Vahter, who arrived on the same trai
 
 "There's a cooler in the canteen. No cups."
 
-"River water. Yours." Leena sets the flasks down in a rack. "The cells I brought are human lines. Skin, gut, liver. Ordinary. Deka wants to know if the water here is safe to drink for the people who'll eventually live in those houses down the valley, and what it does to things that live in it. Nobody has ever told me so plainly that I'm a box to tick. I'd like to grow my cells in it. Five liters a week, from wherever you're sampling, if you can."
+"River water. Yours." Leena sets the flasks down in a rack. "The cells I brought are human lines. Skin, gut, liver. Ordinary. Deka wants to know if the water here is safe to drink for the people in the villages down the valley, and what it does to things that live in it. Nobody has ever told me so plainly that I'm a box to tick. I'd like to grow my cells in it. Five liters a week, from wherever you're sampling, if you can."
 
 "I can do that." Anna thinks. "You'll want the clean sites and the ordinary ones. For comparison."
 
@@ -30,7 +30,7 @@ She hears herself say it and is a little embarrassed. It's a line she used on un
 
 Anna's notebook is open on her bench beside the meter. It's her own notebook, green, cheap, the kind sold in Minsk kiosks for students, and on the first page, copied out small in pencil, are the four readings from the Yulaev napkin, with the date and the place. The napkin is in the bin. The notebook she keeps on her.
 
-Folded into the back cover, where it doesn't quite fit, is a strip of printer paper with a pale gray line running along it, and on the line, a little after four in the morning, a run of small, even swells. She didn't decide to keep it. In the meeting it came to her down the table from the man on her left, and she looked at it while Bortnik moved on to the canteen, and when the meeting ended it was still under her hand, and she put it in her notebook, and it has stayed there. She has measured the gaps between the swells with a ruler and written the result in the margin of the strip.
+Folded into the back cover, where it doesn't quite fit, is a strip of printer paper with a pale gray line running along it, and on the line, a little after four in the morning, a run of small, even swells. She didn't decide to keep it; when the meeting ended it was still under her hand. She has measured the gaps between the swells with a ruler and written the result in the margin of the strip.
 
 The answer is eleven minutes, near enough, as he said.
 

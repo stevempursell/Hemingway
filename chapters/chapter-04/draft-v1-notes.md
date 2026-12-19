@@ -29,3 +29,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R8** Break the Ch. 2 limestone-film repeat; cut "keeps thinking that" and "as other people might hum".
 - **FMT1** Scene-break formatting: added the missing blank line before 3 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
 - **M1** Momentum (P2, author OK incl. the snag): Babushka jams under a lip in a low pinch on the way home and is backed out with the battery falling. Pure cave trouble; no link to the hum.
+- **M2** Lab scene trimmed (P2 cuts); Ch. 4 review fixes left from the first pass: 'in three days' (Leena arrived Day 1) and the future-residents hint at Base Glubina.
