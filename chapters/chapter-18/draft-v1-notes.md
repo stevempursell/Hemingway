@@ -33,3 +33,4 @@
 - **RV5** Review: 1957 is the grandmother's flood (Ch. 12), not a second event.
 - **RV6** Review: second "thirty years" in the paragraph varied.
 - **RV7** Review: one-line fragment paragraph joined to the next.
+- **RV8** Review: repeat of Ch. 15's "father's plan… night of the gates" cut.
