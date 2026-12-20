@@ -38,3 +38,6 @@
 - **RV8** Review §3: flake tense ('went to Frankfurt').
 - **RV9** Review §3: drift arithmetic made consistent (12 s at about a second a day = twelve days); number run trimmed.
 - **D1** Developmental step 3 / P5: the signing costs him; Maya (Rustam's coat) is in his head and doesn't leave. No speech.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Readability: "He reads them in Eva's office" changed to "He reads it" (the antecedent is "The contract"; the two copies are introduced after).
