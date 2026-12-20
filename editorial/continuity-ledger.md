@@ -94,7 +94,7 @@ Details in `editorial/arc-plan-ch11-20.md` and each chapter's `draft-v1-notes.md
 
 | Item | Fact | Status | Source |
 |---|---|---|---|
-| Timeline | Ch. 11–14 night of Day 15–16 · Ch. 15 Day 16 · Ch. 16 Days 17–19 (report Thu Day 18, Eva reads Fri Day 19) · Ch. 17 Mon Day 22 · Ch. 18 Days 23–26 · Ch. 19 Days 26–29 · Ch. 20 Tue Day 30 plus mid-October | proposed | arc plan |
+| Timeline | Ch. 11–14 night of Day 14–15 (the go at dusk Day 14; Maya 05:52 and the answer 07:22 on Day 15) · Ch. 15 Days 15–16 (rescue convoy Day 16) · Ch. 16 Days 17–19 (report Thu Day 18, Eva reads Fri Day 19) · Ch. 17 Mon Day 22 · Ch. 18 Days 23–26 · Ch. 19 Days 26–29 · Ch. 20 Tue Day 30 plus mid-October | proposed | arc plan |
 | Gates | Zamir, Fanis (74), Ilgiz, Seryozha and Timka open N1–N4; the side-valley springs run again | proposed | Ch. 12, 15 |
 | Maya | Maya Andreyevna Orlova goes to the Kitchen at the go and dies there (05:52); recovered by divers Day 17; funeral in St Petersburg | proposed | Ch. 13, 16 |
 | Bathtub run | Ben launches 04:31; dark; backup breaker; seam has healed; emitter armed; 07:22 cancellation; returns by tether. Dilya gets Pasha out of the Bell | proposed | Ch. 13–14 |
@@ -113,10 +113,10 @@ Details in `editorial/arc-plan-ch11-20.md` and each chapter's `draft-v1-notes.md
 | Granit at the gate | Since the summer, a young man from Granit (gray jacket, white mountain, GRANIT in Latin letters) staffs the site's guard hut; not Deka's | proposed (2026-12-19) | Ch. 3, 19 |
 | 1957 | Zamir's meeting warning: the water came out of the hill in one night, through lower Nurgali to the windowsills; grandmother's stove mark | proposed (2026-12-19) | Ch. 3, 12, 18 |
 | The letterbox | A low, wide pinch a few minutes past the Bell with a lip in the ceiling; Babushka jams under it on Day 6 and is backed out by sinking her ("low and slow through the letterbox") | proposed (2026-12-19) | Ch. 4 |
-| Frankfurt board | Eva (Day 9): "The board sits a week on Monday" (Day 15), so the retrieval has a deadline | proposed (2026-12-19) | Ch. 5 |
+| Frankfurt board | Eva (Day 9): "The board sits on Monday" (Day 15; wording changed 2026-12-20), so the retrieval has a deadline | proposed (2026-12-19) | Ch. 5 |
 | Maya's choir | Second alto in a church choir off the Arbat, Tuesdays, "freezing nine months of the year" | proposed (2026-12-19) | Ch. 10 |
 | Maya's bet | Bet with the cook that Pasha hasn't eaten the last chocolate (she loses) | proposed (2026-12-19) | Ch. 11 |
 | Generator log | Eva logs the Day 6 generator shutdown as Anna's request; the cook is given her name | proposed (2026-12-19) | Ch. 4 |
 | Gulnara Rashitovna | Emergencies Ministry officer with the cave-rescue convoy (Day 16). The Nurgali pier is cracked through. Zamir signs a carbon form (pink copy kept in his notebook): gates N1–N4 to remain open on his advice | proposed (2026-12-19) | Ch. 15 |
-| Timka's hand | Caught between the bar and the gate frame at N2 | proposed (from Ch. 12) | Ch. 12 |
+| Seryozha's hand | Caught between the bar and the gate frame at N2 (corrected 2026-12-20; the ledger and one line of Ch. 12 had said Timka) | proposed (from Ch. 12) | Ch. 12 |
 | Bathtub launch | Rolled off its cart into the Kitchen pool on a ramp, with everyone left in the Kitchen on the ropes | proposed (2026-12-19) | Ch. 13 |
