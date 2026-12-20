@@ -140,7 +140,7 @@ He shakes it. He finds, going out of the door past the print of the lake, that h
 
 ***
 
-The whiteboard on wheels is still in the corner of the hangar, where he left it the night Zamir laid out the plan. Nobody has cleaned it. At the top, in his own block capitals, it still says *GATES — Zamir. NUMBERS — Anna. BATHTUB — me.* Underneath, smaller, *Pasha*, with a box drawn round it and nothing beside it.
+The whiteboard on wheels is still in the corner of the hangar, where he left it the morning Zamir laid out the plan. Nobody has cleaned it. At the top, in his own block capitals, it still says *GATES — Zamir. NUMBERS — Anna. BATHTUB — me.* Underneath, smaller, *Pasha*, with a box drawn round it and nothing beside it.
 
 It's after eleven. The hangar is empty except for him and the Bathtub on its cart and the three dead motors on the bench. The big doors are shut. He has a mug of the canteen's coffee that he isn't drinking and a marker that he hasn't uncapped.
 

@@ -38,3 +38,6 @@
 - **RV6** Review: opening image contradicted the action (the thruster slides out whole).
 - **RV7** Review: duplicate "two hundred people" cut from the office description.
 - **D1** Developmental step 3 / P5 (L3): Ben's reckoning. Dilya's point (a perfect net makes extraction sustainable) reaches him first, unwelcome; paid for by trimming the Ostrander duplicate.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Consistency: "the night Zamir laid out the plan" changed to "the morning Zamir laid out the plan" (Ch. 9 S3 is the morning of Day 14).
