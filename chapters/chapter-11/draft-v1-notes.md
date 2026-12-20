@@ -42,3 +42,6 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **RV9** Review: staged short pair joined.
 - **RV10** Review: explanatory sentence and corrective beat removed from the turn.
 - **D1** Developmental step 1: Maya present on the night before Ch. 13 (a call about Pasha and the chocolate).
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Consistency: "sits where Dilya sat this morning" changed to "sits where Dilya sat the morning Ben first tried the slab". Dilya held the line in Ch. 8 (Day 13); this is after midnight on Day 15.
