@@ -39,3 +39,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **FMT2** Scene-break formatting: blank lines restored around `***` (lost again after the momentum edits). Wording unchanged.
 - **RC1** Consistency: Eva sees "the one red one" (the box was already red earlier in the scene; a leftover from M3).
 - **RC2** Readability: cut the second "He shrugs." in Ben's wish-list line.
+- **RC3** Consistency: "at dinner last week" changed to "at dinner the other night" (Gleb arrived with Anna on Day 1, a Monday; this is Thursday of the same week).
