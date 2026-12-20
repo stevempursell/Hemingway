@@ -53,3 +53,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R6** Orphan ion meter, cat repeat, a corrective pair, and the redundant Zamir line.
 - **R7** "in every drop" reworded so it's the ringing, not the structure (no omnipresence).
 - **R8** Cut the repeated ominous button (Sokolov writing her name).
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Consistency: "at dinner, before you came" changed to "before you came in". Gleb is new on Day 1 (Ch. 1: intake photo, asks for the toilets), so he can't have spoken before Anna arrived on site; he spoke before she reached the table. Pairs with Ch. 2 RC3.
