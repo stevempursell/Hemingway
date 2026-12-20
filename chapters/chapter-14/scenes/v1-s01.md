@@ -20,7 +20,7 @@ Okay, he knows what happened. The pulse came and it was a big one, and it went t
 
 He lets his hands do what they know. Left hand down past the seat to the floor of the cockpit, where it should be. It's above him, so it's up. His fingers find the edge of the panel, and below the panel, in the dark, a row of three breakers under a guard, and the third one is the one he left open.
 
-He'd thought about it in the Kitchen, with the manual open on his knees, after the little pulse at two. The pulse killed some machines and spared others and nobody had found a rule. The one pattern anyone had was Dilya's, said in the Kitchen with her torch on the hull after the little pulse: *it was off. Doesn't tell us anything.* It told him one thing, which was that he had nothing better. So the backup battery has been sitting on its own, isolated from the rest of the sub by an open breaker, since he climbed in, doing nothing and touching nothing. It's the kind of reasoning he'd have laughed at in a junior officer. It's what he's got.
+He'd thought about it in the Kitchen, with the manual open on his knees, after the little pulse at two. The pulse killed some machines and spared others and nobody had found a rule. The one pattern anyone had was Dilya's, said with her torch on the hull: *it was off. Doesn't tell us anything.* It told him one thing, which was that he had nothing better. So the backup battery has been sitting on its own, isolated from the rest of the sub by an open breaker, since he climbed in, doing nothing and touching nothing. It's the kind of reasoning he'd have laughed at in a junior officer. It's what he's got.
 
 He flicks the guard up and closes the breaker.
 

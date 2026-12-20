@@ -40,3 +40,6 @@
 - **RV10** Review: telling button cut after "That's the theory."
 - **RV11** Review: corrective run trimmed.
 - **RV12** Review: echo pair cut.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Readability: cut the repeated "in the Kitchen ... after the little pulse" from Dilya's line (the previous sentence already places it).
