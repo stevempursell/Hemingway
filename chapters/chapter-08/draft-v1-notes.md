@@ -54,3 +54,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R6** Corrective pair rewritten.
 - **R7** Cut the manufactured "no copy" scarcity.
 - **R8** Duplicate "small voice" epithet.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Readability: "Tolstoy's stands where it stood, dripping, with the tag still on his nose" (cradle "it", machine "his") changed to "Tolstoy sits on his cradle where he sat, dripping, with the tag still on his nose."
