@@ -188,7 +188,7 @@ He tells her, more than she needs to know, because she asks good questions and l
 
 "I figured." He picks up the coffee again. "She's sharp. Doesn't laugh at my jokes."
 
-"Nobody laughs at your jokes, Ben. They laugh at you telling them." Eva looks at the board for a while, the green boxes and the one yellow one. "Is there anything you need that you haven't got?"
+"Nobody laughs at your jokes, Ben. They laugh at you telling them." Eva looks at the board for a while, the green boxes and the one red one. "Is there anything you need that you haven't got?"
 
 He thinks about it honestly, because she means it honestly. "A better seal supplier. A cook who knows what a hamburger is." He shrugs. "A motor that isn't full of river." He shrugs. "Ask me about Saturday at midnight."
 
