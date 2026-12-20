@@ -23,6 +23,7 @@ On one of the mesh bolts beside the gap, a short end of yellow cord was still kn
 He didn't tell Deka. When they came in the spring with their contracts and their maps, he signed what they put in front of him and took their money, because he's not a rich man and they were paying to be told about the ground, and the ground is what he knows. But nobody asked him about a chamber the size of a room behind a slab in a flood channel on the wrong side of the reserve. And if they had asked, he isn't sure what he'd have told them: that a student's numbers had come out wrong, that a bottle had tapped on a bench in the middle of the night, that the water was gray when he got there and somebody's cord had been cut. He doesn't know what that adds up to, only that it isn't nothing.
 
 He puts his glasses back on and rolls the strip of paper up carefully, from the four-o'clock end, and puts a rubber band around it. It goes in his jacket, inside, against his chest, with the others. At eight o'clock he has ten minutes in front of people who stopped listening to him in May, and he intends to use every one of them.
+
 ***
 
 The meeting is in the old hall on the ground floor of the station, the room where, in Zamir's father's time, the hydrologists held their party meetings and their New Year dances and, once a year, a lecture from somebody important who had driven up from Ufa to tell them their work mattered. Deka has filled it with folding tables and a projector and a coffee urn, and replaced the windows, but they couldn't do anything about the mural, which covers the whole end wall and is made of small glazed tiles, and is going nowhere. A young woman in a white coat and a headscarf stands thigh-deep in a blue river, holding a striped measuring pole upright against the current, while behind her a red sun rises over a dam. Zamir has always liked her. She's the only person in the building who has clearly been in a river.
@@ -86,6 +87,7 @@ She writes that down too, and then a small note beside it that he can't read ups
 "Thank you," Eva Reinhardt says, from halfway down the table. She has the folded sheet; it has been passed to her somehow, the way paper finds the person in charge in any room. "I'll make sure this goes into the record, Dr. Khasanov. Formally, as you asked." She looks at Bortnik. "And I'd like the Lampshell acoustic data shared with Dr. Khasanov as Ben said. All of it."
 
 "Of course," Bortnik says, and makes a note, and the meeting moves on to the canteen, where somebody has been stealing the yogurt.
+
 ***
 
 His car is a green Niva older than most of Deka's staff, parked where he always parks it, outside the fence at the edge of the gravel where the road turns down toward the bridge. He prefers to leave it there. The young man in the guard hut waves him through the gate in both directions and has stopped asking why. He isn't Deka's. He wears a gray jacket with a small white mountain on the shoulder and the word GRANIT under it in Latin letters, the patch of a company Deka pays to watch its gate, and Zamir, who knows most of the young men in the district, has never seen him before the summer.
