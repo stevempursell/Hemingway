@@ -41,3 +41,4 @@
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "He sat at the table in the hangar on the fifth day" changed to "at the long table in the old hall" (Ch. 3: the meeting is in the station's old hall under the mural).
 - **RC2** Consistency: "three days late" changed to "arriving on the day they promised, which would have been a day too late" (Ch. 8: requested Day 13, earliest in three days, a day after Pasha's air ran out).
+- **RC3** Consistency: "played it for him through the speaker of her laptop in the hangar" changed to "let him hear it through her headphones in the Kitchen" (Ch. 6).
