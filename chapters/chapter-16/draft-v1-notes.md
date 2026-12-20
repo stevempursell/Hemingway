@@ -37,3 +37,6 @@
 - **RV7** Review: "hurt" to "cut" (Anna's word; no anthropomorphizing).
 - **RV8** Review: "none of her usual hedges" contradicted the hedged paragraph before it.
 - **RV9** Review: staged pair joined.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Consistency: "the napkin in her coat pocket on the first night, crumpled, with a number on it" changed to "the napkin from the first night, with its four readings in pencil, and the bin it went into" (Ch. 1: four readings, jacket pocket; Ch. 4: the napkin is in the bin).
