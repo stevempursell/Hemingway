@@ -108,3 +108,6 @@
 - Length: the author chose "Add the prize only" (L1). Ch. 17 P1–P2 add Kefir's compass trace and Ben's reasoning about the prize.
 - Whole-book pass: `editorial/whole-book-pass-2026-12-19.md`. Shulganite named (Ch. 17 P3, Ch. 18 P1). About 50 unapplied review fixes applied across Ch. 11–20. Total 77,119 words.
 - Open: O11 (Anna's ending) card; "lethal to extract" reading; proposed project instructions.
+
+## 2026-12-20 — Readability and consistency pass
+- Author: "Do a pass for readability and consistency." Ch. 2–20 in place (32 commits), Prologue and Ch. 1 untouched. Report: `editorial/readability-consistency-pass-2026-12-20.md`. Ledger timeline row for Ch. 11–15 corrected. Reader and EPUB (2026-12-20) rebuilt. 79,190 words.
