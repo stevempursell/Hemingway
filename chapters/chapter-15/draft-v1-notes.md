@@ -37,3 +37,6 @@
 - **RV6** Review: "The springs are running." no longer a one-line paragraph (echo of Ch. 12).
 - **RV7** Review: third use of "a great many small waters" cut; end on the act.
 - **D1** Developmental step 2 (L3): Ch. 15 gets a problem. A Ministry engineer, worried about the cracked Nurgali bridge pier, wants the gates shut. Zamir argues them open and signs for it, so the gates are now his name on paper (feeds 'Somebody local to see they are' and Ch. 18).
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Consistency: "He sat at the table in the hangar on the fifth day" changed to "at the long table in the old hall" (Ch. 3: the meeting is in the station's old hall under the mural).
