@@ -43,3 +43,6 @@
 - **RV9** Review: echo pair trimmed.
 - **RV10** Review: room dimensions cut (numerals).
 - **RV11** Payoff of the Ch. 3 Granit seed (P4): Anna knows the patch from the man at the gate.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Consistency: "spent the last three weeks sleeping in somebody's spare room" changed to "the last four weeks" (wave two arrived Day 1; this is Day 28).
