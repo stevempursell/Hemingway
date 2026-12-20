@@ -52,3 +52,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: Zamir's N2 call said "Timka's hand"; the scene has the bar catch Seryozha's hand (and Seryozha stays behind with it at N4). Call changed to "Seryozha's hand". Ledger row corrected to match.
 - **RC2** Consistency: "Eva's men laid it this morning" changed to "Ben's crew laid it this morning" (Ch. 10: Ben's crew in a Deka pickup paid the wire out).
+- **RC3** Consistency: "the one Eva's people found in the boiler room" changed to "the one Dilya's crew found behind the boiler" (Ch. 10).
