@@ -79,6 +79,7 @@ Bortnik's schedule is pinned to the canteen wall, a long printed chart in four c
 Dilya looks at him. "It's been in the river."
 
 "Then we dry the river out of it."
+
 ***
 
 Adit 3 goes into the hill from the back of the old station, behind a steel door that Deka has painted blue and fitted with a keypad and that still has the Soviet stencil showing through the paint underneath, a number and a word Ben has been told means *ventilation*. Inside, the tunnel is just high enough to walk upright if you're not him. He walks it with his head tipped forward like a man looking for his keys, a cable drum on his shoulder, Dilya ahead of him with the trolley and the batteries, and the new lights Deka strung along the ceiling in the spring throwing his shadow down the floor in front of him and then behind, over and over.
@@ -162,6 +163,7 @@ She stands up and puts the meter back in her pocket. "It's very clean," she says
 "She's fun," Ben says, when the sound of their boots has faded up the tunnel.
 
 Dilya is already unpacking the logger. "She's right about Pasha," she says.
+
 ***
 
 The hangar is a white fabric shed on a steel frame at the end of the terrace, put up in a day in May by a crew from Kazan who never stopped talking about football, and in the evenings, with the work lights on inside, it glows on the hillside like a paper lantern. Ben likes it in there after dinner. The generator noise is muffled by the fabric, the river noise comes through it, and the whole place smells of epoxy and wet rope and the coffee he's not supposed to make on the soldering bench.
