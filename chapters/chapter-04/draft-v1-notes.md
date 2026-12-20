@@ -38,3 +38,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **FMT2** Scene-break formatting: blank lines restored around `***` (lost again after the momentum edits). Wording unchanged.
+- **RC1** Consistency (regression): R5 cut "He's been drinking it for months." (healing-plant restraint), but the line was back in the text. Cut again; "Pasha was furious." stands.
