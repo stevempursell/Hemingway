@@ -35,3 +35,6 @@
 - **RV7** Review: one-line fragment paragraph joined to the next.
 - **RV8** Review: repeat of Ch. 15's "father's plan… night of the gates" cut.
 - **RV9** Whole-book consistency: 1957 is the grandmother's flood (her stove mark, Ch. 3 and 12), not her girlhood.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Readability: "his father's titles on it, in the order of the shelf in Ufa" changed to "his father's titles on it, every one" (no shelf in Ufa exists on the page; the volumes are in Nurgali).

@@ -26,7 +26,7 @@ Then he opens the folder.
 
 "I have it."
 
-"And," says Sokolov, and here he does pause, very slightly, and looks past Zamir's shoulder at the corner of the room, where his father's gray survey volumes stand in two stacks on the floor beside the dresser, where they have stood since the night he laid the plan out on the table, "the station's records. The company acquired the station with its archive. The survey volumes are part of the archive. Legal has a list." He takes a sheet from the folder and lays it on the larch board, facing Zamir, and smooths it with his hand. It's a typed list. Zamir can see, without picking it up, his father's titles on it, in the order of the shelf in Ufa. "Somebody must have told them they were here."
+"And," says Sokolov, and here he does pause, very slightly, and looks past Zamir's shoulder at the corner of the room, where his father's gray survey volumes stand in two stacks on the floor beside the dresser, where they have stood since the night he laid the plan out on the table, "the station's records. The company acquired the station with its archive. The survey volumes are part of the archive. Legal has a list." He takes a sheet from the folder and lays it on the larch board, facing Zamir, and smooths it with his hand. It's a typed list. Zamir can see, without picking it up, his father's titles on it, every one. "Somebody must have told them they were here."
 
 "I told them," Zamir says. "At the meeting. When I showed them the plan."
 
