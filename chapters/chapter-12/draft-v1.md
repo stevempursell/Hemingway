@@ -4,7 +4,7 @@
 
 "Yes," he says. "All right."
 
-He puts the receiver back in its cradle in the old green case, which they've set on a flat stone at the foot of the portal, and stands for a moment with his hand on it. The wire runs away from it down the slope in the dusk, a thin black line through the nettles, past the parked Niva and the Deka pickup, all the way down the side valley and round the shoulder of the hill and across the river to the station. Eva's men laid it this morning. He spent the afternoon on his knees in front of a wheel, with a can of oil and a rag.
+He puts the receiver back in its cradle in the old green case, which they've set on a flat stone at the foot of the portal, and stands for a moment with his hand on it. The wire runs away from it down the slope in the dusk, a thin black line through the nettles, past the parked Niva and the Deka pickup, all the way down the side valley and round the shoulder of the hill and across the river to the station. Ben's crew laid it this morning. He spent the afternoon on his knees in front of a wheel, with a can of oil and a rag.
 
 From the portal he can see, far down where the side valley meets the river, the lights of Nurgali, the few houses with their own generators, a scatter of yellow points along the bank. The lower half is the half that went under in 1957. His grandmother wouldn't let anyone paint over the mark on her stove wall, and nobody ever has. That was a mountain that couldn't get its water out fast enough. He has spent two days looking at Ben's tape and thinking about what the same mountain will do if the shoving goes on and the water still has nowhere to go.
 
