@@ -46,3 +46,4 @@
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "spent the last three weeks sleeping in somebody's spare room" changed to "the last four weeks" (wave two arrived Day 1; this is Day 28).
+- **RC2** Consistency: "who have been through three weeks of this place" changed to "who have been through all of this" (the contractors have been here since wave one).
