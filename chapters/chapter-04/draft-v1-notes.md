@@ -35,3 +35,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **M5** Pasha's sump trip carries a little real risk: the count before the phone clicks.
 - **M6** Snag geography: the pinch is just past the Bell, so Pasha can hear it on the relay hydrophone.
 - **D1** Developmental step 4 (L3): Anna's stake on the page. Eva logs the generator shutdown as Anna's request, so siding with Zamir's number costs her in public, and the Antonov room returns.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **FMT2** Scene-break formatting: blank lines restored around `***` (lost again after the momentum edits). Wording unchanged.
