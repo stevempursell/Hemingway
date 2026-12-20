@@ -62,3 +62,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R7** Third explanation of cancellation and the "through walls" image cut.
 - **R8** Leena no longer explains her own gesture; two unranked line trims.
 - **D1** Developmental step 1 (L3): Maya gets one ordinary detail of her life outside the work (second alto in a Moscow church choir). No future plans, no foreshadowing.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Readability: Maya's choir lines and Anna's shelf set-up shared one paragraph (two characters' business run together after the D1 insertion). Split after "She settles the headphones again." Wording unchanged.
