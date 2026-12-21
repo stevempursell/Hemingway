@@ -1,6 +1,6 @@
 # CHAPTER FIVE
 
-On the third run they get past the place where Babushka turned around last time, and an hour after that the cave runs out of walls.
+On the third run they get past the place where Babushka turned around, and an hour after that the cave runs out of walls.
 
 Ben sees it first on the sonar, because he's the one watching the sonar. The green tunnel has been growing across the big screen all afternoon, a tight, crooked passage heading southeast and down, sometimes no wider than the machines themselves, Babushka in front and Kefir following behind like a dog on a short leash. Then, between one sweep and the next, the walls on either side of Babushka simply aren't there. The pale green lines that have been hemming her in for three hours stop dead, and beyond them is black, the black the sonar draws when it shouts and nothing shouts back.
 
@@ -16,7 +16,7 @@ Dilya turns the sonar's range up, then up again. It's like turning up the bright
 
 "Big," Ben says. "Shut up a second."
 
-It's a chamber, a flooded void in the limestone, and not a small one. The returns keep firming up as Babushka turns slowly in place, sweeping, and the shape of the space pieces itself together on the screen the way a dark room does when your eyes adjust. Ben has been in a lot of water in his life. He has never seen a space this size underground. He has to resist the urge to stand up.
+It's a chamber, a flooded void in the limestone, and not a small one. The returns keep firming up as Babushka turns slowly in place, sweeping, and the shape of the space pieces itself together on the screen the way a dark room does when your eyes adjust. Ben has been in a lot of water in his life. He has never seen anything like the size of this underground. He has to resist the urge to stand up.
 
 "Bring Kefir up beside her," he says. "Lights on both. Let's have a look."
 
@@ -32,13 +32,13 @@ On the right of the screen, the green is wrong, and he sees it before he underst
 
 "Run it again."
 
-She runs it again, and it comes back fine. Ben stares at the clean lines on the screen. Rock doesn't come that smooth at that size; ice might, or glass, or the side of a ship. His heart is going hard and fast, and he's a little embarrassed by it, as you are when your body gets somewhere before you do.
+She runs it again, and it comes back fine. Ben stares at the clean lines on the screen. Nothing in nature is that smooth, not at that size, unless it's ice, or glass, or the side of a ship. His heart is going hard and fast, and he's a little embarrassed by it, as you are when your body gets somewhere before you do.
 
 "Kefir's camera," he says. "Go slow."
 
 The little Lampshell moves out from the passage mouth into the open water of the chamber with its lights on full, and on the camera screen there's nothing at first but its own light thrown back by the water, a gray-gold fog. Then the fog thins. The water in front of Kefir is clearer than any water Ben has ever put a camera in, so clear the lights carry and carry and don't seem to stop, and as the machine creeps forward a shape begins to gather at the far end of the beams.
 
-It's pale. It rises out of the dark the color of old piano keys, a surface folded and layered on itself in long smooth curves, like a cliff of poured wax that has cooled in sheets. The curves meet each other at angles, and where they meet there are seams, fine dark lines running through the pale surface like the cracks in old china, except that nothing about them looks broken. Between the folds the surface goes into the dark in cells, rows of them, regular and not quite regular, honeycomb drawn by somebody who'd only had honeycomb described to them. It runs up out of the top of the picture and down out of the bottom, and back into the black further than the lights can show.
+It's pale. It rises out of the dark the color of old piano keys, the color of a tooth, a surface folded and layered on itself in long smooth curves, like a cliff of poured wax that has cooled in sheets. The curves meet each other at angles, and where they meet there are seams, fine dark lines running through the pale surface like the cracks in old china, except that nothing about them looks broken. Between the folds the surface goes into the dark in cells, rows of them, regular and not quite regular, honeycomb drawn by somebody who'd only had honeycomb described to them. It goes up out of the top of the picture. It goes down out of the bottom. It goes back into the black beyond the reach of the lights, further than the lights can show.
 
 Nobody in the Kitchen says anything. The radio on the stove is off. Ben can hear the drip behind the stove, and Dilya breathing, and very faintly, through the field phone, Pasha saying *what, what is it, somebody tell me what it is*.
 
@@ -46,11 +46,13 @@ Nobody in the Kitchen says anything. The radio on the stove is off. Ben can hear
 
 Maya has her headphones on. She's not looking at her own screen. She's looking at the camera feed like everyone else, her mouth a little open, and when Ben says her name she takes the headphones off and holds them out at arm's length, toward him, as if offering him a drink.
 
-Even from across the table he can hear the headphones buzz. The hum is coming through the little speakers too low to hear and strong enough to rattle them, the slow swell they have been chasing since the first run, rising and falling in the plastic.
+Even from across the table he can hear it. The hum is coming out of the little speakers in the headphones loud enough to rattle them, the low swelling note they have been chasing since the first run, not sped up now, not needing to be. Babushka's hydrophone is close enough that it's simply there.
 
-"It's that," Maya says. "It's coming from that." She puts the headphones down on the table and points at the screen with her whole hand, at the pale folded wall and its cells and its seams. "Look at the shape. All those cavities. All those faces at angles. It's a resonator. The whole thing. Whatever else it is, it's a resonator."
+"It's that," Maya says. "It's coming from that." She puts the headphones down on the table and points at the screen with her whole hand, at the pale folded wall and its cells and its seams. "Look at the shape. All those cavities. All those faces at angles. It's a resonator. The whole thing. Whatever else it is, it's a resonator. It's ringing like a bell."
 
-Ben looks at the wall, and at the clean ruled lines on the sonar beside it, and for a second he's back on the steel deck in the North Atlantic, in the wind, looking at a fracture that the people in charge were about to decide had happened somewhere else. He remembers the tarp, and exactly what it sounded like, snapping in the wind as they lashed it down. Nobody is going to put a tarp over this.
+Ben looks at the wall, and at the clean ruled lines on the sonar beside it, and for a second he's back on the steel deck in the North Atlantic, in the wind, looking at a fracture that the people in charge were about to decide had happened somewhere else. He remembers the tarp. He remembers exactly what it sounded like, snapping in the wind as they lashed it down.
+
+Nobody is going to put a tarp over this.
 
 He looks along the table for someone to share it with and finds Anna Morozova standing behind Dilya's chair. She hasn't sat down since the sonar went black. She isn't looking at the camera feed. She's looking at the little laptop with her own number on it, the one line crawling across its grid, and Ben follows her eyes and sees that the line has gone almost to the bottom of the screen and flattened there, like a hand pressed flat on a table.
 
@@ -68,7 +70,7 @@ He doesn't know who. It's not Deka's vodka, because Deka's site is officially dr
 
 Ben has had one drink, slowly, and is holding a second that he has no intention of finishing. He's sitting on the end of the workbench with the laptop on his knees, running the footage again. Kefir's lights slide up the pale wall, and the folds go by, and the cells, and the seams. Every time he watches it he sees something he missed. There's a place, near the top of the last pass, where a seam opens a little wider than the others, and along it the pale surface has lifted away in thin curved plates, like old paint on a hull, like the scales on a pinecone. Some of them seem to have come loose altogether. They lie on a ledge just below the seam, a little heap of pale flakes, as if the wall had been shedding.
 
-He has nearly called someone, once, though he knows he can't. The nondisclosure agreement he signed in May is a forty-page document with his initials on every page, and his phone has a sticker over the camera, and the satellite link is Deka's. But an hour ago he stood out by the settling tank in the dark with the phone in his hand and his thumb over his brother's number in Duluth, just to feel what it would be like, and then he put the phone back in his pocket. His brother sells boats. He wouldn't have understood a word of it, and that wouldn't have mattered at all.
+He has tried to call someone, once, though he knows he can't. The nondisclosure agreement he signed in May is a forty-page document with his initials on every page, and his phone has a sticker over the camera, and the satellite link is Deka's. But an hour ago he stood out by the settling tank in the dark with the phone in his hand and his thumb over his brother's number in Duluth, just to feel what it would be like, and then he put the phone back in his pocket. His brother sells boats. He wouldn't have understood a word of it, and that wouldn't have mattered at all.
 
 "Ben."
 
@@ -114,9 +116,9 @@ Anna looks at him for a long moment, and he can't read what's in her face at all
 
 "Three days," Ben says. "Two if I'm lucky. Dilya's going to want to fit the grab herself and test it in the tank, and she's going to be right."
 
-"Three, then," Eva says, and touches his arm lightly, and goes back toward the noise.
+"Three, then," Eva says. "The board sits on Monday. I would like it to have something on the table by then that isn't a video." She touches his arm lightly, and goes back toward the noise.
 
-Later, when the vodka has run out and the hangar has emptied, and Pasha has been walked off to bed by a pair of Deka mechanics, Ben sits alone at the workbench and attaches every acoustic file from today's run to an email, the hydrophone recordings and Maya's sound pictures and the sonar logs, and sends it to the address Zamir Khasanov gave him back in May. He types a short note in English, deletes it, and types a shorter one: *As promised. Found where it's coming from. Come and look. — B.*
+Later, when the vodka has run out and the hangar has emptied, and Pasha has been walked off to bed by a pair of Deka mechanics, Ben sits alone at the workbench and attaches every acoustic file from today's run to an email, the hydrophone recordings and Maya's sound pictures and the sonar logs, and sends it to the address Zamir Khasanov gave him back in May, which he had to look up because nobody has written to it since. He types a short note in English, deletes it, and types a shorter one: *As promised. Found where it's coming from. Come and look. — B.*
 
 ***
 
@@ -142,7 +144,7 @@ Dilya considers this, and then, grudgingly, nods, and picks up a tool. "And if i
 
 "I know that's what we do," Dilya says. "I'm asking what you think will happen."
 
-He has to stop and think about that, because it's a real question and she isn't asking it to be difficult. "I think nothing will happen," he says. "I think it's been sitting down there humming to itself since before there were people, and I think we're going to pick up a piece of something it dropped and swim away." He shrugs. "I think it's a rock, Dilya. A very weird rock. And we're going to be famous."
+He has to stop and think about that, because it's a real question and she isn't asking it to be difficult. "I think nothing will happen," he says. "I think it's been sitting down there humming to itself since before there were people, and I think we're going to pick up a piece of something it dropped and swim away, and it won't even notice." He shrugs. "I think it's a rock, Dilya. A very weird rock. And we're going to be famous."
 
 "I'd like to be famous," Pasha says from somewhere behind the trestles, where he's lying on a tarp with his eyes closed. "Write that down."
 
@@ -160,7 +162,7 @@ Zamir lets himself be brought in. He stops in front of the go/no-go board and st
 
 "You'll take some of it," he says.
 
-"Just the loose stuff. There's flakes on a ledge. It's shedding them. We pick a couple up and bring them home." Ben hears the pride in his own voice and doesn't bother to hide it. "Gently, Zamir. Every hydrophone we've got, listening the whole time. You can sit in, if you want. I mean it. I'd like you there."
+"Just the loose stuff. There's flakes on a ledge. It's shedding them. We pick a couple up and bring them home." Ben hears the pride in his own voice and doesn't bother to hide it. "Gently, Zamir. Every hydrophone we've got, listening the whole time. Anything changes, we back off. You can sit in, if you want. I mean it. I'd like you there."
 
 Zamir is quiet for a moment. "When your machines were close to it," he says. "Yesterday. When they were right beside it, with their lights on it. Did it change?"
 

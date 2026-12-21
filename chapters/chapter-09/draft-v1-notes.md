@@ -60,3 +60,7 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **R6** Cut the one-line "dry since" paragraph (already stated).
 - **R7** Bathtub name: the crew's, so Ben can use it.
 - **R8** Don't commit the sub's route (O7 stays open).
+- **D1** Developmental step 6 (L3): S1 trimmed (book history; a repeated walk past the portal; the sentence that states the folklore-as-memory device).
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **RC1** Readability: "about the headphones on the plane" changed to "about the headphones that cancel engine noise" (Ch. 7's image; Anna travelled by train, so "the plane" read as a missing anecdote).

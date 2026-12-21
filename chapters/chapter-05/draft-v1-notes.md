@@ -30,3 +30,8 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R7** Fold the one-line tarp button into its paragraph.
 - **R8** Clarify the turnaround: "last time".
 - **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
+- **M1** Momentum (P2): Eva gives the retrieval a clock, the Frankfurt board a week on Monday, so the cut is pressured and not only curious (pays off in Ch. 17's 'a schedule set in an office').
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **FMT2** Scene-break formatting: blank lines restored around `***` (lost again after the momentum edits). Wording unchanged.
+- **RC1** Consistency/readability: "The board sits a week on Monday" changed to "The board sits on Monday". Day 9 is a Tuesday, so "a week on Monday" points to Day 22, not the intended Day 15 (ledger, M1); the idiom is also opaque to US readers.

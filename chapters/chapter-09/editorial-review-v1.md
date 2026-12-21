@@ -84,3 +84,7 @@ Mostly. Zamir's night has the feel of a real person working, and the dawn valley
 6. **(a) One-line paragraph.** `They've been dry since the station closed.` plus the blank line after it → `` (empty). L41 already says he knows when they went dry.
 7. **(b) Bathtub name (knowledge).** `"It's a toy," Ben says. "It's a brochure. Some vice-president bought it."` → `"It's a toy," Ben says. "It's a brochure. The crew call it the Bathtub."`
 8. **(b) Route commitment (O7).** `"It goes past the Bell," Ben says. He's talking to himself now. "To get to the chamber it has to go past the Bell. If the water's quiet. If we can do something about that slab." He stops. "One person. It takes one person."` → `Ben is looking at the bubble. "One person," he says, to himself more than anyone. "It takes one person."`
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

@@ -22,7 +22,7 @@
 
 Ben stands in the Kitchen with the receiver against his ear and his other hand flat on the table, and looks at the pool.
 
-Yesterday morning it was the clearest water he had ever put a machine into, so clear that the Lampshells' lights went down into it and kept going. Now it's the color of strong tea with the milk just going in, and it moves. It doesn't splash or slosh. Every few minutes the whole surface rises, slowly, a hand's width up the stone at the edge, and holds there for a while, and goes back down, slow as a tide. The cradles where Babushka and Kefir sat are a tangle of bent aluminum at the water's edge. Tolstoy's stands where it stood, dripping, with the tag still on his nose.
+Yesterday morning it was the clearest water he had ever put a machine into, so clear that the Lampshells' lights went down into it and kept going. Now it's the color of strong tea with the milk just going in, and it moves. It doesn't splash or slosh. Every few minutes the whole surface rises, slowly, a hand's width up the stone at the edge, and holds there for a while, and goes back down, slow as a tide. The cradles where Babushka and Kefir sat are a tangle of bent aluminum at the water's edge. Tolstoy sits on his cradle where he sat, dripping, with the tag still on his nose.
 
 "Pasha," Ben says. "We're going to have a look at the sump this morning. Me and Dilya. I'm going to go in on a line and see what's in there."
 

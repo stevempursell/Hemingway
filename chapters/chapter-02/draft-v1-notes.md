@@ -31,3 +31,12 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R7** "That particular cold always takes him somewhere…" changed to "The cold takes him to a steel deck"; cut the officers simile (l. 149). The grandfather line is kept: it's character, not explanation.
 - **R8** Small cuts: "He thinks about that more than he should."; "less than half a liter"; the ghost-wall recap.
 - **FMT1** Scene-break formatting: added the missing blank line before 2 `***` scene break(s) so Markdown doesn't read the paragraph above as a heading. Wording unchanged.
+- **M1** Momentum (L2, author OK 2026-12-19): Tolstoy's thruster floods in the test tank; no spare; Bortnik's Saturday diamond won't move. Calendar fix: the first run is Saturday (Day 6), not Thursday.
+- **M2** Momentum: hangar scene carries the drowned motor and the deadline; the night rebuild with Dilya and Pasha (canteen oven); quote formatting merged.
+- **M3** Momentum follow-through: duplicate stage direction fixed; oven tray detail; board box red, not yellow; Ben carries the drowned motor into the Kitchen scene.
+
+## In-place edits — readability and consistency pass (2026-12-20)
+- **FMT2** Scene-break formatting: blank lines restored around `***` (lost again after the momentum edits). Wording unchanged.
+- **RC1** Consistency: Eva sees "the one red one" (the box was already red earlier in the scene; a leftover from M3).
+- **RC2** Readability: cut the second "He shrugs." in Ben's wish-list line.
+- **RC3** Consistency: "at dinner last week" changed to "at dinner the other night" (Gleb arrived with Anna on Day 1, a Monday; this is Thursday of the same week).

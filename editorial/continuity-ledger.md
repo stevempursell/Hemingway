@@ -88,3 +88,35 @@ Details in `editorial/arc-plan-ch02-10.md` and each chapter's `draft-v1-notes.md
 | The Bathtub | Deka's one-person cave sub (white hull, acrylic bubble), under a tarp in the hangar; rated deeper than anything here. Ben will take it | proposed | Ch. 2, 9 |
 | Plan (Ch. 9–10) | GATES — Zamir. NUMBERS — Anna. BATHTUB — Ben. The emitter is Maya's calibration underwater loudspeaker with Dilya's trigger box, keyed to the hum's rise. Mission control is in the gauge house. Ch. 10 ends with "Zamir. Go." | proposed | Ch. 9–10 |
 | Zamir | Lives in Nurgali (larch table made by his grandfather). Has his father's gray survey volumes. Hand-wound watch. Drives a Niva | proposed | Ch. 3, 6, 9 |
+
+## Proposed in Ch. 11–20 draft v1 (2026-12-18; NOT approved, author to confirm)
+Details in `editorial/arc-plan-ch11-20.md` and each chapter's `draft-v1-notes.md`.
+
+| Item | Fact | Status | Source |
+|---|---|---|---|
+| Timeline | Ch. 11–14 night of Day 14–15 (the go at dusk Day 14; Maya 05:52 and the answer 07:22 on Day 15) · Ch. 15 Days 15–16 (rescue convoy Day 16) · Ch. 16 Days 17–19 (report Thu Day 18, Eva reads Fri Day 19) · Ch. 17 Mon Day 22 · Ch. 18 Days 23–26 · Ch. 19 Days 26–29 · Ch. 20 Tue Day 30 plus mid-October | proposed | arc plan |
+| Gates | Zamir, Fanis (74), Ilgiz, Seryozha and Timka open N1–N4; the side-valley springs run again | proposed | Ch. 12, 15 |
+| Maya | Maya Andreyevna Orlova goes to the Kitchen at the go and dies there (05:52); recovered by divers Day 17; funeral in St Petersburg | proposed | Ch. 13, 16 |
+| Bathtub run | Ben launches 04:31; dark; backup breaker; seam has healed; emitter armed; 07:22 cancellation; returns by tether. Dilya gets Pasha out of the Bell | proposed | Ch. 13–14 |
+| Kefir | Found an arm's length from the healed cut; flake recovered; sent to Frankfurt in October | proposed | Ch. 14, 16, 20 |
+| Names | Shulganite (Ch. 16, Eva's word). Brandt (Deka, helicopter). Granit (security contractor). Base Glubina. Rustam Galiev. Leena (and her daughter) | proposed | Ch. 16–20 |
+| Families | Zamir's sister; Ben's sister in Norfolk, VA | proposed | Ch. 15–20 |
+| Weir | Built before the war | proposed | Ch. 15 |
+| Eva's offer | Ben: Director of Deep Operations with a veto (contract p. 22, "THIS INCLUDES THE BOARD"). Dilya declines to stay | proposed | Ch. 17, 20 |
+| Report | Anna's report goes to the inspectorate, which refers it to a joint working group chaired by Eva. Anna hands the green notebook to Zamir on the weir and leaves by helicopter on Day 30; begins a new record "Day 1" | proposed | Ch. 16, 19, 20 |
+| Zamir's books | Models encoded as Bashkir stories in blue exercise books; one left on Fanis's shelf; ash stick for Fanis | proposed | Ch. 18 |
+| October | Bridge rebuilt; CONTROL — DEEP OPS; array; hum interval drifting 10:59→10:48, logged "Within tolerance"; first rig arrives | proposed | Ch. 20 |
+| The prize | Kefir's compass swung about 20° while its grab held the flake (Ch. 6), with no turn on camera. Frankfurt reads it as the field being pushed out of the material at about 4°C, i.e. room-temperature superconductivity. Deka's claim, unconfirmed ("it could be the arm"); the flake goes to Frankfurt in October | proposed (invented 2026-12-19) | Ch. 17 |
+| Calendar (first third) | Day 4 is a Thursday (anchored to Ch. 16–20: Day 18 Thu). First deep run Day 6 = **Saturday** (Ch. 2 corrected from "Thursday") | proposed (2026-12-19) | Ch. 2 |
+| Tolstoy's drowned motor | Day 4: the port thruster housing floods in the test tank; no spare this side of Ufa (one went into Kefir in June, one is stuck in a freight shed); dried in the canteen oven that night; cause a hair in the seal seat | proposed (2026-12-19) | Ch. 2, 3 |
+| Bortnik's schedule | Four-color chart on the canteen wall with Frankfurt's stamp; first deep run a black diamond on Saturday; a call with Frankfurt on the Monday (Day 8) | proposed (2026-12-19) | Ch. 2 |
+| Granit at the gate | Since the summer, a young man from Granit (gray jacket, white mountain, GRANIT in Latin letters) staffs the site's guard hut; not Deka's | proposed (2026-12-19) | Ch. 3, 19 |
+| 1957 | Zamir's meeting warning: the water came out of the hill in one night, through lower Nurgali to the windowsills; grandmother's stove mark | proposed (2026-12-19) | Ch. 3, 12, 18 |
+| The letterbox | A low, wide pinch a few minutes past the Bell with a lip in the ceiling; Babushka jams under it on Day 6 and is backed out by sinking her ("low and slow through the letterbox") | proposed (2026-12-19) | Ch. 4 |
+| Frankfurt board | Eva (Day 9): "The board sits on Monday" (Day 15; wording changed 2026-12-20), so the retrieval has a deadline | proposed (2026-12-19) | Ch. 5 |
+| Maya's choir | Second alto in a church choir off the Arbat, Tuesdays, "freezing nine months of the year" | proposed (2026-12-19) | Ch. 10 |
+| Maya's bet | Bet with the cook that Pasha hasn't eaten the last chocolate (she loses) | proposed (2026-12-19) | Ch. 11 |
+| Generator log | Eva logs the Day 6 generator shutdown as Anna's request; the cook is given her name | proposed (2026-12-19) | Ch. 4 |
+| Gulnara Rashitovna | Emergencies Ministry officer with the cave-rescue convoy (Day 16). The Nurgali pier is cracked through. Zamir signs a carbon form (pink copy kept in his notebook): gates N1–N4 to remain open on his advice | proposed (2026-12-19) | Ch. 15 |
+| Seryozha's hand | Caught between the bar and the gate frame at N2 (corrected 2026-12-20; the ledger and one line of Ch. 12 had said Timka) | proposed (from Ch. 12) | Ch. 12 |
+| Bathtub launch | Rolled off its cart into the Kitchen pool on a ramp, with everyone left in the Kitchen on the ropes | proposed (2026-12-19) | Ch. 13 |

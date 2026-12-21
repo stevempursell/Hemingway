@@ -54,7 +54,7 @@ The man from Novosibirsk finds them a little after five. He has his jacket over 
 
 He looks surprised, and then, oddly, pleased. "Gleb," he says. "Gleb Arkadyevich. I talked the whole way up the valley. I wouldn't have remembered mine either."
 
-He folds the jacket over his other arm. "I said a stupid thing at dinner, before you came. About a haunted house. Somebody will have told you. I've been thinking about it all afternoon." He nods at the strip. "Keep that. I have a copy."
+He folds the jacket over his other arm. "I said a stupid thing at dinner, before you came in. About a haunted house. Somebody will have told you. I've been thinking about it all afternoon." He nods at the strip. "Keep that. I have a copy."
 
 When he's gone, Anna goes to find the satellite terminal.
 

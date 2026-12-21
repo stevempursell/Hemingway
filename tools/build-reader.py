@@ -3,7 +3,7 @@
 Sources: prologue + ch1 approved-draft, ch2-10 draft-v1 (read only)."""
 import json, re, html, subprocess, datetime, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-NAMES = ["One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten"]
+NAMES = ["One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen","Twenty"]
 srcs = [("prologue","chapters/prologue/approved-draft.md","Prologue")]
 for i,n in enumerate(NAMES,1):
     ch=f"chapter-{i:02d}"

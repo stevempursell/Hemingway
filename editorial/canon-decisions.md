@@ -77,3 +77,14 @@
 | O7 | **The sub's route: clear the slab.** Once the opened gates calm the water, Ben and Dilya move or break the narrows slab (hydraulic jacks). Engineering works only after Zamir's fix | Author card |
 | O8 | **Sub comms: tether.** The Bathtub pays out a thin cable from the Kitchen, so Anna has a wired line from mission control. The Ch. 13 interference is pulse noise on the wire, plus snag risk | Author card |
 | O6 | **Pasha's fate: deferred.** Keep it open in Ch. 11 planning; ask again at the Ch. 11 plan | Author card: "You decide later" |
+| B4 | **Ch. 11–20 drafted straight through** without polishing earlier chapters; plans filed, not gated; story choices on cards. Arc: `editorial/arc-plan-ch11-20.md` | "finish the current draft without stopping to polish the early chapters" |
+| O6 | **Pasha lives; Dilya gets him out** (after Ben's return, Ch. 14–15) | Author card: "Lives; Dilya gets him out" |
+| O9 | **Village men go into the north gallery with Zamir; Maya dies in Ch. 13** in the Kitchen | Author card: "Village men; Maya dies Ch. 13" |
+| O10 | **Book 1's danger: blowout flood.** The pulses crack the mountain's plumbing; the river could burst out of the hillside as in 1957 and flood the camp and Nurgali | Author card: "Blowout flood" |
+
+## 2026-12-19: Book 1 length and the Faustian bargain
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| L1 | Book 1 stays near its current length (about 77k). Don't expand the aftermath: a long Book 1 aftermath would hurt Book 2's pacing. Fix the bargain by putting the prize on the page in Ch. 16–17 | Card: "Add the prize only"; author chat 2026-12-19 | Book 1 |
+| L2 | Book 1 promises survival and resolves it; it ends on the bargain struck, as a finished choice that costs each lead something. The extraction fight belongs to Book 2. The first third must be fun and active on its own (author: "on its own two feet") | Card "Survival, then the bargain struck", 2026-12-19; author chat | Book 1 |
+| L3 | Developmental-pass next steps 1–4 and 6 approved; **Ch. 1 stays untouched** (no edit, no proposal) | Author chat 2026-12-19: "All approved except the CH1 edit is not allowed." | Book 1 |

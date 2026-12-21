@@ -98,3 +98,7 @@ Yes. It's the warmest of the three, with women solving a problem together and a 
 8. **(b) Leena explains herself.** `She takes the empty mug. "I wanted to tell you something ordinary. Everything today is so extraordinary. I thought you might like one ordinary thing."` + blank line + `Anna laughs, and it hurts her throat. "Thank you. I would."` + blank line + `"Then that's my ordinary thing. Eat the bread."` → `She takes the empty mug. "There. That's my news, and it's ordinary. I thought you might like some."` + blank line + `Anna laughs, and it hurts her throat. "Thank you."` + blank line + `"Eat the bread."`
 
 *Unranked, if you're doing a line pass:* `Dilya nods, once, as if that's the answer she expected and the one she'd have given herself. Then she goes.` → `Dilya nods, once, and goes.` · `like a tap left running in an empty house` → `like a tap dripping in an empty house` · `Maya, who has been talking to it for two days, closes her eyes` → `Maya closes her eyes`.
+
+## Delta review, 2026-12-19 (developmental steps, L3)
+- Changes are logged under "In-place edits" in the notes (D-numbered, plus RV fixes). Each one is the minimum the developmental pass asked for. No added plot, nothing explained, and the causal checklist passes.
+- Knowledge is checked for each insertion. Maya's choir is told to Anna in person. The Ministry officer knows the pier, not the mountain. Ben's thought in Ch. 17 is his alone until Dilya says it.

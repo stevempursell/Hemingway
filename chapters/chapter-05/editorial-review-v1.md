@@ -104,3 +104,8 @@ Yes, mostly. The find is the best set piece in the batch so far, because it's bu
    - l. 51. Old: ` It's ringing like a bell.` → New: (delete)
 7. **(b)** l. 53–55, a one-line button paragraph. Old: `He remembers the tarp. He remembers exactly what it sounded like, snapping in the wind as they lashed it down.` + new paragraph `Nobody is going to put a tarp over this.` → New (one paragraph): `He remembers the tarp, and exactly what it sounded like, snapping in the wind as they lashed it down. Nobody is going to put a tarp over this.`
 8. **(b)** l. 3, turnaround ambiguity. Old: `past the place where Babushka turned around` → New: `past the place where Babushka turned around last time`
+
+## Delta review, 2026-12-19 (momentum edits, L2)
+- Edits are logged under "In-place edits" in the notes. Each adds trouble with a clock, or plants a stake, using only incidental invention: no new plot, nothing explained, and the causal checklist passes. The Ch. 4 snag is ordinary cave trouble with no link to the hum.
+- Knowledge checked: Ben and Dilya know the machines; Zamir knows the district (Granit's man is a stranger to him); Anna learns about the snag first-hand.
+- Watch in the end-of-draft pass: Ch. 2 grew by about 600 words. If it reads long, trim the karst-as-plumbing paragraph first.

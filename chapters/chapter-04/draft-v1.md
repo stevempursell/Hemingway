@@ -1,6 +1,6 @@
 # CHAPTER FOUR
 
-Anna's laboratory is half of a white prefab unit on the terrace, with a sink that runs hot only on the left, a fume hood that hums a note slightly flatter than the generator, and a window that looks straight onto the side of the next unit, close enough to touch if she opened it. She has a bench and a stool and a fridge and a shelf, and on the shelf, at last, her own instruments, out of their crates and blinking. The laptop came back from IT with a new background picture of the Deka logo over a waterfall and a folder of software she didn't ask for. She has already changed the picture to a plain gray.
+Anna's laboratory is half of a white prefab unit on the terrace, with a sink that runs hot only on the left, a fume hood that hums a note slightly flatter than the generator, and a window that looks straight onto the side of the next unit, close enough to touch if she opened it. She has a bench and a stool and a fridge and a shelf, and on the shelf, at last, her own instruments, out of their crates and blinking.
 
 The other half of the unit belongs to Leena Vahter, who arrived on the same train and has filled her side of the room with an incubator the size of a wardrobe, a microscope worth more than Anna's apartment, and a row of potted herbs on the windowsill that nobody has asked her about yet.
 
@@ -28,7 +28,7 @@ She hears herself say it and is a little embarrassed. It's a line she used on un
 
 "Then you understand everything. All water wants to be bog. You stop pumping and it goes back to being bog." She puts her glasses on and turns back to her microscope. "Five liters. Thank you. I'll bring you a plant."
 
-Anna's notebook is open on her bench beside the meter. It's her own notebook, green, cheap, the kind sold in Minsk kiosks for students, and on the first page, copied out small in pencil, are the four readings from the Yulaev napkin, with the date and the place. The napkin is in the bin.
+Anna's notebook is open on her bench beside the meter. It's her own notebook, green, cheap, the kind sold in Minsk kiosks for students, and on the first page, copied out small in pencil, are the four readings from the Yulaev napkin, with the date and the place. The napkin is in the bin. The notebook she keeps on her.
 
 Folded into the back cover, where it doesn't quite fit, is a strip of printer paper with a pale gray line running along it, and on the line, a little after four in the morning, a run of small, even swells. She didn't decide to keep it; when the meeting ended it was still under her hand. She has measured the gaps between the swells with a ruler and written the result in the margin of the strip.
 
@@ -40,11 +40,11 @@ At nine her phone buzzes on the bench, and it's a message from somebody called S
 
 ***
 
-She has never been inside a mountain. She has been under a great many things, bridges and weirs and the concrete aprons of dams, up to her chest in water that was going somewhere in a hurry, and once, in her second year of graduate school, trapped for an afternoon under an overturned rowboat in a flooded alder wood while a thunderstorm went over, which she still counts among the happiest afternoons of her life. But the marshes she grew up in lie flat, and their water is all on top.
+She has never been inside a mountain. She has been under a great many things, bridges and weirs and the concrete aprons of dams, up to her chest in water that was going somewhere in a hurry, and once, in her second year of graduate school, trapped for an afternoon under an overturned rowboat in a flooded alder wood while a thunderstorm went over, which she still counts among the happiest afternoons of her life. But the marshes she grew up in lie flat, and their water is all on top. Nothing at home ever went down.
 
-Adit 3 goes down. It goes in level at first, past the blue door with its keypad, under a ceiling of steel arches and new mesh, and then it bends and tips and starts to drop, and the air changes. It goes cool and still and smells of wet stone and old iron, and the sound of her own boots comes back at her from the walls a little late. She keeps one hand lightly on the mesh as she walks, because she wants to feel the rock. It's wet everywhere, and when she lifts her hand to her face her fingertips smell of chalk.
+Adit 3 goes down. It goes in level at first, past the blue door with its keypad, under a ceiling of steel arches and new mesh, and then it bends and tips and starts to drop, and the air changes. It goes cool and still and smells of wet stone and old iron, and the sound of her own boots comes back at her from the walls a little late. She keeps one hand lightly on the mesh as she walks, because she wants to feel the rock. It's wet everywhere, a film of water moving so slowly over the limestone that it shines, and when she lifts her hand to her face her fingertips smell of chalk.
 
-She ought to be frightened, or at least uneasy, and she waits for it the way you wait for a sneeze. It doesn't come. What comes instead is a kind of alertness she recognizes from fieldwork, every sense turned up and pointed outward: the dripping, the hum of the cable along the ceiling, the slight pressure in her ears as the tunnel drops. Water made all of this. Over longer than she can usefully imagine, water came through this mountain a drop at a time and carried it away grain by grain, and every passage down here is a record of where it went.
+She ought to be frightened, or at least uneasy, and she waits for it the way you wait for a sneeze. It doesn't come. What comes instead is a kind of alertness she recognizes from fieldwork, every sense turned up and pointed outward: the dripping, the hum of the cable along the ceiling, the slight pressure in her ears as the tunnel drops. Water made all of this. Over longer than she can usefully imagine, water came through this mountain a drop at a time and carried it away grain by grain, and every passage down here is a record of where it went. She keeps thinking that, and keeps being unable to stop thinking it.
 
 Dilya walks ahead of her with a crate of batteries, and the hard hat Dilya found her fits.
 
@@ -64,11 +64,11 @@ A woman comes in from the tunnel behind Anna at a near run, a heavy case in each
 
 "You're not late, Maya."
 
-"Good, because I was told ten and I was here at nine thirty and then your Bortnik wanted me to sign for the hydrophones again. Again. I signed for them in Moscow. I signed for them at the gate. I'll sign for them when I'm buried." She has the first case open. "Who's this?"
+"Good, because I was told ten and I was here at nine thirty and then your Bortnik wanted me to sign for the hydrophones again. Again. I signed for them in Moscow. I signed for them at the gate. I'll sign for them when I'm buried." She has the first case open, and inside, nested in foam, are what look like small black microphones on long cables. "Who's this?"
 
 "Anna Morozova," Ben says. "Water. Anna, Maya Orlova. Sound."
 
-"Acoustic physics," Maya says, without looking up. "I heard about you. You're the one who asked the eleven-minute questions."
+"Acoustic physics," Maya says, without looking up. She's checking each microphone against a list on her phone with a speed that suggests she doesn't need the list. "I heard about you. You're the one who asked the eleven-minute questions."
 
 Anna waits.
 
@@ -84,7 +84,7 @@ Maya considers this for a moment, and then, unexpectedly, grins. "All right," sh
 
 "Probably," Anna says, and goes to find somewhere to sit where she can see the screens.
 
-Pasha goes down a little after ten. He pulls his mask on, gives the room a thumbs-up and a short speech in Russian that Anna gathers is about the bravery of the Russian working man, and slides into the sump on his belly along the guideline. For a few seconds his light glows under the black water, green and then gold and then gone. The orange telephone wire twitches where it enters the water. Nobody says anything. Ben stands at the edge with his arms folded, watching the place where the light was, and his face doesn't change at all, and it's only when the field telephone on the table finally clicks, after what feels to Anna like a very long time, and a voice in it says loudly *Kitchen, Bell, I'm in, it's beautiful, it smells like my grandmother's cellar*, that he unfolds his arms.
+Pasha goes down a little after ten. He pulls his mask on, gives the room a thumbs-up and a short speech in Russian that Anna gathers is about the bravery of the Russian working man, and slides into the sump on his belly along the guideline. For a few seconds his light glows under the black water, green and then gold and then gone. The orange telephone wire twitches where it enters the water. Nobody says anything. Ben stands at the edge with his arms folded and his eyes on his watch, watching the place where the light was, and his face doesn't change at all. Forty seconds is normal. At seventy Dilya stands up. It's only when the field telephone on the table finally clicks, after what feels to Anna like a very long time, and a voice in it says loudly *Kitchen, Bell, I'm in, it's beautiful, it smells like my grandmother's cellar*, that he unfolds his arms.
 
 "Okay," he says. "Let's go swimming."
 
@@ -92,13 +92,13 @@ Pasha goes down a little after ten. He pulls his mask on, gives the room a thumb
 
 For the first hour there's nothing to see but the machines going away.
 
-Babushka goes first and Tolstoy follows, sliding off their cradles into the sump one after the other with hardly a ripple, their work lights glowing for a moment under the black water and then sinking out of sight. After that, they exist only on the screens. Ben has a row of laptops open in front of him and Dilya has more, and on the biggest of them the cave draws itself as the machines go. Their sonar paints the walls of each passage in pale green as they pass through it, so that a tunnel grows slowly across the screen from left to right like a root finding its way through soil. The Bell appears, a round bubble with a little dot in it labeled PASHA in Dilya's capitals, and then the passage goes on beyond it, narrowing and widening, turning, dropping, heading southeast. Every so often Ben says "Okay" quietly to himself.
+Babushka goes first and Tolstoy follows, sliding off their cradles into the sump one after the other with hardly a ripple, their work lights glowing for a moment under the black water and then sinking out of sight. After that, they exist only on the screens. Ben has a row of laptops open in front of him and Dilya has more, and on the biggest of them the cave draws itself as the machines go. Their sonar paints the walls of each passage in pale green as they pass through it, so that a tunnel grows slowly across the screen from left to right like a root finding its way through soil. The Bell appears, a round bubble with a little dot in it labeled PASHA in Dilya's capitals, and then the passage goes on beyond it, narrowing and widening, turning, dropping, heading southeast. Every so often Ben says "Okay" quietly to himself, as other people might hum.
 
 Anna's own number is on the smallest laptop, the one Dilya has turned toward her. It's a single line crawling across a grid, passed up from the logger under Babushka's hinge by way of Pasha's relay and the telephone wire: how much of anything is dissolved in the water the machine is swimming through, measured every second and drawn as it comes. In the sump it starts low, about where her meter put it two days ago. As Babushka passes the Bell and goes on into passages nobody has ever seen, the line drifts lower. It never jumps, only slides down by degrees, like a river level in a dry week, until somewhere in the third hour it is lower than anything she has ever recorded in a natural water, and still falling.
 
 She watches it with her chin in her hand and doesn't say anything. There isn't anybody to say it to who would understand what it means, except possibly Leena, who is somewhere above her on the other side of a great deal of rock.
 
-The hours go by. Sandwiches are passed around. The Tatar pop station fades into static and someone turns the radio off. Pasha calls up from the Bell at the required intervals, to say that he is alive and bored and that the Bell is beautiful, and that if anyone has a book he would take a book. Tolstoy finds a side passage and Ben sends it a little way in and brings it back. Babushka goes on down.
+The hours go by the way they do in fieldwork, slowly and then all at once. Sandwiches are passed around. The Tatar pop station fades into static and someone turns the radio off. Pasha calls up from the Bell at the required intervals, to say that he is alive and bored and that the Bell is beautiful, and that if anyone has a book he would take a book. Tolstoy finds a side passage and Ben sends it a little way in and brings it back. Babushka goes on down.
 
 Maya hasn't said a word for an hour. She's at the end of the table with headphones on and her own laptop open, and on her screen there's a picture of sound: a long band of color scrolling slowly from right to left, dark blue where it's quiet, warming to green and yellow where there's noise. Anna has seen pictures like it before, of birdsong and whales. The clicks of the Lampshells' sonar show up as bright little ticks. And along the bottom of the picture, where the lowest sounds are drawn, there's a band of dull green that never goes away.
 
@@ -122,7 +122,9 @@ Maya stares at her. So does Ben, from the other end of the table.
 
 "For a few minutes."
 
-"You're down here on batteries, so you won't notice," Ben says, "but Bortnik will notice. The cooks will notice. There's a man in the medical unit with a tick in his leg who will notice." But he's already picking up the field telephone, the second one, the line that goes up the adit instead of down the sump, and he winds the little handle and waits. Anna hears the voice on the other end, far away and tinny, and then another voice, and Ben explaining, not very patiently, and then a third voice, low and even, which she recognizes. Ben listens. "Thanks," he says, and hangs up. "Five minutes. Reinhardt says five minutes."
+"You're down here on batteries, so you won't notice," Ben says, "but Bortnik will notice. The cooks will notice. There's a man in the medical unit with a tick in his leg who will notice." But he's already picking up the field telephone, the second one, the line that goes up the adit instead of down the sump, and he winds the little handle and waits. Anna hears the voice on the other end, far away and tinny, and then another voice, and Ben explaining, not very patiently, and then a third voice, low and even, which she recognizes. Ben listens. "Thanks," he says, and hangs up. "Five minutes. Reinhardt says five minutes." He looks at Anna. "And she says it goes in the log as your request. Her words."
+
+Anna nods. She understands exactly what that means. It means that on her sixth day she will be the hydrologist who switched off a camp of two hundred people for a folk geologist's strip of paper, and if the green band is still there when the generators stop, nobody will remember who was right, only who asked. She has been in a room like that once before, in Minsk, and watched it decide to laugh, and she remembers which side of the room she sat on. She keeps her eyes on Maya's screen.
 
 A minute or so later, the cable along the ceiling of the Kitchen stops humming. Anna didn't know it had been humming until it stops. The lights stay on, fed from the battery bank, but the quality of the silence changes, a thin layer of noise she had stopped hearing simply peeling away, and for a moment the loudest thing in the chamber is the drip of water somewhere behind the stove.
 
@@ -162,20 +164,30 @@ Ben stands looking at the screen for a little while longer, his hand on the back
 
 "Okay," he says, mostly to himself. "So the mountain hums. It was humming last week. It hummed before we got here." He looks at the depth readout on Babushka's screen, and the battery readout beside it. "It's not shaking. Nothing's shaking. Babushka's got another forty minutes before she has to turn around." He goes back to his chair. "Let's see how far she gets."
 
-***
+She gets a long way. She turns for home with a quarter of her battery left, which is the rule, and comes back up her own green tunnel at a steady walking pace, and Ben has his feet up on a crate and a sandwich in his hand when she stops.
 
-Babushka comes home a little before five with Anna's logger still clipped under her hinge and a long brown smear of cave mud down one side, and Dilya, who has been very quiet since the generators came back on, wipes the mud off with a rag as tenderly as if it were a child's face.
+It isn't dramatic. The line of her track on the big screen simply stops growing, and her thruster readouts climb, and her depth doesn't change.
 
-By the time Anna is back up the adit and out into the daylight, blinking, her trousers wet to the knee for no reason she can remember, the run is already turning into a story. She hears it on the terrace. Babushka went further than anyone expected. Ben has a new tunnel on his map. Pasha came up out of the sump bright blue with cold and talking about a book. Nobody mentions the generators going off except the cook, who wants to know who to complain to.
+Ben puts the sandwich down. "Babushka," he says, in the voice of a man speaking to a dog that has gone into a hedge.
 
-She downloads the logger at her bench. She saves it in every place she can think of. Then she opens her green notebook, finds the folded strip in the back cover, and writes in pencil in the margin beside Zamir's swells, small, under her own measurement of the gaps:
+Dilya already has the camera up. It shows rock, very close, brown and fluted, and a wash of silt drifting across the light. The passage here is a pinch a few minutes past the Bell, low and wide like a letterbox, and Babushka came through it on the way in with her belly almost on the floor. On the way back she has come in a little high, and the ceiling has a lip on it, and her own thrusters, pushing her forward and up, have jammed her under it like a cork.
 
-*Lampshell hydrophones, generators off: still there. Same spacing. Louder ahead (SE).*
+"Stop," Ben says. "All stop."
 
-She looks at that for a while, and then adds a question mark after *SE*, because she didn't measure the direction herself, and then rubs the question mark out, because Maya did, and Maya is better at it than she is.
+The readouts drop to nothing. On the camera the silt goes on drifting, slowly, and settles.
 
-Leena has gone. On Anna's bench, beside the sink, there's a small pot with a basil plant in it and a note in English in very neat capitals: FIVE LITERS. NO HURRY. DON'T LET THE COOK SEE.
+"Battery?" Ben says.
 
-Before the van, she takes Leena's empty bottles down to the access point below the residential units, fills them one at a time from the fast water at the end of the gravel bar, labels them, and carries them back up the path. Halfway up she can see over the fence to the gravel where the road bends down to the bridge, and Zamir's old green car isn't in its place. She had meant to go and find him, though she hadn't decided what she would say.
+"Twenty-one percent." Dilya doesn't look round. "Nineteen, if she has to fight."
 
-The van leaves at seven. The man from Novosibirsk is in it already, in the back, and he moves his bag to make room for her and asks how her day was and then, before she can answer, tells her that the dog has started growling at him in the mornings now as well. Anna sits by the window. All the way down the valley the river runs beside the road, clear in the evening light, and she doesn't look away from it once.
+"She's not going to fight. She's going to sit." He leans in over Dilya's shoulder and they talk to each other in the shorthand Anna has started to recognize, half numbers and half nouns. Then Dilya puts her hands back on the keys and turns off the vertical thrusters, and they wait, and Babushka, who weighs a little more than the water she's in, does what nothing else in her life has asked her to do, which is nothing. She sinks. It takes a long time. On the camera the lip of rock slides upward out of the picture by finger-widths, and the floor comes up to meet her with a soft puff of mud.
+
+"Now back," Ben says. "Slow. Slower than that."
+
+She backs out from under the lip like a crab out of a crack, an inch at a time, dragging her belly through the silt, and the camera goes brown and stays brown for most of a minute, and then clears, and she's out in the open passage with her lights on the far wall and the pinch in front of her looking exactly as harmless as it did at noon. Dilya lets out a breath she seems to have been holding since the Bell. Ben picks up his sandwich again.
+
+"Low and slow through the letterbox," he says. "Write it on the wall."
+
+"I'll write it on your forehead," says Dilya.
+
+On the telephone from the Bell, Pasha wants to know what that noise was, because for five minutes something in the relay's hydrophone has been grinding its teeth. At the end of the table Maya takes her headphones off and says that whatever it was, it's all over her recording, and she would like it known that she has been very patient.
