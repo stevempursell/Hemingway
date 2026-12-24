@@ -44,3 +44,4 @@
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Continuity: Ben's sister in Norfolk becomes the brother in Duluth from Ch. 5
+- **RT2** RT1: at the helicopter Sokolov finds the black notebook in Anna's bag and lets it through; hearing summary trimmed

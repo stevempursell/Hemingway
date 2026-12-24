@@ -82,9 +82,11 @@ The helicopter starts up while he's still standing there.
 
 He goes to the door. It's the blue one with the white stripe, Brandt's, warming up on the white H beyond the cylinder racks, its rotors turning slowly and then faster, the grass beginning to lie down flat. There are two Granit men by the door of it in their gray, and Sokolov with his clipboard, and between them, with her coat buttoned and a bag over her shoulder, small, very upright, Anna Morozova.
 
-She's been debriefed; he knows that much. She sat for six hours last night in the canteen in front of the working group, Eva at the head of the table and three men from Ufa he's never met and a woman from the republic's ministry, and presented her four pages, and answered their questions. Eva told him it went well. Eva told him the group was very impressed with her and had thanked her formally for her contribution, and that Dr. Morozova had been offered every assistance with her return to Minsk, and that she had accepted it. He doesn't know what else she said. He's never going to know.
+She's been debriefed; he knows that much. She sat for six hours last night in the canteen in front of the working group, Eva at the head of the table and three men from Ufa he's never met and a woman from the republic's ministry, and presented her four pages, and answered their questions. Eva told him it went well, and that Dr. Morozova had been offered every assistance with her return to Minsk, and that she had accepted it. He doesn't know what else she said. He's never going to know.
 
 She's going home, he thinks, and that's the main thing. Nobody has hurt her, and she's going home.
+
+Sokolov holds out a hand for the bag, and she gives it to him, and he puts it on the step of the helicopter and goes through it himself while the Granit men watch the rotors. Near the bottom he stops, and takes out something small and black. A book, Ben thinks, though it's hard to tell from here. Sokolov stands with it in his hand for what seems a long time and doesn't open it. Then he puts it back where he found it, and closes the bag, and holds it out to her by the strap.
 
 At the door of the helicopter she stops, and turns, and looks back across the camp, the prefabs and the racks and the station building and the river going over the weir. For a moment he thinks she's looking at the hangar, and at him in its door. It's a long way and the light is behind her and he can't see her face.
 
