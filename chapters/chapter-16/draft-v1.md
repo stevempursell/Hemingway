@@ -96,15 +96,15 @@ Leena is quiet for a while, turning her mug in her hands.
 
 "What is it?"
 
-"The night the power went. My incubators went down, all of them, for nine hours. Most of what I had died, I told you." She doesn't look at Anna. "I'd been keeping some cultures in your river water. From before. Your first week, the bottles you gave me. Just to see. And I had controls, in ordinary medium, side by side." She shrugs. "Slightly more of the ones in the river water lived. Not a lot more. A few percent. It's well inside what I'd call noise, Anna. If a student brought it to me I'd tell her to do it again with ten times the samples and then I'd tell her it was nothing."
+"The night the power went. My incubators went down, all of them, for nine hours. Most of what I had died, I told you." She doesn't look at Anna. "I'd been keeping some cultures in your river water, from the bottles you gave me in your first week. Just to see. And I had controls, in ordinary medium, side by side." She shrugs. "Slightly more of the ones in the river water lived. Not a lot more. A few percent. It's well inside what I'd call noise, Anna. If a student brought it to me I'd tell her to do it again with ten times the samples and then I'd tell her it was nothing."
 
 "But you're telling me."
 
-"I'm telling you because you're the only person here who'll know what I mean when I say it's nothing." Leena gets up. "Drink your tea. I'll do it again with ten times the samples. When I've got the water." She stops at the door. "From before. You haven't got any more from before, I suppose."
+"I'm telling you because you're the only person here who'll know what I mean when I say it's nothing." Leena gets up. "Drink your tea. I'll do it again with ten times the samples. When I've got the water." She stops at the door. "It would have to be the same water, from that first week. You didn't keep any back, I suppose."
 
 Anna thinks of the napkin from the first night, with its four readings in pencil, and the bin it went into.
 
-"No," she says. "Not from before."
+"No," she says. "You had all of it."
 
 ***
 

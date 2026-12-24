@@ -48,3 +48,6 @@
 
 ## In-place edits — reader test, round two (2026-12-24)
 - **R2-1** Anna's reason for turning down the truck: she'd open the notebook, and is afraid of what she'd find
+
+## In-place edits — reader test, round three (2026-12-24)
+- **R3-1** Leena asks for Anna's first-week water, not water "from before", so it no longer points back to the Prologue bottles
