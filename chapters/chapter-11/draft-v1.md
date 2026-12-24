@@ -230,6 +230,8 @@ She doesn't answer at once. He can hear, faintly, at her end, someone else sayin
 
 He crouches at the edge with his watch under the torch and times it, and it's slower than it was at midnight, and the rise is smaller. The thing he has been watching for two days, the tide that came in and never went back out, has turned round.
 
+"Slower," he tells her.
+
 "Fourth gate's the last," Anna says. "He thinks an hour."
 
 "We're not waiting an hour."

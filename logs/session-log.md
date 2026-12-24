@@ -116,3 +116,6 @@
 - Plan `editorial/revision-plan-reader-test-2026-12-24.md` drafted from the four-reader test, each complaint checked against the text. Author answered four cards (RT1–RT4): the notebook hides Anna's pages; healing clues left to the reader; Timur unmentioned after Ch. 3; fix list approved.
 - 16 in-place fixes in Ch. 7, 9, 10, 11, 15, 16, 17, 19, 20 (one commit each), plus a delta review of the changed passages. Prologue and Ch. 1 untouched. 78,921 words. Reader and EPUB (2026-12-24) rebuilt.
 - Waiting: his read of the changes; the optional veto line in Ch. 20 (not added).
+
+## 2026-12-24 (later) — Round-two reader fixes
+- Author's card: "Truck, pages and pulse interval" (RT5–RT7). Small in-place fixes in Ch. 3, 4, 11, 16, 19, 20. Prologue and Ch. 1 have no mention of the interval, so nothing there needed changing. Ruler scene and veto line left alone. Reader and EPUB (2026-12-24) rebuilt.

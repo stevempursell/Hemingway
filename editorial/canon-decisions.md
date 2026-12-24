@@ -98,3 +98,11 @@ Plan: `editorial/revision-plan-reader-test-2026-12-24.md`. Recorded as each card
 | RT2 | **No character connects the healing clues in Book 1.** Leena's cell result (Ch. 16) stays the only observation; the link is left to the reader | Card: "Leave it to the reader" | Ch. 16; Book 1 |
 | RT3 | **Timur stays unmentioned after Ch. 3 in Book 1.** This does not decide whether he recurs in Books 2–3 (C1 stays open) | Card: "Leave him unmentioned" | Ch. 4–20; Book 1 |
 | RT4 | **Fix-now and leave-alone lists approved**; edits made in place in Ch. 7, 9, 10, 11, 15, 16, 17, 19, 20. The plan's optional veto line (Ch. 20, dry drilling) was not on a card and was not added | Card: "Approve and start" | Ch. 7–20 |
+
+**Reader test, round two (2026-12-24).** Report: https://claude.ai/artifact/9uUjQdqAa9rrHzBysDn6d9. Card: "Truck, pages and pulse interval". The Ch. 16 ruler scene stays as it is. The veto line (RT4): "Not now."
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| RT5 | Anna's refusal of the truck has a stated reason: she would open the notebook, and is afraid of finding that Antonov got there first. What it contains stays undecided | Card above | Ch. 16 |
+| RT6 | Ch. 19 shows that her pages go inside the notebook | Card above | Ch. 19, 20 |
+| RT7 | The hum's natural interval is eleven minutes, give or take a few seconds, wandering both ways. The steady fall to 10:48 is outside that | Card above | Ch. 3, 4, 11, 20 |
