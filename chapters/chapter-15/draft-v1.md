@@ -170,7 +170,7 @@ He writes: *Anna's notebook. All of it. Copies.*
 
 He looks at that for a while, and then he writes: *nobody to cut.*
 
-Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't a thing anyone can carry up a valley in a pickup truck. It isn't his to give. It isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run, and who will be reading Eva's report this morning, and who will be thinking, very sensibly, about a wall that grows back.
+Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't a thing anyone can carry up a valley in a pickup truck. It isn't his to give. It isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run.
 
 He sits on the cold step and looks at the four lines in his notebook. The sun is on the top of the hill now, and down below him the side valley is full of the sound of water.
 
