@@ -45,3 +45,6 @@
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Shorten the ruler scene; the coral-and-rust comparison stays in Ch. 14
 - **RT2** RT1: Anna could send for Antonov's notebook and doesn't
+
+## In-place edits — reader test, round two (2026-12-24)
+- **R2-1** Anna's reason for turning down the truck: she'd open the notebook, and is afraid of what she'd find

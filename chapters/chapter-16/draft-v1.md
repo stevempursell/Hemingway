@@ -70,7 +70,7 @@ Anna shakes her head. It's the question she has been asking since the first day,
 
 Galina comes by the gauge house at six with her binder. There's a truck going down to Nurgali, she says, and it can bring back anything people have left in the houses. She looks at Anna's jumper, which is Leena's, and which Anna has been wearing since the pulse.
 
-Anna thinks of the spare room, and the nightstand, and the black notebook on it. It has never spent this long in a room without her.
+Anna thinks of the spare room, and the nightstand, and the black notebook on it. If it were here tonight she would open it, and she's afraid she'd find that the old man had got to all this before her, and that it has been lying beside her bed for six years.
 
 "I've got what I need," she says.
 
