@@ -152,7 +152,7 @@ They watch it play through together: the long rise, the short swells, the quiet.
 
 Maya measures it on the screen. Anna watches her do it twice, and then a third time, and watches the expression on her face change as she does.
 
-"Eleven minutes," Maya says. "Ten and a half. Eleven. It drifts." She takes her headphones off and puts them down on the table very carefully, as if they might go off. "Khasanov," she says, and then doesn't say anything else for a while.
+"Eleven minutes," Maya says. "Eleven minutes and three seconds. Ten fifty-eight. Eleven." She takes her headphones off and puts them down on the table very carefully, as if they might go off. "Khasanov," she says, and then doesn't say anything else for a while.
 
 "Which way is it coming from?" Ben asks quietly. He has come over too, and Dilya behind him.
 
