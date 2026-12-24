@@ -206,8 +206,10 @@ She doesn't open it. She has never opened it, not properly, not in six years. Sh
 
 It wasn't any of those. She understands that now, sitting in a box with a rifle outside it. He wrote it down because it was true and somebody had to.
 
-She puts his notebook back in the bag.
+She doesn't put his notebook back in the bag. The woman in gray has been through it once already, and thanked her for it. Anna lays it on the blanket beside her.
 
-Then she takes the pile of Deka paper off the end of the bed, the notices and forms she never read, the canteen hours and the drive and the new phase, and turns the first one over to its blank side, and finds the pencil stub in the bottom of her coat pocket, and smooths the paper flat on the locker beside the cold tea.
+Then she takes the pile of Deka paper off the end of the bed, the notices and forms she never read, the canteen hours and the drive and the new phase, and folds the first one in half, and in half again, with the blank side in. She slips it inside the back cover of the black notebook, without looking at the page it lies against, and the cover closes over it.
+
+She takes it out again, and finds the pencil stub in the bottom of her coat pocket, and smooths the paper flat on the locker beside the cold tea.
 
 At the top she writes the date, and under it, *Day 1*. Then she sits for a moment with the pencil over the page, remembering, and begins, in small square letters, with the river.
