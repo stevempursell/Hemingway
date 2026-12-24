@@ -56,3 +56,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "at dinner, before you came" changed to "before you came in". Gleb is new on Day 1 (Ch. 1: intake photo, asks for the toilets), so he can't have spoken before Anna arrived on site; he spoke before she reached the table. Pairs with Ch. 2 RC3.
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** RT1: her bag and Antonov's notebook stay behind at the Yulaevs'
