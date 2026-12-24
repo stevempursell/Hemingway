@@ -48,3 +48,4 @@
 
 ## In-place edits — reader test, round two (2026-12-24)
 - **R2-1** Follow-on from Ch. 19: the black notebook is fatter than it should be when Sokolov finds it
+- **R2-2** Pulse interval: Ben excuses the drift with Zamir's strips, which wandered a few seconds and came back
