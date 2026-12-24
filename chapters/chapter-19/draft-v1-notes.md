@@ -48,3 +48,6 @@
 - **RC1** Consistency: "spent the last three weeks sleeping in somebody's spare room" changed to "the last four weeks" (wave two arrived Day 1; this is Day 28).
 - **RC2** Consistency: "who have been through three weeks of this place" changed to "who have been through all of this" (the contractors have been here since wave one).
 - **RC3** Consistency: "He looks better than he did on the night of the go" changed to "than he did the day they brought Maya up" (Anna was in the gauge house all that night; she next saw him at the adit, Ch. 16).
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Zamir's line about Antonov now shows how he heard of him

@@ -80,7 +80,7 @@ She looks at the river.
 
 Nobody has called her that in six years. She looks round.
 
-"He was right," Zamir says. "Your teacher. Whatever they said. I want you to know that somebody in this valley thinks so."
+"Your teacher," Zamir says. "The story of that lecture got as far as Ufa. People told it to me as a joke, more than once, and your name was in it." He shakes his head. "He was right. I want you to know that somebody in this valley thinks so."
 
 Then he walks back along the top of the weir in the dusk, slowly, with his hands in his jacket pockets, and she stands in the middle of the concrete with the river going over the lip at her feet and watches him go until she can't tell him from the dark.
 
