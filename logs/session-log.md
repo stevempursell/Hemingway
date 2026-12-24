@@ -111,3 +111,8 @@
 
 ## 2026-12-20 — Readability and consistency pass
 - Author: "Do a pass for readability and consistency." Ch. 2–20 in place (32 commits), Prologue and Ch. 1 untouched. Report: `editorial/readability-consistency-pass-2026-12-20.md`. Ledger timeline row for Ch. 11–15 corrected. Reader and EPUB (2026-12-20) rebuilt. 79,190 words.
+
+## 2026-12-24 — Reader-test revision plan
+- Plan `editorial/revision-plan-reader-test-2026-12-24.md` drafted from the four-reader test, each complaint checked against the text. Author answered four cards (RT1–RT4): the notebook hides Anna's pages; healing clues left to the reader; Timur unmentioned after Ch. 3; fix list approved.
+- 16 in-place fixes in Ch. 7, 9, 10, 11, 15, 16, 17, 19, 20 (one commit each), plus a delta review of the changed passages. Prologue and Ch. 1 untouched. 78,921 words. Reader and EPUB (2026-12-24) rebuilt.
+- Waiting: his read of the changes; the optional veto line in Ch. 20 (not added).

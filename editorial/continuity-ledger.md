@@ -120,3 +120,9 @@ Details in `editorial/arc-plan-ch11-20.md` and each chapter's `draft-v1-notes.md
 | Gulnara Rashitovna | Emergencies Ministry officer with the cave-rescue convoy (Day 16). The Nurgali pier is cracked through. Zamir signs a carbon form (pink copy kept in his notebook): gates N1–N4 to remain open on his advice | proposed (2026-12-19) | Ch. 15 |
 | Seryozha's hand | Caught between the bar and the gate frame at N2 (corrected 2026-12-20; the ledger and one line of Ch. 12 had said Timka) | proposed (from Ch. 12) | Ch. 12 |
 | Bathtub launch | Rolled off its cart into the Kitchen pool on a ramp, with everyone left in the Kitchen on the ropes | proposed (2026-12-19) | Ch. 13 |
+| Antonov's notebook, whereabouts | Left on the nightstand at the Yulaevs' from the pulse (Ch. 7); Anna doesn't send for it (Ch. 16); packed into her bag by someone else and passed by the search (Ch. 19); Sokolov finds it at the helicopter and lets it through (Ch. 20). Her *Day 1* pages are implied to be inside; never stated | canon in outline (RT1, 2026-12-24); details proposed | Ch. 7, 16, 19, 20 |
+| Zamir and Antonov | Zamir heard the lecture story in Ufa, told as a joke, with Anna's name in it | proposed (2026-12-24) | Ch. 19 |
+| *Ostrander* | The same ship as the raised hull section, tarp and inquiry in Ch. 2 and 5 | proposed (2026-12-24) | Ch. 2, 5, 11, 14, 17 |
+| Ben's family | One brother, in Duluth, sells boats. The sister in Norfolk is cut | proposed (2026-12-24) | Ch. 5, 20 |
+| Maya's bottle | Pasha means to pay the cook the bottle Maya lost on the chocolate bet | proposed (2026-12-24) | Ch. 17 |
+| Fetching from the village | A truck goes to Nurgali for people's things on the evening of Day 17; Anna has been wearing Leena's jumper since the pulse | proposed (2026-12-24) | Ch. 16 |

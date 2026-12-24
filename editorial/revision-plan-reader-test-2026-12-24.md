@@ -1,6 +1,6 @@
 # Book 1 revision plan from the reader test
 
-**Status:** proposed 2026-12-24, for the author's approval. No manuscript text has been changed.
+**Status:** approved 2026-12-24 (canon-decisions RT1–RT4) and applied in place. Actual net change: 79,190 to 78,921 words (−269; the targets below were estimates). The optional veto line in Ch. 20 was not added.
 
 Two of the readers' four shared complaints, Antonov's notebook and Anna's exit, are answered with three short additions and no new scenes. The healing clues and Timur stay as they are, by the author's decision. They are paid for by cutting explanations the book already gives twice. The Prologue and Ch. 1 are not touched. Every proposed edit falls in Ch. 7–20, all unapproved drafts that can be edited in place. The plan makes the book slightly shorter.
 
