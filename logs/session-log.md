@@ -119,3 +119,6 @@
 
 ## 2026-12-24 (later) — Round-two reader fixes
 - Author's card: "Truck, pages and pulse interval" (RT5–RT7). Small in-place fixes in Ch. 3, 4, 11, 16, 19, 20. Prologue and Ch. 1 have no mention of the interval, so nothing there needed changing. Ruler scene and veto line left alone. Reader and EPUB (2026-12-24) rebuilt.
+
+## 2026-12-24 (evening) — Round-three reader fixes
+- Two approved line edits in Ch. 16 (RT8). Reader and EPUB (2026-12-24) rebuilt.

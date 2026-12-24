@@ -103,6 +103,12 @@ Plan: `editorial/revision-plan-reader-test-2026-12-24.md`. Recorded as each card
 
 | ID | Decision | Source | Scope |
 |---|---|---|---|
-| RT5 | Anna's refusal of the truck has a stated reason: she would open the notebook, and is afraid of finding that Antonov got there first. What it contains stays undecided | Card above | Ch. 16 |
+| RT5 | Anna's refusal of the truck has a stated reason: she isn't sure she could leave the notebook shut (reworded in round three), and is afraid of finding that Antonov got there first. What it contains stays undecided | Card above | Ch. 16 |
 | RT6 | Ch. 19 shows that her pages go inside the notebook | Card above | Ch. 19, 20 |
 | RT7 | The hum's natural interval is eleven minutes, give or take a few seconds, wandering both ways. The steady fall to 10:48 is outside that | Card above | Ch. 3, 4, 11, 20 |
+
+**Reader test, round three (2026-12-24).** Report: https://claude.ai/artifact/NkmLYpjr2d62GSP55xS8XB. The author approved two Ch. 16 line edits ("Yeah") and confirmed RT3 on Timur: "He's not important. It's a prologue."
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| RT8 | Ch. 16: Leena asks for Anna's first-week water, with no wording that points back to Timur's bottles; Anna's fear of the notebook no longer contradicts Ch. 19 | Author chat 2026-12-24 | Ch. 16 |

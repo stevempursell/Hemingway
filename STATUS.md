@@ -47,7 +47,7 @@ Readability and consistency pass on Ch. 2–20 done (`editorial/readability-cons
 ## 2026-12-24
 Reader-test revision plan applied: 16 in-place fixes in Ch. 7, 9, 10, 11, 15, 16, 17, 19, 20. Book total 78,921 words. The word tables above predate this. Working branch: `claude/project-thread-5xt13a` (PR #3).
 
-Round-two reader fixes applied the same day (RT5–RT7): Ch. 3, 4, 11, 16, 19, 20. Book total now 79,042 words. The Ch. 20 veto line was declined for now ("Not now").
+Round-two reader fixes applied the same day (RT5–RT7): Ch. 3, 4, 11, 16, 19, 20. Two more line edits in Ch. 16 after round three (RT8). Book total now 79,058 words. The Ch. 20 veto line was declined for now ("Not now").
 
 ## Next planned action
 Wait for the author's read of the full first draft (Ch. 2–20). Whole-book pass done 2026-12-19 (`editorial/whole-book-pass-2026-12-19.md`; total 77,119 words; L1 keeps the length). Then, on his word, the end-of-draft revision (R) chapter by chapter.
