@@ -2,7 +2,7 @@
 
 **Status:** proposed 2026-12-24, for the author's approval. No manuscript text has been changed.
 
-The readers' four shared complaints can be answered with four short additions and no new scenes. They are paid for by cutting explanations the book already gives twice. The Prologue and Ch. 1 are not touched. Every proposed edit falls in Ch. 7–20, all unapproved drafts that can be edited in place. The plan makes the book slightly shorter.
+Two of the readers' four shared complaints, Antonov's notebook and Anna's exit, are answered with three short additions and no new scenes. The healing clues and Timur stay as they are, by the author's decision. They are paid for by cutting explanations the book already gives twice. The Prologue and Ch. 1 are not touched. Every proposed edit falls in Ch. 7–20, all unapproved drafts that can be edited in place. The plan makes the book slightly shorter.
 
 ## How far to trust the feedback
 
@@ -27,14 +27,14 @@ Each complaint below was therefore checked against the chapters. A complaint is 
 
 ### Make a clearer promise for later books
 
-These four need your decision. The recommended version of each is described here.
+All four were decided on 2026-12-24 (canon-decisions RT1–RT3).
 
-| Thread | What the text shows | Recommended promise |
+| Thread | What the text shows | Decision |
 | --- | --- | --- |
 | Antonov's notebook | It is on the page in Ch. 1 and Ch. 19 only. The readers felt teased throughout, but the real problem is a 17-chapter silence. | Ch. 7: her bag, with the notebook, is still at the Yulaevs' after the pulse. Ch. 16: she could send for it and doesn't. It stays unopened, and its contents stay undecided. |
 | Anna's exit | Ch. 19 ends well, with her writing *Day 1*. Ch. 20 shows her leaving from a distance, and nothing says whether those pages get out. | Ch. 20: from the hangar door Ben sees Sokolov look into her bag, lift out something small and black, and put it back. The search in Ch. 19 already let that notebook through. The reader can guess where the pages are. |
 | Healing clues | The scar, the health survey, Pasha drinking the water and Leena's cells are all there. No character connects any two of them. | **Decided 2026-12-24: no change.** The link is left to the reader. |
-| Timur | After the Prologue he appears only in Ch. 3, as "the boy." The book never says where he is now. | Ch. 18: while packing for Deka, Zamir holds back the pages Timur gave him in April, because they were never part of the contract. One clause says Timur is in Ufa and hasn't been told. |
+| Timur | After the Prologue he appears only in Ch. 3, as "the boy." The book never says where he is now. | **No change.** He stays unmentioned after Ch. 3. |
 
 One smaller promise needs no separate decision. One reader asked how a rig arrives when Ben holds a veto. His clause covers entering the flooded system and removing material. It says nothing about drilling dry rock. One line in Ch. 20 could let Ben notice that. This is a new implication, so strike it if it conflicts with your Book 2.
 
@@ -68,10 +68,10 @@ Word changes are planning targets, not counts.
 | 15 | Cut the healed-wall slip. Shorten Ben's retelling and the closing list. | −120 |
 | 16 | Shorten the ruler scene. Add the notebook choice. | −80 |
 | 17 | Add Pasha on Maya. Cut one repeat of the healed wall. | +30 |
-| 18 | Add Timur's pages. Leave the stories untouched. | +80 |
+| 18 | None. | 0 |
 | 19 | Add how Zamir knows. Make "the bottom of a bag" agree with the nightstand habit in Ch. 1. | +30 |
 | 20 | Add Sokolov and the bag, the brother, and the veto line. Trim the hearing summary. | +40 |
-| **Net** | From 79,190 words | **about −550** |
+| **Net** | From 79,190 words | **about −630** |
 
 ## Against the earlier plans
 

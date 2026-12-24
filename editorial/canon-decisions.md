@@ -96,3 +96,4 @@ Plan: `editorial/revision-plan-reader-test-2026-12-24.md`. Recorded as each card
 |---|---|---|---|
 | RT1 | **Antonov's notebook hides Anna's pages.** Ch. 7: her bag, with the notebook, is still at the Yulaevs'. Ch. 16: she could send for it and doesn't. Ch. 20: Ben sees Sokolov find it in her bag and let it through, hinting that her pages are inside. It stays unopened to the reader and its contents stay undecided. Settles **O11**: Anna takes Antonov's road, as drafted | Card: "Notebook hides her pages" | Ch. 7, 16, 19, 20 |
 | RT2 | **No character connects the healing clues in Book 1.** Leena's cell result (Ch. 16) stays the only observation; the link is left to the reader | Card: "Leave it to the reader" | Ch. 16; Book 1 |
+| RT3 | **Timur stays unmentioned after Ch. 3 in Book 1.** This does not decide whether he recurs in Books 2–3 (C1 stays open) | Card: "Leave him unmentioned" | Ch. 4–20; Book 1 |

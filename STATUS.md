@@ -38,7 +38,7 @@
 
 ## Waiting on the author
 1. Ch. 2–10: his read. The invented cast and layout in `editorial/arc-plan-ch02-10.md` are proposed, not canon. These include Dilya, Pasha, Bortnik, Gleb, Galina, the Kitchen, the Bell, the north-gallery sluice gates and the Bathtub.
-2. **Reader-test revision plan** (`editorial/revision-plan-reader-test-2026-12-24.md`): cards open on the fix list and Timur (Ch. 18). O11 is closed (RT1). Also unconfirmed: the arc plan's reading of "lethal to extract" (every cut provokes a reflex that kills). Proposed project instructions await his OK.
+2. **Reader-test revision plan** (`editorial/revision-plan-reader-test-2026-12-24.md`): card open on the fix list, which is the go-ahead for manuscript edits. RT1–RT3 are answered; O11 is closed (RT1). Also unconfirmed: the arc plan's reading of "lethal to extract" (every cut provokes a reflex that kills). Proposed project instructions await his OK.
 3. Standing open items: C2, C3, O3, O4 (`editorial/open-decisions.md`).
 
 ## 2026-12-20
