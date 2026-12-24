@@ -88,13 +88,13 @@ There's nothing to say to that, and Zamir doesn't say anything.
 
 "Gone."
 
-"Closed up. Healed. There's a pale patch on the wall where it was, a bit raised, like new skin." He shakes his head. "Three days. I measured that cut on the footage. It was a hand across and two fingers deep. Nothing I know does that."
+"Closed up. Healed." He shakes his head. "In three days. It was a hand across. I measured it on the footage."
 
 Zamir is quiet for a while.
 
-What he feels, mostly, sitting there with the beer going warm in his hand, is a kind of weariness. He has been right. He sat at the long table in the old hall on the fifth day and told them, in the plainest words he could find, that the water down there was unstable and that when it was disturbed it would move, and they had listened to him the way people listen to the weather on the radio. He sat at his own kitchen table with his father's books and his grandmother's stories and Ben's pencil marks and worked out where the water would go when it had nowhere to go, and when, and how to give it somewhere. And it had gone there, and when he opened the doors it had gone out through them, exactly as he said.
+What he feels, mostly, sitting there with the beer going warm in his hand, is a kind of weariness. He has been right. He sat at the long table in the old hall on the fifth day and told them, in the plainest words he could find, that the water down there was unstable and that when it was disturbed it would move, and they had listened to him the way people listen to the weather on the radio. And when he opened the doors it had gone out through them, exactly as his father's books said it would.
 
-And that's all they are. That's all they say. They say where water goes. They don't say what made it move, or why it stopped, or what's sitting at the bottom of the chamber. He looks at the long smooth curve of the river going over the lip and thinks of Ben's box down there in the dark, armed and blinking. It answered once. The thing it answered is still there.
+But the books only say where water goes. They don't say what made it move, or why it stopped, or what's sitting at the bottom of the chamber. He looks at the long smooth curve of the river going over the lip and thinks of Ben's box down there in the dark, armed and blinking. It answered once. The thing it answered is still there.
 
 And it heals. That's what he keeps coming back to. He knows Ben, a little, by now, and he knows Eva, and he has watched people dig all his life. He knows what men do with a thing that grows back.
 

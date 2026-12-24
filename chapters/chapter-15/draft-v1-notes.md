@@ -45,3 +45,4 @@
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Continuity: Zamir no longer pictures Frankfurt reading about the healed cut, which Eva doesn't know yet
+- **RT2** Shorten Ben's retelling of the healed cut and Zamir's recap; the 'new skin' image stays in Ch. 14
