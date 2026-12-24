@@ -88,3 +88,27 @@
 | L1 | Book 1 stays near its current length (about 77k). Don't expand the aftermath: a long Book 1 aftermath would hurt Book 2's pacing. Fix the bargain by putting the prize on the page in Ch. 16–17 | Card: "Add the prize only"; author chat 2026-12-19 | Book 1 |
 | L2 | Book 1 promises survival and resolves it; it ends on the bargain struck, as a finished choice that costs each lead something. The extraction fight belongs to Book 2. The first third must be fun and active on its own (author: "on its own two feet") | Card "Survival, then the bargain struck", 2026-12-19; author chat | Book 1 |
 | L3 | Developmental-pass next steps 1–4 and 6 approved; **Ch. 1 stays untouched** (no edit, no proposal) | Author chat 2026-12-19: "All approved except the CH1 edit is not allowed." | Book 1 |
+
+## 2026-12-24: Reader-test revision plan
+Plan: `editorial/revision-plan-reader-test-2026-12-24.md`. Recorded as each card is answered.
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| RT1 | **Antonov's notebook hides Anna's pages.** Ch. 7: her bag, with the notebook, is still at the Yulaevs'. Ch. 16: she could send for it and doesn't. Ch. 20: Ben sees Sokolov find it in her bag and let it through, hinting that her pages are inside. It stays unopened to the reader and its contents stay undecided. Settles **O11**: Anna takes Antonov's road, as drafted | Card: "Notebook hides her pages" | Ch. 7, 16, 19, 20 |
+| RT2 | **No character connects the healing clues in Book 1.** Leena's cell result (Ch. 16) stays the only observation; the link is left to the reader | Card: "Leave it to the reader" | Ch. 16; Book 1 |
+| RT3 | **Timur stays unmentioned after Ch. 3 in Book 1.** This does not decide whether he recurs in Books 2–3 (C1 stays open) | Card: "Leave him unmentioned" | Ch. 4–20; Book 1 |
+| RT4 | **Fix-now and leave-alone lists approved**; edits made in place in Ch. 7, 9, 10, 11, 15, 16, 17, 19, 20. The plan's optional veto line (Ch. 20, dry drilling) was not on a card and was not added | Card: "Approve and start" | Ch. 7–20 |
+
+**Reader test, round two (2026-12-24).** Report: https://claude.ai/artifact/9uUjQdqAa9rrHzBysDn6d9. Card: "Truck, pages and pulse interval". The Ch. 16 ruler scene stays as it is. The veto line (RT4): "Not now."
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| RT5 | Anna's refusal of the truck has a stated reason: she isn't sure she could leave the notebook shut (reworded in round three), and is afraid of finding that Antonov got there first. What it contains stays undecided | Card above | Ch. 16 |
+| RT6 | Ch. 19 shows that her pages go inside the notebook | Card above | Ch. 19, 20 |
+| RT7 | The hum's natural interval is eleven minutes, give or take a few seconds, wandering both ways. The steady fall to 10:48 is outside that | Card above | Ch. 3, 4, 11, 20 |
+
+**Reader test, round three (2026-12-24).** Report: https://claude.ai/artifact/NkmLYpjr2d62GSP55xS8XB. The author approved two Ch. 16 line edits ("Yeah") and confirmed RT3 on Timur: "He's not important. It's a prologue."
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| RT8 | Ch. 16: Leena asks for Anna's first-week water, with no wording that points back to Timur's bottles; Anna's fear of the notebook no longer contradicts Ch. 19 | Author chat 2026-12-24 | Ch. 16 |

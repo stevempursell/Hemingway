@@ -64,3 +64,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Readability: "about the headphones on the plane" changed to "about the headphones that cancel engine noise" (Ch. 7's image; Anna travelled by train, so "the plane" read as a missing anecdote).
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Cut the repeated explanation of wave cancelling (Ch. 7 keeps it)

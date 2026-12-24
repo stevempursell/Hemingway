@@ -42,3 +42,6 @@
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "the night Zamir laid out the plan" changed to "the morning Zamir laid out the plan" (Ch. 9 S3 is the morning of Day 14).
 - **RC2** Readability: "It's after eleven." changed to "It's after eleven at night." (the previous scene ends mid-morning, and the ambulance came "at ten").
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Pasha speaks about Maya at his farewell, through the chocolate bet from Ch. 11

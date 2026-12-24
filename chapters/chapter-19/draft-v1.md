@@ -80,7 +80,7 @@ She looks at the river.
 
 Nobody has called her that in six years. She looks round.
 
-"He was right," Zamir says. "Your teacher. Whatever they said. I want you to know that somebody in this valley thinks so."
+"Your teacher," Zamir says. "The story of that lecture got as far as Ufa. People told it to me as a joke, more than once, and your name was in it." He shakes his head. "He was right. I want you to know that somebody in this valley thinks so."
 
 Then he walks back along the top of the weir in the dusk, slowly, with his hands in his jacket pockets, and she stands in the middle of the concrete with the river going over the lip at her feet and watches him go until she can't tell him from the dark.
 
@@ -202,12 +202,14 @@ She sits on the bed for a long time after he's gone.
 
 Then she gets her bag out from under it and takes out, from under her socks, where the woman in gray put it back, Antonov's notebook.
 
-She doesn't open it. She has never opened it, not properly, not in six years. She has carried it from Minsk to the Urals in the bottom of a bag, and told herself it was because it wasn't hers to read. She sits on the camp bed and holds it in her hands, the small black book with the cover gone soft, and thinks about the old man at the lectern in the lecture hall with the room laughing at him, and about how he went home afterward, and took out his notebook, and wrote. She knows he did, and has always known. He went on writing until he died, with nobody listening and nobody reading, in a flat in Minsk with his papers in boxes, and she had thought, when she thought about it at all, that it was a kind of madness, or vanity, or grief.
+She doesn't open it. She has never opened it, not properly, not in six years. She has carried it from Minsk to the Urals and put it down beside every bed she has slept in, and told herself it was because it wasn't hers to read. She sits on the camp bed and holds it in her hands, the small black book with the cover gone soft, and thinks about the old man at the lectern in the lecture hall with the room laughing at him, and about how he went home afterward, and took out his notebook, and wrote. She knows he did, and has always known. He went on writing until he died, with nobody listening and nobody reading, in a flat in Minsk with his papers in boxes, and she had thought, when she thought about it at all, that it was a kind of madness, or vanity, or grief.
 
 It wasn't any of those. She understands that now, sitting in a box with a rifle outside it. He wrote it down because it was true and somebody had to.
 
-She puts his notebook back in the bag.
+She doesn't put his notebook back in the bag. The woman in gray has been through it once already, and thanked her for it. Anna lays it on the blanket beside her.
 
-Then she takes the pile of Deka paper off the end of the bed, the notices and forms she never read, the canteen hours and the drive and the new phase, and turns the first one over to its blank side, and finds the pencil stub in the bottom of her coat pocket, and smooths the paper flat on the locker beside the cold tea.
+Then she takes the pile of Deka paper off the end of the bed, the notices and forms she never read, the canteen hours and the drive and the new phase, and folds the first one in half, and in half again, with the blank side in. She slips it inside the back cover of the black notebook, without looking at the page it lies against, and the cover closes over it.
+
+She takes it out again, and finds the pencil stub in the bottom of her coat pocket, and smooths the paper flat on the locker beside the cold tea.
 
 At the top she writes the date, and under it, *Day 1*. Then she sits for a moment with the pencil over the page, remembering, and begins, in small square letters, with the river.

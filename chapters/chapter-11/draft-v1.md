@@ -24,7 +24,7 @@ Galina opens the binder. "Section nine," she says. "Movement of heavy equipment 
 
 "I know you will."
 
-Adit 3 slopes into the hill at a gentle grade, and for the first fifty meters it's still Deka's tunnel, with the rubber matting and the cables clipped along the ceiling, though the lamps are dead now and they go by head torch. The cart rolls easily. Rustam and another man walk in front with a rope around a post to brake it, and the others walk behind, and Ben walks beside the bubble with his hand on the hull as if it were a horse that might shy.
+Adit 3 slopes into the hill at a gentle grade, and for the first fifty meters it's still Deka's tunnel, with the rubber matting and the cables clipped along the ceiling, though the lamps are dead now and they go by head torch. Rustam and another man walk in front to brake the cart, and Ben walks beside the bubble with his hand on the hull as if it were a horse that might shy.
 
 He finds he's talking the way he talked on ships. Short and clear, with nothing wasted. *Easy. Hold. Left a little. Good. Walk on.* He hasn't used that voice since he left the Navy, and it comes out of him whole, as if it had been waiting in a locker, and the men respond to it the way men always do.
 
@@ -34,7 +34,7 @@ On the afternoon of the pulse a section of roof came down here, and since then D
 
 "Stop there," Ben says.
 
-He takes the tape measure out of his pocket, the one he's been carrying since he was nineteen, with the case cracked and taped and his old ship's name scratched into the back, and measures the gap between the props and the rock at waist height, and at the height of the bubble, and at the height of the thruster arms. Then he measures it all again, because Dilya is watching him.
+He takes the tape measure out of his pocket, the one he's been carrying since he was nineteen, and measures the gap between the props and the rock. Then he measures it again, because Dilya is watching him.
 
 "Well?" she says.
 
@@ -44,11 +44,7 @@ He takes the tape measure out of his pocket, the one he's been carrying since he
 
 He holds up his finger and thumb with almost nothing between them. Rustam laughs, and the laugh goes down the tunnel and comes back.
 
-"We can take a prop out," says the other man in front.
-
-"You can't," says Dilya, before Ben can. "Those are holding up the roof. That's what they're for."
-
-They don't take a prop out. Ben gets down on his knees on the wet stone at the front of the cart, where he can see the thruster arm on the left side and the rock going past it, and Dilya does the same on the right, and they bring it through by hand, a few centimeters at a time, calling to each other across the top of the hull. *Your side. Hold. Mine's clear. Walk on.* Halfway through, the left thruster arm touches the rock and there's a long scrape of paint, a sound like a fingernail drawn slowly down a blackboard, and everyone stops breathing. Ben puts his hand on the place. There's a gray smear on the white and a dent in the rock.
+Ben gets down on his knees on the wet stone at the left side of the cart, and Dilya does the same on the right, and they bring it through by hand, a few centimeters at a time, calling to each other across the top of the hull. *Your side. Hold. Mine's clear. Walk on.* Halfway through, the left thruster arm touches the rock and there's a long scrape of paint, a sound like a fingernail drawn slowly down a blackboard, and everyone stops breathing. Ben puts his hand on the place. There's a gray smear on the white and a dent in the rock.
 
 "Cosmetic," he says.
 
@@ -56,7 +52,7 @@ They don't take a prop out. Ben gets down on his knees on the wet stone at the f
 
 "Nobody's sending an invoice tonight, Rustam. Walk on."
 
-They come out the far side of the fall with a finger's width to spare and the cart's back tires splashing in the channel, and Ben stands up, and his knees hurt, and the sweat is cold under his fleece. He looks back at the row of yellow props shining in the torchlight and thinks about doing this the other way, coming out, with something broken, or with nobody inside the bubble at all, and puts the tape measure back in his pocket.
+They come out the far side of the fall with the cart's back tires splashing in the channel, and Ben stands up, and the sweat is cold under his fleece. He looks back at the row of yellow props shining in the torchlight and thinks about doing this the other way, coming out, with something broken, or with nobody inside the bubble at all, and puts the tape measure back in his pocket.
 
 "Walk on," he says.
 
@@ -132,7 +128,7 @@ It goes so completely that for a moment he thinks he's gone deaf. There's only h
 
 His heart does what it does. He knew it would, and it does it anyway: a hard climbing knock in his chest and his throat, and the sweat starting on his lip, and the stupid animal part of his brain announcing that this is a box and he's in it and he must get out of it now. He keeps his hands on his thighs. He counts his breaths, in for four and out for six, the way a chief petty officer called Okafor taught him in a training tank in Virginia when he was twenty-two, and it works the way it always works, which is slowly and not completely.
 
-What he's thinking about is the *Ostrander*. He doesn't want to, and that's the way it goes with that one. Nine years ago, a contract job for the Navy that wasn't called a Navy job, a cable-laying vessel that had gone down in a storm off a coast he still isn't allowed to name. They had sent an ROV down to look at the cable, and on the way it passed the bridge, and its lights went across the bridge windows, and somebody in the control room said *oh Jesus* quietly and then nobody said anything. Two of the crew were in the bridge. They'd had time to close the door.
+What he's thinking about is the *Ostrander*. He doesn't want to, and that's the way it goes with that one. Nine years ago, a contract job for the Navy that wasn't called a Navy job, a cable-laying vessel that had gone down in a storm off a coast he still isn't allowed to name. They had sent an ROV down to look at the cable, weeks before there was any crane or any tarp, and on the way it passed the bridge, and its lights went across the bridge windows, and somebody in the control room said *oh Jesus* quietly and then nobody said anything. Two of the crew were in the bridge. They'd had time to close the door.
 
 He breathes out for six. Outside, Dilya raises her eyebrows. He gives her a thumbs-up, which is a lie, and she knows it's a lie, and she unwinds the hatch.
 
@@ -176,11 +172,11 @@ There's a sound in the receiver that takes him a moment to recognize, because it
 
 After midnight the Kitchen settles into the shape of a watch. Ben has stood a great many of them and he recognizes it: the long stretches when nothing happens and everybody is listening for the thing that might, and the small jobs people find for their hands. Rustam and the others have gone back up the adit to wait at the fall, where there's a phone and room to sit. Dilya has the manual open on her knees and isn't reading it. Ben reads the tape.
 
-Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the wood, and writes the time. It's a stupid instrument and the best one they have. Zamir looked at two days of these pencil marks and saw a mountain that couldn't drain, and Ben finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
+Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the wood, and writes the time. Ben finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
 
 At twelve thirty the mark is where it was at twelve fifteen. At twelve forty-five it's the same.
 
-At one o'clock Anna rings down. "The second gate's open," she says. "He had to take the wheel off and use a bar. One of the men has hurt his hand. Not badly." He hears the paper again. "He says the next one is further in, in the rock. He's going to rest the men for an hour and then do it."
+At one o'clock Anna rings down. "The second gate's open," she says. He hears the paper again. "He's going to rest the men for an hour and then do the next one."
 
 "Tell him the tape hasn't moved for forty-five minutes."
 
@@ -196,7 +192,7 @@ He calls Pasha at a quarter past and Pasha doesn't answer for a long time, and t
 
 A little after one the HANGAR phone rings, and it's Maya, not about the hum, which is normal, but to ask whether Pasha is awake and whether he has eaten the last of the chocolate, because she has a bet with the cook that he hasn't. Ben tells her he has. "Then I owe the cook a bottle," Maya says, and he can hear that she's smiling, and the line goes back to its hiss.
 
-At one forty-five the mark is a few millimeters lower. Ben looks at it for a long time. A few millimeters is nothing. A few millimeters is the width of the pencil line. He writes it down and doesn't say anything to Dilya, and she sees his face and doesn't ask.
+At one forty-five the mark is a few millimeters lower. Ben looks at it for a long time. It's the width of the pencil line. He writes it down and doesn't say anything to Dilya, and she sees his face and doesn't ask.
 
 At two ten the HANGAR phone rings on its nail, and Dilya snatches it up, and it's Maya, and she says one word, and Dilya says it after her into the Kitchen: "Climbing."
 
@@ -224,15 +220,17 @@ She comes and kneels beside him and looks. She doesn't say anything for a while.
 
 "It's going somewhere," she says.
 
-At two forty the KITCHEN phone rings. "Third gate," Anna says. Her voice is still flat, and a little faster than it was. "Zamir says when it opened the water came through so hard it knocked one of the men down. He says it's going out of the gallery like the river in spring." A pause. "What's the tape doing?"
+At two forty the KITCHEN phone rings. "Third gate," Anna says. Her voice is still flat, and a little faster than it was. "Zamir says it's open." A pause. "What's the tape doing?"
 
 "It's going down," Ben says. "Anna, it's going down."
 
 She doesn't answer at once. He can hear, faintly, at her end, someone else saying something, and Anna saying *yes* away from the phone.
 
-"Maya says the breathing's slower," she says. "Longer between. Do you see it?"
+"Maya says the hum hasn't changed," she says. "What about the pool? Is it still breathing the same?"
 
-He does. He hasn't let himself count it, but now he does, crouched at the edge with the watch on his wrist under the torch. The surface rises and holds and falls, and he times it, and it's slower than it was at midnight, and the rise is smaller. It's still the color of tea, and still moving. But the thing he has been watching for two days, the tide that came in and never went back out, has turned round.
+He crouches at the edge with his watch under the torch and times it, and it's slower than it was at midnight, and the rise is smaller. The thing he has been watching for two days, the tide that came in and never went back out, has turned round.
+
+"Slower," he tells her.
 
 "Fourth gate's the last," Anna says. "He thinks an hour."
 

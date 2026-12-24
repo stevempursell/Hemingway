@@ -41,3 +41,14 @@
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "the napkin in her coat pocket on the first night, crumpled, with a number on it" changed to "the napkin from the first night, with its four readings in pencil, and the bin it went into" (Ch. 1: four readings, jacket pocket; Ch. 4: the napkin is in the bin).
 - **RC2** Consistency: closing line "the inside pocket of her own coat, where she kept the napkin on the first night" changed to "the inside pocket of her own jacket, where the napkin went on the first night" (Ch. 1: jacket pocket).
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Shorten the ruler scene; the coral-and-rust comparison stays in Ch. 14
+- **RT2** RT1: Anna could send for Antonov's notebook and doesn't
+
+## In-place edits — reader test, round two (2026-12-24)
+- **R2-1** Anna's reason for turning down the truck: she'd open the notebook, and is afraid of what she'd find
+
+## In-place edits — reader test, round three (2026-12-24)
+- **R3-1** Leena asks for Anna's first-week water, not water "from before", so it no longer points back to the Prologue bottles
+- **R3-2** Anna fears she couldn't leave the notebook shut, instead of thinking she would open it (Ch. 19: she has it and doesn't)

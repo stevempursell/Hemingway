@@ -88,13 +88,13 @@ There's nothing to say to that, and Zamir doesn't say anything.
 
 "Gone."
 
-"Closed up. Healed. There's a pale patch on the wall where it was, a bit raised, like new skin." He shakes his head. "Three days. I measured that cut on the footage. It was a hand across and two fingers deep. Nothing I know does that."
+"Closed up. Healed." He shakes his head. "In three days. It was a hand across. I measured it on the footage."
 
 Zamir is quiet for a while.
 
-What he feels, mostly, sitting there with the beer going warm in his hand, is a kind of weariness. He has been right. He sat at the long table in the old hall on the fifth day and told them, in the plainest words he could find, that the water down there was unstable and that when it was disturbed it would move, and they had listened to him the way people listen to the weather on the radio. He sat at his own kitchen table with his father's books and his grandmother's stories and Ben's pencil marks and worked out where the water would go when it had nowhere to go, and when, and how to give it somewhere. And it had gone there, and when he opened the doors it had gone out through them, exactly as he said.
+What he feels, mostly, sitting there with the beer going warm in his hand, is a kind of weariness. He has been right. He sat at the long table in the old hall on the fifth day and told them, in the plainest words he could find, that the water down there was unstable and that when it was disturbed it would move, and they had listened to him the way people listen to the weather on the radio. And when he opened the doors it had gone out through them, exactly as his father's books said it would.
 
-And that's all they are. That's all they say. They say where water goes. They don't say what made it move, or why it stopped, or what's sitting at the bottom of the chamber. He looks at the long smooth curve of the river going over the lip and thinks of Ben's box down there in the dark, armed and blinking. It answered once. The thing it answered is still there.
+But the books only say where water goes. They don't say what made it move, or why it stopped, or what's sitting at the bottom of the chamber. He looks at the long smooth curve of the river going over the lip and thinks of Ben's box down there in the dark, armed and blinking. It answered once. The thing it answered is still there.
 
 And it heals. That's what he keeps coming back to. He knows Ben, a little, by now, and he knows Eva, and he has watched people dig all his life. He knows what men do with a thing that grows back.
 
@@ -160,7 +160,7 @@ She almost smiles. She puts the pad under her arm and goes back to the UAZ, and 
 
 He has always written things down. It's the one habit of his father's he kept. He uncaps his pen and writes the date, and under it *the doors*, and then he sits there for a while with the pen above the paper.
 
-What he means to do is write down what the next time will need. That's how he has always thought about the mountain: that there will be a next time, because there always is, and that the only thing a man can usefully do between one time and the next is work out what it will need, and write it down, and leave it where somebody will find it.
+What he means to do is write down what the next time will need. There will be a next time, because there always is.
 
 He writes: *gates open, and kept open. Somebody local to see they are.*
 
@@ -170,7 +170,7 @@ He writes: *Anna's notebook. All of it. Copies.*
 
 He looks at that for a while, and then he writes: *nobody to cut.*
 
-Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't a thing anyone can carry up a valley in a pickup truck. It isn't his to give. It isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run, and who will be reading Eva's report this morning, and who will be thinking, very sensibly, about a wall that grows back.
+Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run.
 
 He sits on the cold step and looks at the four lines in his notebook. The sun is on the top of the hill now, and down below him the side valley is full of the sound of water.
 

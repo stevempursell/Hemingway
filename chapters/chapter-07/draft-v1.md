@@ -78,7 +78,11 @@ Leena is in the lab when Anna goes back for her coat, sitting on the floor in th
 
 "I'm fine."
 
-"Good." Leena adjusts the jacket around her flasks. "The canteen has hot water. The cook has decided I'm his friend because of the basil. I've been back four times." She considers the bundle. "I have no idea if it's helping. It makes me feel useful."
+"Good." Leena adjusts the jacket around her flasks. "The canteen has hot water. The cook has decided I'm his friend because of the basil. I've been back four times." She considers the bundle. "I have no idea if it's helping. It makes me feel useful." She shifts to let Anna past to her coat. "Nobody's driving down to the village tonight. They're finding us beds in the prefabs. Did you leave much there?"
+
+Anna thinks of the spare room at the Yulaevs', her bag against the wall, her mother's photograph on the windowsill, the black notebook on the nightstand where she puts it every night.
+
+"Just my things," she says.
 
 Anna sits down on the floor beside her for a minute, because her legs want to, and they sit together in the dark lab with the head torch making a small white room around them. Leena doesn't ask her anything else. After a while she reaches over without a word and puts the back of her hand against Anna's cheek, briefly, as if checking a child for fever, and then goes back to her flasks.
 
