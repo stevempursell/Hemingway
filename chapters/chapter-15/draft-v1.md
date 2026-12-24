@@ -160,7 +160,7 @@ She almost smiles. She puts the pad under her arm and goes back to the UAZ, and 
 
 He has always written things down. It's the one habit of his father's he kept. He uncaps his pen and writes the date, and under it *the doors*, and then he sits there for a while with the pen above the paper.
 
-What he means to do is write down what the next time will need. That's how he has always thought about the mountain: that there will be a next time, because there always is, and that the only thing a man can usefully do between one time and the next is work out what it will need, and write it down, and leave it where somebody will find it.
+What he means to do is write down what the next time will need. There will be a next time, because there always is.
 
 He writes: *gates open, and kept open. Somebody local to see they are.*
 
@@ -170,7 +170,7 @@ He writes: *Anna's notebook. All of it. Copies.*
 
 He looks at that for a while, and then he writes: *nobody to cut.*
 
-Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't a thing anyone can carry up a valley in a pickup truck. It isn't his to give. It isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run.
+Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run.
 
 He sits on the cold step and looks at the four lines in his notebook. The sun is on the top of the hill now, and down below him the side valley is full of the sound of water.
 
