@@ -50,3 +50,6 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 - **RT1** Continuity: the Ostrander is the same ship as the hull, crane and tarp in Ch. 2 and 5
 - **RT2** Trim the cart move to the squeeze past the props
 - **RT3** Trim the watch; Anna's calls no longer give away the hurt hand and the man knocked down before Ch. 12
+
+## In-place edits — reader test, round two (2026-12-24)
+- **R2-1** Pulse interval: the pool's breathing slows, not the hum

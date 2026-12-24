@@ -226,9 +226,9 @@ At two forty the KITCHEN phone rings. "Third gate," Anna says. Her voice is stil
 
 She doesn't answer at once. He can hear, faintly, at her end, someone else saying something, and Anna saying *yes* away from the phone.
 
-"Maya says the breathing's slower," she says. "Longer between. Do you see it?"
+"Maya says the hum hasn't changed," she says. "What about the pool? Is it still breathing the same?"
 
-He does. He crouches at the edge with his watch under the torch and times it, and it's slower than it was at midnight, and the rise is smaller. The thing he has been watching for two days, the tide that came in and never went back out, has turned round.
+He crouches at the edge with his watch under the torch and times it, and it's slower than it was at midnight, and the rise is smaller. The thing he has been watching for two days, the tide that came in and never went back out, has turned round.
 
 "Fourth gate's the last," Anna says. "He thinks an hour."
 
