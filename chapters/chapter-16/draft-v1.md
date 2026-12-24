@@ -48,29 +48,19 @@ Dilya finds the frame. She has already found it, Anna can tell; she goes straigh
 
 Anna leans in.
 
-It's the same piece of wall. She doesn't need anybody to tell her that. The folds of the surface run the same way in both pictures, the same long lazy curves, like the grain in a plank, and the seam goes up the middle of both at the same angle, and at the foot of it, on the right, the same ledge with the same yellow shape lying on it, Kefir, holding his piece. On the left, at the foot of the seam, the notch. On the right, where the notch should be, a patch of the wall a shade paler than the rest. It's raised a little. The light from the Bathtub's lamps lies on it differently, catching a faint edge all the way round. It's the shape of the notch, exactly. If she half closes her eyes she can see the notch inside it, like the outline of a picture that has been taken down from a wall.
+It's the same piece of wall. She doesn't need anybody to tell her that. The folds of the surface run the same way in both pictures, the same long lazy curves, like the grain in a plank, and the seam goes up the middle of both at the same angle, and at the foot of it, on the right, the same ledge with the same yellow shape lying on it, Kefir, holding his piece. On the left, at the foot of the seam, the notch. On the right, where the notch should be, a patch of the wall a shade paler than the rest. It's raised a little. It's the shape of the notch, exactly. If she half closes her eyes she can see the notch inside it, like the outline of a picture that has been taken down from a wall.
 
-"It's the same place," she says.
+"It's the same place," Dilya says. "I lined them up on the ledge."
 
-"I know. I lined them up on the ledge." Dilya taps the screen. "Here, the corner of Kefir's shell, and here, this crack in the floor. They're the same in both. It's the same place to a few centimeters."
-
-"Can you hold them still?"
-
-Dilya freezes both frames. Anna gets a plastic ruler out of her bag, the one she uses on maps, and puts it against the glass.
+She freezes both frames. Anna gets a plastic ruler out of her bag, the one she uses on maps, and puts it against the glass.
 
 She knows how big Kefir is, to the millimeter. She measures Kefir on the left, and the notch, and does the sum on the back of her hand with a pen. A hand's width across, a little more, and two fingers deep, the way Ben said. Then she measures Kefir on the right, and the pale patch, and does the sum again. The patch is the same width as the notch, to within the slop in her ruler. She can't measure its depth, because it hasn't got any. It's flush with the wall. A little proud of it, even.
 
-She does it again, carefully, because she has made mistakes before when she wanted a number to be true, and this time she doesn't want it to be true at all, and it comes out the same.
-
-"Three days," Dilya says.
-
-"Three days."
-
-They sit and look at it.
+She does it again, because this time she doesn't want the number to be true at all, and it comes out the same.
 
 "Ben says nothing does that," Dilya says after a while. "He's said it six times. He says it like he's offended."
 
-"He's right. Nothing does." Anna puts the ruler down. "Coral, a centimeter a year if it's lucky. Cave formations, a centimeter in a hundred years, less. Rust is faster than either and rust isn't rock." She looks at the pale patch. "This is a hand's width of solid wall in seventy hours, at four degrees, in water with nothing in it."
+"He's right. Nothing does." Anna puts the ruler down. "This is a hand's width of solid wall in seventy hours, at four degrees, in water with nothing in it."
 
 "So what is it?"
 

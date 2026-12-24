@@ -41,3 +41,6 @@
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "the napkin in her coat pocket on the first night, crumpled, with a number on it" changed to "the napkin from the first night, with its four readings in pencil, and the bin it went into" (Ch. 1: four readings, jacket pocket; Ch. 4: the napkin is in the bin).
 - **RC2** Consistency: closing line "the inside pocket of her own coat, where she kept the napkin on the first night" changed to "the inside pocket of her own jacket, where the napkin went on the first night" (Ch. 1: jacket pocket).
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Shorten the ruler scene; the coral-and-rust comparison stays in Ch. 14
