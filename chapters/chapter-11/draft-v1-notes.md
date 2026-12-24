@@ -45,3 +45,6 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "sits where Dilya sat this morning" changed to "sits where Dilya sat the morning Ben first tried the slab". Dilya held the line in Ch. 8 (Day 13); this is after midnight on Day 15.
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Continuity: the Ostrander is the same ship as the hull, crane and tarp in Ch. 2 and 5
