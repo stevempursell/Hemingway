@@ -68,7 +68,19 @@ Anna shakes her head. It's the question she has been asking since the first day,
 
 "I don't know," she says. "I know what it does."
 
-That evening she gets her river log out and lays it next to Gleb's strips and the gauge records and her own pencilled tables, and makes herself go through it from the start.
+Galina comes by the gauge house at six with her binder. There's a truck going down to Nurgali, she says, and it can bring back anything people have left in the houses. She looks at Anna's jumper, which is Leena's, and which Anna has been wearing since the pulse.
+
+Anna thinks of the spare room, and the nightstand, and the black notebook on it. It has never spent this long in a room without her.
+
+"I've got what I need," she says.
+
+"It's going down anyway."
+
+"I know. Thank you."
+
+Galina waits a moment longer, and then draws a neat line beside her name.
+
+When she has gone Anna gets her river log out and lays it next to Gleb's strips and the gauge records and her own pencilled tables, and makes herself go through it from the start.
 
 She hasn't wanted to. She has been taking the readings every day, at the weir and at the four downstream sites in the gray zone, because that's the job and because Antonov taught her that a record with a hole in it is worse than no record at all. But she hasn't looked at what they say together. Now she does. Before the cut, on her first day and every day after, the Shulgan at the weir was the cleanest moving water she has ever measured, cleaner than rain, cleaner than snowmelt, with less of the mountain in it than it had any right to have. Since the day of the cut, it isn't. It isn't dirty, not by any standard a ministry would care about. It's ordinary. It has the limestone in it now, and the iron, and the hundred small things a river picks up on its way through a mountain, a little more each day. Since the gates opened there's the gallery water in it too, thirty years of standing water from under the north valley, and she can't separate the one from the other. The gray cells on Eva's map, the ones that were downstream, are creeping up toward the weir. She can see it in her own handwriting, day by day, a line going the wrong way.
 
