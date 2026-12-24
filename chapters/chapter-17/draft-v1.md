@@ -46,7 +46,13 @@ Pasha has more color than he did. He's still thin, and his voice still sounds li
 
 "I'm not cutting a hole in a submarine so you can put it on your wall."
 
-"Then I'll come back for it," says Pasha. He holds his hand out, and Ben takes it. It's very thin and cold. "Thank you, boss."
+"Then I'll come back for it," says Pasha. He picks at the edge of the blanket. "The cook came to see me. He says Maya bet him a bottle I'd still have some of the chocolate."
+
+"She rang down to ask."
+
+"I'd eaten it the night before. If she'd asked me, I'd have said I had a piece left." He clears his throat, which takes a while. "I'm going to send him the bottle. Somebody should."
+
+He holds his hand out, and Ben takes it. It's very thin and cold. "Thank you, boss."
 
 "Dilya brought you out."
 
