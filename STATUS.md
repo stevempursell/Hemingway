@@ -38,11 +38,11 @@
 
 ## Waiting on the author
 1. Ch. 2–10: his read. The invented cast and layout in `editorial/arc-plan-ch02-10.md` are proposed, not canon. These include Dilya, Pasha, Bortnik, Gleb, Galina, the Kitchen, the Bell, the north-gallery sluice gates and the Bathtub.
-2. **O11** (Anna's ending) card is open. Also unconfirmed: the arc plan's reading of "lethal to extract" (every cut provokes a reflex that kills). Proposed project instructions await his OK.
+2. **Reader-test revision plan** (`editorial/revision-plan-reader-test-2026-12-24.md`): cards open on the fix list, the healing memory (Ch. 16) and Timur (Ch. 18). O11 is closed (RT1). Also unconfirmed: the arc plan's reading of "lethal to extract" (every cut provokes a reflex that kills). Proposed project instructions await his OK.
 3. Standing open items: C2, C3, O3, O4 (`editorial/open-decisions.md`).
 
 ## 2026-12-20
 Readability and consistency pass on Ch. 2–20 done (`editorial/readability-consistency-pass-2026-12-20.md`, 32 in-place commits). Book total 79,190 words. Reader and EPUB rebuilt.
 
 ## Next planned action
-Wait for the author's read of the full first draft (Ch. 2–20). Whole-book pass done 2026-12-19 (`editorial/whole-book-pass-2026-12-19.md`; total 77,119 words; L1 keeps the length). Record O11 when answered. Then, on his word, the end-of-draft revision (R) chapter by chapter.
+Wait for the author's read of the full first draft (Ch. 2–20). Whole-book pass done 2026-12-19 (`editorial/whole-book-pass-2026-12-19.md`; total 77,119 words; L1 keeps the length). Then, on his word, the end-of-draft revision (R) chapter by chapter.

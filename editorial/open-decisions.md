@@ -48,7 +48,7 @@ Full wording and defaults are in `chapters/prologue/outline.md` §8.
 | O8 | How Anna talks to Ben in the sub (tether, through-water phone, other); Ch. 13 has "comms interference" | CLOSED 2026-12-18: tether (canon-decisions O8) |
 | O9 | Who goes into the north gallery with Zamir (Ch. 12), and where Maya dies (C5a) | CLOSED 2026-12-18: village men; Maya dies in Ch. 13 |
 | O10 | Book 1's concrete danger to the valley, river and people | CLOSED 2026-12-18: blowout flood |
-| O11 | Anna's ending: what she chooses in Ch. 19 | OPEN (card 2026-12-18) |
+| O11 | Anna's ending: what she chooses in Ch. 19 | CLOSED 2026-12-24: Antonov's road, as drafted; the notebook hides her pages (canon-decisions RT1) |
 
 ## Style (2026-10-19)
 
