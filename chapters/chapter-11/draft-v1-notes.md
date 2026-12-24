@@ -48,3 +48,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Continuity: the Ostrander is the same ship as the hull, crane and tarp in Ch. 2 and 5
+- **RT2** Trim the cart move to the squeeze past the props

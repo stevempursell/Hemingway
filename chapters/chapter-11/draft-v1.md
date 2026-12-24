@@ -24,7 +24,7 @@ Galina opens the binder. "Section nine," she says. "Movement of heavy equipment 
 
 "I know you will."
 
-Adit 3 slopes into the hill at a gentle grade, and for the first fifty meters it's still Deka's tunnel, with the rubber matting and the cables clipped along the ceiling, though the lamps are dead now and they go by head torch. The cart rolls easily. Rustam and another man walk in front with a rope around a post to brake it, and the others walk behind, and Ben walks beside the bubble with his hand on the hull as if it were a horse that might shy.
+Adit 3 slopes into the hill at a gentle grade, and for the first fifty meters it's still Deka's tunnel, with the rubber matting and the cables clipped along the ceiling, though the lamps are dead now and they go by head torch. Rustam and another man walk in front to brake the cart, and Ben walks beside the bubble with his hand on the hull as if it were a horse that might shy.
 
 He finds he's talking the way he talked on ships. Short and clear, with nothing wasted. *Easy. Hold. Left a little. Good. Walk on.* He hasn't used that voice since he left the Navy, and it comes out of him whole, as if it had been waiting in a locker, and the men respond to it the way men always do.
 
@@ -34,7 +34,7 @@ On the afternoon of the pulse a section of roof came down here, and since then D
 
 "Stop there," Ben says.
 
-He takes the tape measure out of his pocket, the one he's been carrying since he was nineteen, with the case cracked and taped and his old ship's name scratched into the back, and measures the gap between the props and the rock at waist height, and at the height of the bubble, and at the height of the thruster arms. Then he measures it all again, because Dilya is watching him.
+He takes the tape measure out of his pocket, the one he's been carrying since he was nineteen, and measures the gap between the props and the rock. Then he measures it again, because Dilya is watching him.
 
 "Well?" she says.
 
@@ -44,11 +44,7 @@ He takes the tape measure out of his pocket, the one he's been carrying since he
 
 He holds up his finger and thumb with almost nothing between them. Rustam laughs, and the laugh goes down the tunnel and comes back.
 
-"We can take a prop out," says the other man in front.
-
-"You can't," says Dilya, before Ben can. "Those are holding up the roof. That's what they're for."
-
-They don't take a prop out. Ben gets down on his knees on the wet stone at the front of the cart, where he can see the thruster arm on the left side and the rock going past it, and Dilya does the same on the right, and they bring it through by hand, a few centimeters at a time, calling to each other across the top of the hull. *Your side. Hold. Mine's clear. Walk on.* Halfway through, the left thruster arm touches the rock and there's a long scrape of paint, a sound like a fingernail drawn slowly down a blackboard, and everyone stops breathing. Ben puts his hand on the place. There's a gray smear on the white and a dent in the rock.
+Ben gets down on his knees on the wet stone at the left side of the cart, and Dilya does the same on the right, and they bring it through by hand, a few centimeters at a time, calling to each other across the top of the hull. *Your side. Hold. Mine's clear. Walk on.* Halfway through, the left thruster arm touches the rock and there's a long scrape of paint, a sound like a fingernail drawn slowly down a blackboard, and everyone stops breathing. Ben puts his hand on the place. There's a gray smear on the white and a dent in the rock.
 
 "Cosmetic," he says.
 
@@ -56,7 +52,7 @@ They don't take a prop out. Ben gets down on his knees on the wet stone at the f
 
 "Nobody's sending an invoice tonight, Rustam. Walk on."
 
-They come out the far side of the fall with a finger's width to spare and the cart's back tires splashing in the channel, and Ben stands up, and his knees hurt, and the sweat is cold under his fleece. He looks back at the row of yellow props shining in the torchlight and thinks about doing this the other way, coming out, with something broken, or with nobody inside the bubble at all, and puts the tape measure back in his pocket.
+They come out the far side of the fall with the cart's back tires splashing in the channel, and Ben stands up, and the sweat is cold under his fleece. He looks back at the row of yellow props shining in the torchlight and thinks about doing this the other way, coming out, with something broken, or with nobody inside the bubble at all, and puts the tape measure back in his pocket.
 
 "Walk on," he says.
 
