@@ -172,11 +172,11 @@ There's a sound in the receiver that takes him a moment to recognize, because it
 
 After midnight the Kitchen settles into the shape of a watch. Ben has stood a great many of them and he recognizes it: the long stretches when nothing happens and everybody is listening for the thing that might, and the small jobs people find for their hands. Rustam and the others have gone back up the adit to wait at the fall, where there's a phone and room to sit. Dilya has the manual open on her knees and isn't reading it. Ben reads the tape.
 
-Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the wood, and writes the time. It's a stupid instrument and the best one they have. Zamir looked at two days of these pencil marks and saw a mountain that couldn't drain, and Ben finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
+Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the wood, and writes the time. Ben finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
 
 At twelve thirty the mark is where it was at twelve fifteen. At twelve forty-five it's the same.
 
-At one o'clock Anna rings down. "The second gate's open," she says. "He had to take the wheel off and use a bar. One of the men has hurt his hand. Not badly." He hears the paper again. "He says the next one is further in, in the rock. He's going to rest the men for an hour and then do it."
+At one o'clock Anna rings down. "The second gate's open," she says. He hears the paper again. "He's going to rest the men for an hour and then do the next one."
 
 "Tell him the tape hasn't moved for forty-five minutes."
 
@@ -192,7 +192,7 @@ He calls Pasha at a quarter past and Pasha doesn't answer for a long time, and t
 
 A little after one the HANGAR phone rings, and it's Maya, not about the hum, which is normal, but to ask whether Pasha is awake and whether he has eaten the last of the chocolate, because she has a bet with the cook that he hasn't. Ben tells her he has. "Then I owe the cook a bottle," Maya says, and he can hear that she's smiling, and the line goes back to its hiss.
 
-At one forty-five the mark is a few millimeters lower. Ben looks at it for a long time. A few millimeters is nothing. A few millimeters is the width of the pencil line. He writes it down and doesn't say anything to Dilya, and she sees his face and doesn't ask.
+At one forty-five the mark is a few millimeters lower. Ben looks at it for a long time. It's the width of the pencil line. He writes it down and doesn't say anything to Dilya, and she sees his face and doesn't ask.
 
 At two ten the HANGAR phone rings on its nail, and Dilya snatches it up, and it's Maya, and she says one word, and Dilya says it after her into the Kitchen: "Climbing."
 
@@ -220,7 +220,7 @@ She comes and kneels beside him and looks. She doesn't say anything for a while.
 
 "It's going somewhere," she says.
 
-At two forty the KITCHEN phone rings. "Third gate," Anna says. Her voice is still flat, and a little faster than it was. "Zamir says when it opened the water came through so hard it knocked one of the men down. He says it's going out of the gallery like the river in spring." A pause. "What's the tape doing?"
+At two forty the KITCHEN phone rings. "Third gate," Anna says. Her voice is still flat, and a little faster than it was. "Zamir says it's open." A pause. "What's the tape doing?"
 
 "It's going down," Ben says. "Anna, it's going down."
 
@@ -228,7 +228,7 @@ She doesn't answer at once. He can hear, faintly, at her end, someone else sayin
 
 "Maya says the breathing's slower," she says. "Longer between. Do you see it?"
 
-He does. He hasn't let himself count it, but now he does, crouched at the edge with the watch on his wrist under the torch. The surface rises and holds and falls, and he times it, and it's slower than it was at midnight, and the rise is smaller. It's still the color of tea, and still moving. But the thing he has been watching for two days, the tide that came in and never went back out, has turned round.
+He does. He crouches at the edge with his watch under the torch and times it, and it's slower than it was at midnight, and the rise is smaller. The thing he has been watching for two days, the tide that came in and never went back out, has turned round.
 
 "Fourth gate's the last," Anna says. "He thinks an hour."
 
