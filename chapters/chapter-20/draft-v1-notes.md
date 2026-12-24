@@ -41,3 +41,6 @@
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Readability: "He reads them in Eva's office" changed to "He reads it" (the antecedent is "The contract"; the two copies are introduced after).
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Continuity: Ben's sister in Norfolk becomes the brother in Duluth from Ch. 5
