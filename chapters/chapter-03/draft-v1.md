@@ -76,7 +76,7 @@ That's the trouble with Ben, Zamir thinks. He means all of it.
 
 The hydrologist hasn't looked up from her writing. "The spacing," she says. "Eleven minutes. Does it drift through the year, or only vary around eleven?"
 
-Zamir looks at her properly for the first time this morning. "It varies around it. In spring the strings are longer, and closer together. The spacing inside them hardly changes."
+Zamir looks at her properly for the first time this morning. "It varies around it. In spring the strings are longer, and closer together. The spacing inside them hardly changes. A few seconds either way."
 
 "Does it follow the river level? Day to day?"
 
