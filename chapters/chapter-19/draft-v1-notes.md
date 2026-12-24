@@ -51,3 +51,4 @@
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Zamir's line about Antonov now shows how he heard of him
+- **RT2** Continuity: the notebook goes beside her bed everywhere, as in Ch. 1, not in the bottom of a bag
