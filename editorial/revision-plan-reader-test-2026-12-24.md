@@ -36,7 +36,7 @@ These four need your decision. The recommended version of each is described here
 | Healing clues | The scar, the health survey, Pasha drinking the water and Leena's cells are all there. No character connects any two of them. | Ch. 16: after Leena's "it's nothing," Anna remembers the health page she walked past. She draws no conclusion. |
 | Timur | After the Prologue he appears only in Ch. 3, as "the boy." The book never says where he is now. | Ch. 18: while packing for Deka, Zamir holds back the pages Timur gave him in April, because they were never part of the contract. One clause says Timur is in Ufa and hasn't been told. |
 
-One smaller promise needs no separate decision. Readers asked how a rig arrives when Ben holds a veto. His clause covers entering the flooded system and removing material. It says nothing about drilling dry rock. One line in Ch. 20 could let Ben notice that. This is a new implication, so strike it if it conflicts with your Book 2.
+One smaller promise needs no separate decision. One reader asked how a rig arrives when Ben holds a veto. His clause covers entering the flooded system and removing material. It says nothing about drilling dry rock. One line in Ch. 20 could let Ben notice that. This is a new implication, so strike it if it conflicts with your Book 2.
 
 ### Leave alone
 
