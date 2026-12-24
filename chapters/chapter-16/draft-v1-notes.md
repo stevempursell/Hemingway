@@ -51,3 +51,4 @@
 
 ## In-place edits — reader test, round three (2026-12-24)
 - **R3-1** Leena asks for Anna's first-week water, not water "from before", so it no longer points back to the Prologue bottles
+- **R3-2** Anna fears she couldn't leave the notebook shut, instead of thinking she would open it (Ch. 19: she has it and doesn't)
