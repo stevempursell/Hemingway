@@ -66,3 +66,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Readability: Maya's choir lines and Anna's shelf set-up shared one paragraph (two characters' business run together after the D1 insertion). Split after "She settles the headphones again." Wording unchanged.
 - **RC2** Consistency: "Zamir left at dawn for the side valley" changed to "Zamir has gone back up the side valley" (Ch. 9: he tried the wheel alone at first light, then drove down to lay out the plan).
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Trim the wave explanation to what is new: the working, the timing and the risk
