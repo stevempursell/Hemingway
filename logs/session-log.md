@@ -122,3 +122,6 @@
 
 ## 2026-12-24 (evening) — Round-three reader fixes
 - Two approved line edits in Ch. 16 (RT8). Reader and EPUB (2026-12-24) rebuilt.
+
+## 2026-12-28 — Ch. 11 tape on rock
+- Author's note: the builder's tape is screwed to rock (Ch. 8, 10) but Ch. 11 marked "the wood". Changed to "the rock" in both places it occurred (AN1). Reader and EPUB (2026-12-28) rebuilt.

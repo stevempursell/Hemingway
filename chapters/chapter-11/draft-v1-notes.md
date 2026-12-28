@@ -53,3 +53,6 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits — reader test, round two (2026-12-24)
 - **R2-1** Pulse interval: the pool's breathing slows, not the hum
+
+## In-place edits — author note (2026-12-28)
+- **AN1** Continuity: the builder's tape is screwed to the rock (Ch. 8, Ch. 10), so the pencil marks go on "the rock", not "the wood". Same slip in two places: the ladder of marks at the pool's edge, and Ben marking the level during the watch. Word count unchanged.
