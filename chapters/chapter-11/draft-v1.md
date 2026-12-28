@@ -58,7 +58,7 @@ They come out the far side of the fall with the cart's back tires splashing in t
 
 ***
 
-Someone has hung a second string of battery lamps from the old roof bolts in the Kitchen, and in their light the Soviet stove and the table and the bent cradles look like a ship's galley after the crew has been taken off. The pool is still the color of tea, and still breathing. The builder's tape screwed upright at its edge has a new pencil mark beside it every fifteen minutes going back two days, a ladder of little lines and times climbing the wood, and the top rung is the highest yet.
+Someone has hung a second string of battery lamps from the old roof bolts in the Kitchen, and in their light the Soviet stove and the table and the bent cradles look like a ship's galley after the crew has been taken off. The pool is still the color of tea, and still breathing. The builder's tape screwed upright at its edge has a new pencil mark beside it every fifteen minutes going back two days, a ladder of little lines and times climbing the rock, and the top rung is the highest yet.
 
 They roll the Bathtub to the water's edge on the cart and let it sit there, nose to the pool, as if it were thinking about it.
 
@@ -172,7 +172,7 @@ There's a sound in the receiver that takes him a moment to recognize, because it
 
 After midnight the Kitchen settles into the shape of a watch. Ben has stood a great many of them and he recognizes it: the long stretches when nothing happens and everybody is listening for the thing that might, and the small jobs people find for their hands. Rustam and the others have gone back up the adit to wait at the fall, where there's a phone and room to sit. Dilya has the manual open on her knees and isn't reading it. Ben reads the tape.
 
-Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the wood, and writes the time. Ben finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
+Every fifteen minutes he takes the pencil from behind his ear and kneels at the pool and puts his eye level with the water and waits for the breathing to bring it to the top of its rise, and marks the rock, and writes the time. Ben finds that he trusts the stupid tape more than he has trusted anything with a screen on it for a week.
 
 At twelve thirty the mark is where it was at twelve fifteen. At twelve forty-five it's the same.
 
