@@ -130,3 +130,7 @@
 - Thirty AI reader profiles read the 2026-12-28 text; report linked in canon-decisions. Author's card: "Top three fixes".
 - Applied in place: new short scene in Ch. 20 (CR1), speaker size and Anna's guess in Ch. 10 and 11 (CR2), 90 cuts of comparisons and stock gestures across Ch. 2–20 (CR3). Prologue and Ch. 1 untouched. Reader and EPUB (2027-01-01) rebuilt.
 - Not applied: the report's other recommendations and its continuity list, including the speaker box (bolted to the sub in Ch. 11, left on the ledge in Ch. 14).
+
+## 2027-01-01 (later) — Second reading of the revised draft
+- Author: "Send to the same readers to see if they feel the score has improved or dropped." Mean 3.95 to 4.08; Ch. 20 engagement 7.70 to 8.40; all 30 preferred the new passages side by side. Report: https://claude.ai/artifact/LKoZQq8NZWdTntnTJFNaAu
+- Applied in place, for his review in PR #5 (relayed go-ahead from the project chat, not his own words): Pasha's voice comparison restored and "coffee can" wording (Ch. 11), first reading taken from the step (Ch. 16), the boy matches Ch. 1 (Ch. 19). Reader and EPUB (2027-01-01) rebuilt. 79,011 words.

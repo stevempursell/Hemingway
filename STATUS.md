@@ -50,7 +50,7 @@ Reader-test revision plan applied: 16 in-place fixes in Ch. 7, 9, 10, 11, 15, 16
 Round-two reader fixes applied the same day (RT5–RT7): Ch. 3, 4, 11, 16, 19, 20. Two more line edits in Ch. 16 after round three (RT8). Book total now 79,058 words. The Ch. 20 veto line was declined for now ("Not now").
 
 ## 2027-01-01
-Top three fixes from the thirty cold reads applied in place (CR1–CR3): new scene in Ch. 20, the speaker in Ch. 10–11, comparisons and gestures pruned in Ch. 2–20. Book total 78,994 words. Waiting: his read of the Ch. 20 scene.
+Top three fixes from the thirty cold reads applied in place (CR1–CR3): new scene in Ch. 20, the speaker in Ch. 10–11, comparisons and gestures pruned in Ch. 2–20. Second reading by the same 30 profiles (2027-01-01): mean 3.95 to 4.08; one cut restored and three slips fixed in Ch. 11, 16, 19 (SR notes). Book total 79,011 words. Waiting: his read of the Ch. 20 scene.
 
 ## Next planned action
 Wait for the author's read of the full first draft (Ch. 2–20). Whole-book pass done 2026-12-19 (`editorial/whole-book-pass-2026-12-19.md`; total 77,119 words; L1 keeps the length). Then, on his word, the end-of-draft revision (R) chapter by chapter.
