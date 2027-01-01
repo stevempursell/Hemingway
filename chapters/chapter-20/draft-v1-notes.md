@@ -49,3 +49,6 @@
 ## In-place edits — reader test, round two (2026-12-24)
 - **R2-1** Follow-on from Ch. 19: the black notebook is fatter than it should be when Sokolov finds it
 - **R2-2** Pulse interval: Ben excuses the drift with Zamir's strips, which wandered a few seconds and came back
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR1** Author card ("Top three fixes"): new short scene before the rig arrives. Ben finds the 1957 flood line painted through Nurgali from Zamir's stories, and Ilgiz has timed the milking. Ben keeps quiet about it. New incidental facts are in the continuity ledger.

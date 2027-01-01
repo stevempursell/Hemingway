@@ -98,6 +98,36 @@ In the third week of October the first rig comes over the bridge.
 
 The bridge at Nurgali has been rebuilt for it. For two weeks there were cranes in the river and a barge moored under the arches, and men in hard hats who weren't from the district, and a temporary crossing of steel plates laid over the gravel downstream that the villagers used, at their own risk, according to a sign. Now there are two new piers of pale concrete where the old cracked one stood, and the deck is wider, and there's a gatehouse at the near end with a barrier and a man in gray. Ben has driven over it a dozen times. It doesn't move under the wheels at all.
 
+On the afternoon of the day it's due, he goes down to Nurgali with the tape measure in his pocket, because the trailer has to make the turn by the post office and he'd rather find out now than tonight. It goes. There's the width of his hand to spare.
+
+He's winding in the tape when he sees the paint. It's a single stroke, blue, about as long as a finger, on the post office wall beside the door, level with the windowsill. There's another on the gatepost of the next house, and another on the corner of the shed after that. He follows them along the street toward the mosque. The ground dips and rises and the marks don't. They're at his knee and then at his belt and then at his knee again, and when he crouches and sights back along them they're as level as a waterline on a hull.
+
+At the sixth gate a big young man is down on one knee with a tin and a brush. Behind him the cellar hatch stands open, and two women are handing sacks of potatoes up a ladder into the loft. An old man sits on the bench by the wall with his hands folded on an ash stick and watches Ben come.
+
+"Who told you where it goes?" Ben says, in his bad Russian.
+
+"Nobody," says the young man. "It's in a story."
+
+Ben looks back up the street. A man stood up in the hangar in August and told them about those windowsills, and Ben knows whose story it is. There are pages in the blue folder about what he's supposed to do when he comes across something like this. He read them twice.
+
+"Do you know how long it takes to milk two cows?" the young man says.
+
+"No."
+
+"I didn't either. I thought it was only the way they talked. Then I timed my aunt, with the pail, as far as the kitchen door." He wipes his thumb on his trousers and takes out his phone and holds it up, with the stopwatch on it.
+
+"Ilgiz," says the old man.
+
+Eleven minutes, it says, and four seconds. Ben looks at it. He could ask to see the story. He puts the tape measure back in his pocket.
+
+"That's fence paint," he says. "It'll be gone by spring. I'll send you down some of ours. It's made for hulls."
+
+The old man considers him for some time.
+
+"Blue," he says.
+
+***
+
 He's in the gauge house when the call comes, at a little after ten at night.
 
 It isn't the gauge house anymore, not really. The sign on the door says so: CONTROL — DEEP OPS, in white letters on blue. They've kept the walls, because the walls were sound and Ben wanted them, and the slot in the floor where the river comes up under the building, and the window, which has been replaced with a new pane that has no crack in it. Everything else is new. There are screens along the wall where Dilya's map was pinned, three of them, showing the feeds from the hydrophone array he spent September designing and the first half of October putting in: hydrophones in the river and the Kitchen and one in the Bell, which a team from Bergen wired in on a dive he authorized in triplicate, and supervised from the edge of the pool with his hand on the line. There's a desk where Anna's shelf was. There are three telephones on it, modern ones, black, that work. The green Soviet sets went back into their cage in the basement in a box with a label.
