@@ -59,3 +59,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR1** Author card ("Top three fixes"): the speaker's size now matches Ch. 10.
+- **CR-P** Author card ("Top three fixes"): 8 comparison or stock-gesture cuts; no change of event or fact.

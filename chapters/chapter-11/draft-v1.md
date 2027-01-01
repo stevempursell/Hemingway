@@ -26,7 +26,7 @@ Galina opens the binder. "Section nine," she says. "Movement of heavy equipment 
 
 Adit 3 slopes into the hill at a gentle grade, and for the first fifty meters it's still Deka's tunnel, with the rubber matting and the cables clipped along the ceiling, though the lamps are dead now and they go by head torch. Rustam and another man walk in front to brake the cart, and Ben walks beside the bubble with his hand on the hull as if it were a horse that might shy.
 
-He finds he's talking the way he talked on ships. Short and clear, with nothing wasted. *Easy. Hold. Left a little. Good. Walk on.* He hasn't used that voice since he left the Navy, and it comes out of him whole, as if it had been waiting in a locker, and the men respond to it the way men always do.
+He finds he's talking the way he talked on ships. Short and clear, with nothing wasted. *Easy. Hold. Left a little. Good. Walk on.* He hasn't used that voice since he left the Navy, and it comes out of him whole, as if it had been waiting in a locker, and the men respond to it.
 
 Past the last of the matting the tunnel turns old: bare rock, Soviet steel arches every two meters, a drainage channel running down the left side with water in it that wasn't there a week ago. Then they come to the fall.
 
@@ -44,7 +44,7 @@ He takes the tape measure out of his pocket, the one he's been carrying since he
 
 He holds up his finger and thumb with almost nothing between them. Rustam laughs, and the laugh goes down the tunnel and comes back.
 
-Ben gets down on his knees on the wet stone at the left side of the cart, and Dilya does the same on the right, and they bring it through by hand, a few centimeters at a time, calling to each other across the top of the hull. *Your side. Hold. Mine's clear. Walk on.* Halfway through, the left thruster arm touches the rock and there's a long scrape of paint, a sound like a fingernail drawn slowly down a blackboard, and everyone stops breathing. Ben puts his hand on the place. There's a gray smear on the white and a dent in the rock.
+Ben gets down on his knees on the wet stone at the left side of the cart, and Dilya does the same on the right, and they bring it through by hand, a few centimeters at a time, calling to each other across the top of the hull. *Your side. Hold. Mine's clear. Walk on.* Halfway through, the left thruster arm touches the rock and there's a long scrape of paint, and everyone stops breathing. Ben puts his hand on the place. There's a gray smear on the white and a dent in the rock.
 
 "Cosmetic," he says.
 
@@ -60,7 +60,7 @@ They come out the far side of the fall with the cart's back tires splashing in t
 
 Someone has hung a second string of battery lamps from the old roof bolts in the Kitchen, and in their light the Soviet stove and the table and the bent cradles look like a ship's galley after the crew has been taken off. The pool is still the color of tea, and still breathing. The builder's tape screwed upright at its edge has a new pencil mark beside it every fifteen minutes going back two days, a ladder of little lines and times climbing the rock, and the top rung is the highest yet.
 
-They roll the Bathtub to the water's edge on the cart and let it sit there, nose to the pool, as if it were thinking about it.
+They roll the Bathtub to the water's edge on the cart and let it sit there, nose to the pool.
 
 Dilya has the tether drum on the floor beside the stove: a steel spool the size of a cartwheel, wound with a thin black cable no thicker than a bootlace, more of it than Ben would have believed they had. She bolts the drum's frame to the stove leg with two clamps and a length of chain, and then she sits cross-legged on the stone with the end of the cable in her lap and the open case of the KITCHEN telephone beside her, and strips and twists and tapes, with her tongue between her teeth, until the bare wires from the drum and the bare wires from the gauge house are married. Rustam has already carried the HANGAR line down the adit on its reel and hung its handset on a nail beside the stove, so the Kitchen still has a telephone of its own.
 
@@ -114,7 +114,7 @@ She doesn't say it as a question. Ben has thought about it. He's thought about v
 
 He climbs in to try the fit.
 
-The hatch is on top, behind the bubble, a round lid with a wheel in the middle of it like the hatch on a submarine in a film. Ben lowers himself in feet first. There's a seat, and a control stick, and a panel of switches in front of his knees, and then there's the bubble, which comes round in front of him and over his head and down to his feet, so that sitting in it is like sitting inside a raindrop. His shoulders touch the hull on both sides. When he breathes out he can feel it with his elbows.
+The hatch is on top, behind the bubble, a round lid with a wheel in the middle of it. Ben lowers himself in feet first. There's a seat, and a control stick, and a panel of switches in front of his knees, and then there's the bubble, which comes round in front of him and over his head and down to his feet, so that sitting in it is like sitting inside a raindrop. His shoulders touch the hull on both sides. When he breathes out he can feel it with his elbows.
 
 "Close it," he says.
 
@@ -154,7 +154,7 @@ He gets up and goes to the table, where the green telephone sits on its plank, a
 
 "Pasha. It's me."
 
-"Ben." The voice is slower than it was this morning and has gone soft at the edges, like a recording played on a machine whose batteries are running down. "I'm lying down. The book says lie down. Less breathing." A pause. "I'm very good at it. I'm the best in the Bell."
+"Ben." The voice is slower than it was this morning and has gone soft at the edges. "I'm lying down. The book says lie down. Less breathing." A pause. "I'm very good at it. I'm the best in the Bell."
 
 "You're the only one in the Bell."
 
@@ -196,7 +196,7 @@ At one forty-five the mark is a few millimeters lower. Ben looks at it for a lon
 
 At two ten the HANGAR phone rings on its nail, and Dilya snatches it up, and it's Maya, and she says one word, and Dilya says it after her into the Kitchen: "Climbing."
 
-They've done this before. Ben goes back from the water to the far wall. Dilya puts the manual down flat on the stone and puts her hands on it. Nobody says anything. In the pool the surface has gone very smooth, the way it does, as though somebody had laid a sheet of glass over it, and then, from nowhere and from everywhere, the shove comes.
+They've done this before. Ben goes back from the water to the far wall. Dilya puts the manual down flat on the stone and puts her hands on it. Nobody says anything. In the pool the surface has gone very smooth, the way it does, and then, from nowhere and from everywhere, the shove comes.
 
 He feels it in his breastbone first, a single deep press like a hand laid on his chest and leaned on, and then in his teeth, and in the soles of his boots. The lamps swing on their bolts. Grit patters off the roof and onto the table. The pool jumps, the whole sheet of it at once, and comes up over the lip of the stone in a brown fan that runs across the floor nearly to his feet and stops, and pulls back, hissing.
 
@@ -210,7 +210,7 @@ Dilya is already up and shining her torch on the hull. It sits on its cart where
 
 "I know."
 
-Then they wait, because afterward is the part that matters. After every pulse for two days the pool has done the same thing: it has heaved and slopped and run back and settled, and when it has settled the mark on the tape has been higher. Ben kneels at the edge and holds his torch flat to the water and watches it come down. It comes down to where it was before the pulse and keeps on coming, very slowly, for a long minute, the brown water sliding back off the stone like a sheet being drawn off a bed, until it's below the last pencil line. And then below the one before.
+Then they wait, because afterward is the part that matters. After every pulse for two days the pool has done the same thing: it has heaved and slopped and run back and settled, and when it has settled the mark on the tape has been higher. Ben kneels at the edge and holds his torch flat to the water and watches it come down. It comes down to where it was before the pulse and keeps on coming, very slowly, for a long minute, the brown water sliding back off the stone, until it's below the last pencil line. And then below the one before.
 
 He marks it. His hand is shaking and the mark comes out crooked.
 
@@ -238,7 +238,7 @@ He crouches at the edge with his watch under the torch and times it, and it's sl
 
 "I know," she says. "I didn't think you would."
 
-They get into the drysuits by lamplight, helping each other with the zips the way divers do, each of them standing still with arms out while the other one tugs and checks. Ben has his twin cylinders, and Dilya a single, with a pony bottle clipped to her chest. The jacks go in a mesh bag, two little red bottle jacks from the hangar workshop and the short crowbar Rustam carries in his belt and wouldn't give up until Ben promised it back. The second scrubber canister for Pasha goes in Dilya's bag, wrapped in a bin liner and taped.
+They get into the drysuits by lamplight, helping each other with the zips, each of them standing still with arms out while the other one tugs and checks. Ben has his twin cylinders, and Dilya a single, with a pony bottle clipped to her chest. The jacks go in a mesh bag, two little red bottle jacks from the hangar workshop and the short crowbar Rustam carries in his belt and wouldn't give up until Ben promised it back. The second scrubber canister for Pasha goes in Dilya's bag, wrapped in a bin liner and taped.
 
 Rustam comes back down from the fall to hold the line, ducking under the lamps, and sits where Dilya sat the morning Ben first tried the slab, with his boots braced in the crack in the floor and the guideline through his big hands. Dilya ties the far end to the stove leg again, and Ben checks her knot and she checks his, and then she looks at him.
 
