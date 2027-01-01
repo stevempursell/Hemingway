@@ -58,3 +58,6 @@
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 6 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — second reading (2027-01-01)
+- **SR1** Continuity: the boy's memory matches Ch. 1 (he asks if she is the water lady; he doesn't laugh).
