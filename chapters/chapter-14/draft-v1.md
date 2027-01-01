@@ -32,11 +32,11 @@ The lights come up when he finds the switch, the two forward lamps only, at a th
 
 He's on his back against a slope of pale silt, the sub's nose tilted up, and the bubble full of drifting cloud where he's stirred the floor. Through it, a long way off and huge, there's a wall the color of old piano keys, going up out of the light. He's been turned clean round and thrown, he guesses, thirty meters. The tether runs away from the stern of the sub across the silt and up into the murk, slack, in a long lazy loop, and he has no way of knowing whether it goes all the way back to the Kitchen or ends a hundred meters away in a frayed knot.
 
-He tries the one thruster. It works: it's on the starboard side, low, and it shoves the sub round in a slow circle, and he has to fight it with the trim to make it do anything else, and he does. It takes him five minutes to get the Bathtub the right way up and off the silt. He's soaked in sweat inside his fleece. The cloud settles round him slowly in the lights, like grit settling in a bilge after the pumps stop.
+He tries the one thruster. It works: it's on the starboard side, low, and it shoves the sub round in a slow circle, and he has to fight it with the trim to make it do anything else, and he does. It takes him five minutes to get the Bathtub the right way up and off the silt. He's soaked in sweat inside his fleece. The cloud settles round him slowly in the lights.
 
 ***
 
-He comes back to the structure slowly, on one thruster, crabbing, the way you'd bring a damaged boat alongside a pier.
+He comes back to the structure slowly, on one thruster, crabbing.
 
 Up close, in his own lights, it doesn't look like anything he has words for, and he has spent six days trying to find some. On the hangar screens it looked like a building, or a reef, or a stack of plates. Out here it's simply there, too big to see all of, rising out of the edge of his lamps and going on above them into a dark that the lamps don't touch. The surface is smooth and layered, pale, the layers lying over one another in long gentle folds like the pages of a book left out in the rain and dried. Here and there are the seams, where the folds meet and part and the color goes a shade paler still, a faint milky glow that isn't light and isn't quite not. He has looked at them for hours on the screens. He'd half expected them to be less strange in person. They're worse.
 
@@ -96,7 +96,7 @@ The can sings, and this he can hear: a low, coarse, buzzing groan, right in fron
 
 And then the shove comes.
 
-It comes the way it always comes, from nowhere and everywhere, and he braces for it with both hands flat on the panel, and it arrives, and it's only a shudder, a big, slow, shuddering lurch, like a ship's hull taking a heavy sea on the quarter, that goes through the Bathtub and through him and on, out into the chamber and away up the passages toward the Kitchen. The lamps flicker and stay on. The panel flickers and stays on. The silt on the floor below lifts in a single sheet, an inch, and lies down.
+It comes the way it always comes, from nowhere and everywhere, and he braces for it with both hands flat on the panel, and it arrives, and it's only a shudder, a big, slow lurch that goes through the Bathtub and through him and on, out into the chamber and away up the passages toward the Kitchen. The lamps flicker and stay on. The panel flickers and stays on. The silt on the floor below lifts in a single sheet, an inch, and lies down.
 
 The can stops singing, and the hum stops climbing.
 
@@ -104,9 +104,9 @@ He sits with his hands flat on the panel and waits for the rest of it. There isn
 
 He doesn't move for a long time.
 
-The hum is still there. He can feel it through the seat, the long slow thrum coming and going, coming and going. It hasn't stopped, though he had half thought it would, if this worked, the way a man thinks the noise will stop when he kills the engine. It's the same hum it always was, as far as he can tell, the one Maya played them through her laptop speaker in the first week, before any of this, the one that sounded like a finger run round the rim of a glass. He waits eleven minutes, by the clock, and it comes round again, and doesn't climb. He waits another eleven. It comes round, and goes, and doesn't climb.
+The hum is still there. He can feel it through the seat, the long slow thrum coming and going, coming and going. It hasn't stopped, though he had half thought it would, if this worked. It's the same hum it always was, as far as he can tell, the one Maya played them through her laptop speaker in the first week, before any of this, the one that sounded like a finger run round the rim of a glass. He waits eleven minutes, by the clock, and it comes round again, and doesn't climb. He waits another eleven. It comes round, and goes, and doesn't climb.
 
-He doesn't know why, but he has a guess, an engineer's guess, which is a governor hunting: a loop that overshoots, and gets its own overshoot back off the walls, and overshoots again, round and round, until something damps it. For the first time in three days something has. It's a guess, and he knows it. He sits in the dark with the hum going through him like a slow tide and thinks that he'll let Anna shoot it down, if she wants to, and that he'd like very much to hear her do it.
+He doesn't know why, but he has a guess, an engineer's guess, which is a governor hunting: a loop that overshoots, and gets its own overshoot back off the walls, and overshoots again, round and round, until something damps it. For the first time in three days something has. It's a guess, and he knows it. He sits in the dark with the hum going through him and thinks that he'll let Anna shoot it down, if she wants to, and that he'd like very much to hear her do it.
 
 "Gauge house, Bathtub," he says, out of habit. Nothing. "It worked, Anna. I think. Tell Dilya her can sang."
 
@@ -120,8 +120,8 @@ There are two people on the shelf.
 
 One of them is lying down, wrapped in a foil blanket that catches his lamp and throws it back in a crumpled silver blaze. The other is sitting up beside him with her hood down and her back against the rock, and she has a torch in her lap, and as the Bathtub comes up out of the dark into the Bell she lifts the torch and points it at him, straight into the bubble, so that for a moment he's blind.
 
-Then she lowers it, and it's Dilya. She looks at him for a long moment through the water and the acrylic, her face wet and gray and absolutely without expression. Then she lifts one hand, and makes a fist, and holds up her thumb.
+Then she lowers it, and it's Dilya. She looks at him through the water and the acrylic, her face wet and gray and absolutely without expression. Then she lifts one hand, and makes a fist, and holds up her thumb.
 
-Beside her, Pasha sits up in his foil blanket like a man in a baked potato, and looks at the sub, and points at its side, at the little blue wave, and Ben can see him laughing.
+Beside her, Pasha sits up in his foil blanket and looks at the sub, and points at its side, at the little blue wave, and Ben can see him laughing.
 
 Ben puts both hands over his face.
