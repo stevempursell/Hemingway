@@ -20,7 +20,7 @@ The other half of the unit belongs to Leena Vahter, who arrived on the same trai
 
 "There's no such thing as river water," Anna says. "There's only water that's been somewhere."
 
-She hears herself say it and is a little embarrassed. It's a line she used on undergraduates for years. But Leena nods slowly, considering it, as if it were a good point made at a conference.
+She hears herself say it and is a little embarrassed. It's a line she used on undergraduates for years. But Leena nods slowly, considering it.
 
 "In Estonia we have two kinds of water," Leena says. "The sea, and the bog."
 
@@ -134,7 +134,7 @@ The bright ticks of the sonar are still there. The dull green band at the bottom
 
 "No," Maya says to the screen, under her breath. "No, no. Come on."
 
-Anna can see that it's fainter, now that the generators aren't lying on top of it, but it hasn't gone. And with the camp's noise taken away, the shape of it is clearer: what looked like a band is a slow series of swellings, the green thickening and warming and thinning in a rhythm. There's a long rise, then a few shorter swells close together, like the after-ripples of a stone thrown into a pond, then a quiet stretch. Then the long rise again.
+Anna can see that it's fainter, now that the generators aren't lying on top of it, but it hasn't gone. And with the camp's noise taken away, the shape of it is clearer: what looked like a band is a slow series of swellings, the green thickening and warming and thinning in a rhythm. There's a long rise, then a few shorter swells close together, then a quiet stretch. Then the long rise again.
 
 Maya does something on her keyboard, and the laptop speaker starts to play. What comes out is a sound Anna has never heard, a low, wavering tone like a finger run round the rim of a glass, rising and falling.
 
@@ -152,13 +152,13 @@ They watch it play through together: the long rise, the short swells, the quiet.
 
 Maya measures it on the screen. Anna watches her do it twice, and then a third time, and watches the expression on her face change as she does.
 
-"Eleven minutes," Maya says. "Eleven minutes and three seconds. Ten fifty-eight. Eleven." She takes her headphones off and puts them down on the table very carefully, as if they might go off. "Khasanov," she says, and then doesn't say anything else for a while.
+"Eleven minutes," Maya says. "Eleven minutes and three seconds. Ten fifty-eight. Eleven." She takes her headphones off and puts them down on the table very carefully. "Khasanov," she says, and then doesn't say anything else for a while.
 
 "Which way is it coming from?" Ben asks quietly. He has come over too, and Dilya behind him.
 
 Maya pulls up two more recordings side by side, one from Babushka's hydrophone and one from the relay in the Bell, and compares them. It takes her a minute. "It's louder at Babushka," she says. "A lot louder. Babushka's closer to it. It's ahead of her." She looks up at the big screen, where the green tunnel goes on growing from left to right, southeast, down. "It's somewhere down there."
 
-The cable on the ceiling starts humming again as the camp comes back. On Maya's screen the dull green band thickens and spreads, and the slow pattern inside it sinks out of sight under the noise of engines and pumps, as if it had never been there.
+The cable on the ceiling starts humming again as the camp comes back. On Maya's screen the dull green band thickens and spreads, and the slow pattern inside it sinks out of sight under the noise of engines and pumps.
 
 Ben stands looking at the screen for a little while longer, his hand on the back of Maya's chair. Then he straightens up.
 
@@ -170,7 +170,7 @@ It isn't dramatic. The line of her track on the big screen simply stops growing,
 
 Ben puts the sandwich down. "Babushka," he says, in the voice of a man speaking to a dog that has gone into a hedge.
 
-Dilya already has the camera up. It shows rock, very close, brown and fluted, and a wash of silt drifting across the light. The passage here is a pinch a few minutes past the Bell, low and wide like a letterbox, and Babushka came through it on the way in with her belly almost on the floor. On the way back she has come in a little high, and the ceiling has a lip on it, and her own thrusters, pushing her forward and up, have jammed her under it like a cork.
+Dilya already has the camera up. It shows rock, very close, brown and fluted, and a wash of silt drifting across the light. The passage here is a pinch a few minutes past the Bell, low and wide like a letterbox, and Babushka came through it on the way in with her belly almost on the floor. On the way back she has come in a little high, and the ceiling has a lip on it, and her own thrusters, pushing her forward and up, have jammed her under it.
 
 "Stop," Ben says. "All stop."
 
@@ -184,7 +184,7 @@ The readouts drop to nothing. On the camera the silt goes on drifting, slowly, a
 
 "Now back," Ben says. "Slow. Slower than that."
 
-She backs out from under the lip like a crab out of a crack, an inch at a time, dragging her belly through the silt, and the camera goes brown and stays brown for most of a minute, and then clears, and she's out in the open passage with her lights on the far wall and the pinch in front of her looking exactly as harmless as it did at noon. Dilya lets out a breath she seems to have been holding since the Bell. Ben picks up his sandwich again.
+She backs out from under the lip an inch at a time, dragging her belly through the silt, and the camera goes brown and stays brown for most of a minute, and then clears, and she's out in the open passage with her lights on the far wall and the pinch in front of her looking exactly as harmless as it did at noon. Dilya lets out a breath she seems to have been holding since the Bell. Ben picks up his sandwich again.
 
 "Low and slow through the letterbox," he says. "Write it on the wall."
 
