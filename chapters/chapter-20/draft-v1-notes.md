@@ -41,3 +41,15 @@
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Readability: "He reads them in Eva's office" changed to "He reads it" (the antecedent is "The contract"; the two copies are introduced after).
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Continuity: Ben's sister in Norfolk becomes the brother in Duluth from Ch. 5
+- **RT2** RT1: at the helicopter Sokolov finds the black notebook in Anna's bag and lets it through; hearing summary trimmed
+
+## In-place edits — reader test, round two (2026-12-24)
+- **R2-1** Follow-on from Ch. 19: the black notebook is fatter than it should be when Sokolov finds it
+- **R2-2** Pulse interval: Ben excuses the drift with Zamir's strips, which wandered a few seconds and came back
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR1** Author card ("Top three fixes"): new short scene before the rig arrives. Ben finds the 1957 flood line painted through Nurgali from Zamir's stories, and Ilgiz has timed the milking. Ben keeps quiet about it. New incidental facts are in the continuity ledger.
+- **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.

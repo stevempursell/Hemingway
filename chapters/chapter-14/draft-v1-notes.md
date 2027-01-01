@@ -43,3 +43,6 @@
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Readability: cut the repeated "in the Kitchen ... after the little pulse" from Dilya's line (the previous sentence already places it).
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 7 comparison or stock-gesture cuts; no change of event or fact.

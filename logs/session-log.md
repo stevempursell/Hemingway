@@ -111,3 +111,26 @@
 
 ## 2026-12-20 — Readability and consistency pass
 - Author: "Do a pass for readability and consistency." Ch. 2–20 in place (32 commits), Prologue and Ch. 1 untouched. Report: `editorial/readability-consistency-pass-2026-12-20.md`. Ledger timeline row for Ch. 11–15 corrected. Reader and EPUB (2026-12-20) rebuilt. 79,190 words.
+
+## 2026-12-24 — Reader-test revision plan
+- Plan `editorial/revision-plan-reader-test-2026-12-24.md` drafted from the four-reader test, each complaint checked against the text. Author answered four cards (RT1–RT4): the notebook hides Anna's pages; healing clues left to the reader; Timur unmentioned after Ch. 3; fix list approved.
+- 16 in-place fixes in Ch. 7, 9, 10, 11, 15, 16, 17, 19, 20 (one commit each), plus a delta review of the changed passages. Prologue and Ch. 1 untouched. 78,921 words. Reader and EPUB (2026-12-24) rebuilt.
+- Waiting: his read of the changes; the optional veto line in Ch. 20 (not added).
+
+## 2026-12-24 (later) — Round-two reader fixes
+- Author's card: "Truck, pages and pulse interval" (RT5–RT7). Small in-place fixes in Ch. 3, 4, 11, 16, 19, 20. Prologue and Ch. 1 have no mention of the interval, so nothing there needed changing. Ruler scene and veto line left alone. Reader and EPUB (2026-12-24) rebuilt.
+
+## 2026-12-24 (evening) — Round-three reader fixes
+- Two approved line edits in Ch. 16 (RT8). Reader and EPUB (2026-12-24) rebuilt.
+
+## 2026-12-28 — Ch. 11 tape on rock
+- Author's note: the builder's tape is screwed to rock (Ch. 8, 10) but Ch. 11 marked "the wood". Changed to "the rock" in both places it occurred (AN1). Reader and EPUB (2026-12-28) rebuilt.
+
+## 2027-01-01 — Thirty cold reads and the top three fixes
+- Thirty AI reader profiles read the 2026-12-28 text; report linked in canon-decisions. Author's card: "Top three fixes".
+- Applied in place: new short scene in Ch. 20 (CR1), speaker size and Anna's guess in Ch. 10 and 11 (CR2), 90 cuts of comparisons and stock gestures across Ch. 2–20 (CR3). Prologue and Ch. 1 untouched. Reader and EPUB (2027-01-01) rebuilt.
+- Not applied: the report's other recommendations and its continuity list, including the speaker box (bolted to the sub in Ch. 11, left on the ledge in Ch. 14).
+
+## 2027-01-01 (later) — Second reading of the revised draft
+- Author: "Send to the same readers to see if they feel the score has improved or dropped." Mean 3.95 to 4.08; Ch. 20 engagement 7.70 to 8.40; all 30 preferred the new passages side by side. Report: https://claude.ai/artifact/LKoZQq8NZWdTntnTJFNaAu
+- Applied in place, for his review in PR #5 (relayed go-ahead from the project chat, not his own words): Pasha's voice comparison restored and "coffee can" wording (Ch. 11), first reading taken from the step (Ch. 16), the boy matches Ch. 1 (Ch. 19). Reader and EPUB (2027-01-01) rebuilt. 79,011 words.

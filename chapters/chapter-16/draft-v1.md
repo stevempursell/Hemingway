@@ -4,7 +4,7 @@ The Ministry divers find her on the second day.
 
 Anna isn't there when it happens. She's in the gauge house with her loggers, because the river is still doing things she needs to write down, and Leena comes to the door at a little after two in the afternoon with her hat in her hands and says, "They've found her," and nothing else, and waits.
 
-They walk up to the adit together. Everybody is there, or seems to be: the contractors in their orange overalls standing in a loose crowd by the cylinder racks, the cook with his apron on, Galina with her binder held against her chest like a shield. Dilya is by the barrier with Pasha, who is in a wheelchair from the clinic in Beloretsk that he refuses to admit he needs, with a blanket over his knees and his face turned toward the tunnel. Ben and Zamir stand a little apart from everyone.
+They walk up to the adit together. Everybody is there, or seems to be: the contractors in their orange overalls standing in a loose crowd by the cylinder racks, the cook with his apron on, Galina with her binder. Dilya is by the barrier with Pasha, who is in a wheelchair from the clinic in Beloretsk that he refuses to admit he needs, with a blanket over his knees and his face turned toward the tunnel. Ben and Zamir stand a little apart from everyone.
 
 It takes a long time. The rescue team are careful people, very quiet, in black drysuits with the Ministry's crest on the shoulder, and they come up out of the tunnel slowly, four of them, with the stretcher between them in a gray bag. Anna has seen a body before. Her grandfather, in the front room in Pinsk, with the mirrors covered. This isn't like that; this is a shape, and the shape is too small.
 
@@ -32,7 +32,7 @@ Anna thinks about it. There's a thing people do at a time like this, she knows, 
 
 "It's what I can do," Anna says.
 
-Leena looks at her for a long moment, and then nods, as if that were an answer she'd expected, and puts her hat back on.
+Leena looks at her, and then nods, and puts her hat back on.
 
 "Come and eat something first," she says. "And then go and do it."
 
@@ -48,37 +48,39 @@ Dilya finds the frame. She has already found it, Anna can tell; she goes straigh
 
 Anna leans in.
 
-It's the same piece of wall. She doesn't need anybody to tell her that. The folds of the surface run the same way in both pictures, the same long lazy curves, like the grain in a plank, and the seam goes up the middle of both at the same angle, and at the foot of it, on the right, the same ledge with the same yellow shape lying on it, Kefir, holding his piece. On the left, at the foot of the seam, the notch. On the right, where the notch should be, a patch of the wall a shade paler than the rest. It's raised a little. The light from the Bathtub's lamps lies on it differently, catching a faint edge all the way round. It's the shape of the notch, exactly. If she half closes her eyes she can see the notch inside it, like the outline of a picture that has been taken down from a wall.
+It's the same piece of wall. She doesn't need anybody to tell her that. The folds of the surface run the same way in both pictures, the same long lazy curves, and the seam goes up the middle of both at the same angle, and at the foot of it, on the right, the same ledge with the same yellow shape lying on it, Kefir, holding his piece. On the left, at the foot of the seam, the notch. On the right, where the notch should be, a patch of the wall a shade paler than the rest. It's raised a little. It's the shape of the notch, exactly. If she half closes her eyes she can see the notch inside it, like the outline of a picture that has been taken down from a wall.
 
-"It's the same place," she says.
+"It's the same place," Dilya says. "I lined them up on the ledge."
 
-"I know. I lined them up on the ledge." Dilya taps the screen. "Here, the corner of Kefir's shell, and here, this crack in the floor. They're the same in both. It's the same place to a few centimeters."
-
-"Can you hold them still?"
-
-Dilya freezes both frames. Anna gets a plastic ruler out of her bag, the one she uses on maps, and puts it against the glass.
+She freezes both frames. Anna gets a plastic ruler out of her bag, the one she uses on maps, and puts it against the glass.
 
 She knows how big Kefir is, to the millimeter. She measures Kefir on the left, and the notch, and does the sum on the back of her hand with a pen. A hand's width across, a little more, and two fingers deep, the way Ben said. Then she measures Kefir on the right, and the pale patch, and does the sum again. The patch is the same width as the notch, to within the slop in her ruler. She can't measure its depth, because it hasn't got any. It's flush with the wall. A little proud of it, even.
 
-She does it again, carefully, because she has made mistakes before when she wanted a number to be true, and this time she doesn't want it to be true at all, and it comes out the same.
-
-"Three days," Dilya says.
-
-"Three days."
-
-They sit and look at it.
+She does it again, because this time she doesn't want the number to be true at all, and it comes out the same.
 
 "Ben says nothing does that," Dilya says after a while. "He's said it six times. He says it like he's offended."
 
-"He's right. Nothing does." Anna puts the ruler down. "Coral, a centimeter a year if it's lucky. Cave formations, a centimeter in a hundred years, less. Rust is faster than either and rust isn't rock." She looks at the pale patch. "This is a hand's width of solid wall in seventy hours, at four degrees, in water with nothing in it."
+"He's right. Nothing does." Anna puts the ruler down. "This is a hand's width of solid wall in seventy hours, at four degrees, in water with nothing in it."
 
 "So what is it?"
 
-Anna shakes her head. It's the question she has been asking since the first day, in one form or another, since she stood on the weir with her old meter and the reading came out wrong, and every answer she has had since has only been a better description of not knowing. It grows and it hums, and it answers when you cut it, and the answer kills people. That's a description. It isn't what it is.
+Anna shakes her head. It's the question she has been asking since the first day, in one form or another, since she stood on the wooden step below the weir with her old meter and the reading came out wrong, and every answer she has had since has only been a better description of not knowing. It grows and it hums, and it answers when you cut it, and the answer kills people. That's a description. It isn't what it is.
 
 "I don't know," she says. "I know what it does."
 
-That evening she gets her river log out and lays it next to Gleb's strips and the gauge records and her own pencilled tables, and makes herself go through it from the start.
+Galina comes by the gauge house at six with her binder. There's a truck going down to Nurgali, she says, and it can bring back anything people have left in the houses. She looks at Anna's jumper, which is Leena's, and which Anna has been wearing since the pulse.
+
+Anna thinks of the spare room, and the nightstand, and the black notebook on it. With it here in the room tonight she isn't sure she could leave it shut, and she's afraid she'd find that the old man had got to all this before her, and that it has been lying beside her bed for six years.
+
+"I've got what I need," she says.
+
+"It's going down anyway."
+
+"I know. Thank you."
+
+Galina waits a moment longer, and then draws a neat line beside her name.
+
+When she has gone Anna gets her river log out and lays it next to Gleb's strips and the gauge records and her own pencilled tables, and makes herself go through it from the start.
 
 She hasn't wanted to. She has been taking the readings every day, at the weir and at the four downstream sites in the gray zone, because that's the job and because Antonov taught her that a record with a hole in it is worse than no record at all. But she hasn't looked at what they say together. Now she does. Before the cut, on her first day and every day after, the Shulgan at the weir was the cleanest moving water she has ever measured, cleaner than rain, cleaner than snowmelt, with less of the mountain in it than it had any right to have. Since the day of the cut, it isn't. It isn't dirty, not by any standard a ministry would care about. It's ordinary. It has the limestone in it now, and the iron, and the hundred small things a river picks up on its way through a mountain, a little more each day. Since the gates opened there's the gallery water in it too, thirty years of standing water from under the north valley, and she can't separate the one from the other. The gray cells on Eva's map, the ones that were downstream, are creeping up toward the weir. She can see it in her own handwriting, day by day, a line going the wrong way.
 
@@ -94,15 +96,15 @@ Leena is quiet for a while, turning her mug in her hands.
 
 "What is it?"
 
-"The night the power went. My incubators went down, all of them, for nine hours. Most of what I had died, I told you." She doesn't look at Anna. "I'd been keeping some cultures in your river water. From before. Your first week, the bottles you gave me. Just to see. And I had controls, in ordinary medium, side by side." She shrugs. "Slightly more of the ones in the river water lived. Not a lot more. A few percent. It's well inside what I'd call noise, Anna. If a student brought it to me I'd tell her to do it again with ten times the samples and then I'd tell her it was nothing."
+"The night the power went. My incubators went down, all of them, for nine hours. Most of what I had died, I told you." She doesn't look at Anna. "I'd been keeping some cultures in your river water, from the bottles you gave me in your first week. Just to see. And I had controls, in ordinary medium, side by side." She shrugs. "Slightly more of the ones in the river water lived. Not a lot more. A few percent. It's well inside what I'd call noise, Anna. If a student brought it to me I'd tell her to do it again with ten times the samples and then I'd tell her it was nothing."
 
 "But you're telling me."
 
-"I'm telling you because you're the only person here who'll know what I mean when I say it's nothing." Leena gets up. "Drink your tea. I'll do it again with ten times the samples. When I've got the water." She stops at the door. "From before. You haven't got any more from before, I suppose."
+"I'm telling you because you're the only person here who'll know what I mean when I say it's nothing." Leena gets up. "Drink your tea. I'll do it again with ten times the samples. When I've got the water." She stops at the door. "It would have to be the same water, from that first week. You didn't keep any back, I suppose."
 
 Anna thinks of the napkin from the first night, with its four readings in pencil, and the bin it went into.
 
-"No," she says. "Not from before."
+"No," she says. "You had all of it."
 
 ***
 

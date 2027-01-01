@@ -30,7 +30,7 @@ Anna sits very still on her stool.
 
 "No."
 
-"I'm sorry. It's the right place for it. It's where it would have gone in any case." Eva looks at her for a moment longer, and then she looks at the window with its taped crack, and at the shelf with the loggers on it, and the place where the clothes peg used to be pinned to the map. "Dr. Morozova. There's going to be a great deal of change on the site over the next few days. Some of it will be unpleasant. I want you to know that I've asked for you to be treated with every courtesy."
+"I'm sorry. It's the right place for it. It's where it would have gone in any case." Eva looks at her, and then at the window with its taped crack, and at the shelf with the loggers on it, and the place where the clothes peg used to be pinned to the map. "Dr. Morozova. There's going to be a great deal of change on the site over the next few days. Some of it will be unpleasant. I want you to know that I've asked for you to be treated with every courtesy."
 
 She goes before Anna can answer, and Anna sits and looks at the river going over the weir, and it's some time before she can make her hands do anything.
 
@@ -66,13 +66,13 @@ He looks at it, and doesn't take it straight away.
 
 "They haven't yet. They will." She holds it out. "When they do, I won't have it. I don't know where it is. I lost it on the night of the go. I put it down somewhere in the gauge house when the window broke."
 
-Zamir takes it. He holds it in both hands for a moment and then opens his canvas jacket and takes out something of his own, a thin blue exercise book with squared paper, the kind you buy at the post office, and shows it to her. It's full of writing in a script she can't read.
+Zamir takes it. He holds it in both hands, and then opens his canvas jacket and takes out something of his own, a thin blue exercise book with squared paper, the kind you buy at the post office, and shows it to her. It's full of writing in a script she can't read.
 
 "Stories," he says. "My grandmother's. Bashkir."
 
 "What's in them?"
 
-"Stories," he says again, and something moves at the corner of his mouth that is nearly a smile. "Everything I know is in them. It doesn't look like anything. It looks like what it is." He puts her notebook inside his jacket against his chest, with the blue book, and buttons the jacket over both. "Yours will be among stories. Nobody reads stories."
+"Stories," he says again, and something moves at the corner of his mouth that is nearly a smile. "Everything I know is in them. It doesn't look like anything. It looks like what it is." He puts her notebook inside his jacket, with the blue book, and buttons the jacket over both. "Yours will be among stories. Nobody reads stories."
 
 She looks at the river.
 
@@ -80,7 +80,7 @@ She looks at the river.
 
 Nobody has called her that in six years. She looks round.
 
-"He was right," Zamir says. "Your teacher. Whatever they said. I want you to know that somebody in this valley thinks so."
+"Your teacher," Zamir says. "The story of that lecture got as far as Ufa. People told it to me as a joke, more than once, and your name was in it." He shakes his head. "He was right. I want you to know that somebody in this valley thinks so."
 
 Then he walks back along the top of the weir in the dusk, slowly, with his hands in his jacket pockets, and she stands in the middle of the concrete with the river going over the lip at her feet and watches him go until she can't tell him from the dark.
 
@@ -108,7 +108,7 @@ He writes that down without looking up. "Thank you."
 
 At ten the staff who are billeted in the village are brought in. She sees it from the canteen window: a Deka minibus going down the track and coming back, and going down again, and the people getting off with their bags at the station building, where the old Soviet rooms on the upper floor have been cleaned out and fitted with camp beds. Wave two, all of them, everyone who has spent the last four weeks sleeping in somebody's spare room in Nurgali eating somebody's grandmother's fried bread. The village is out of bounds, Sokolov says, for the duration. It's a matter of safety and of confidentiality, and the families have been compensated.
 
-She thinks of the Yulaevs. Of the woman at the stove, and the small boy who spoke to her in Bashkir and laughed when she didn't understand. Her bag is still in their spare room, with her clothes in it and her mother's photograph on the windowsill. The minibus brings it back on its third trip, packed by someone else, and a Granit man carries it in and puts it down beside her bed and goes.
+She thinks of the Yulaevs. Of the woman at the stove, and the small boy who had wanted to know, in Bashkir, if she was the water lady. Her bag is still in their spare room, with her clothes in it and her mother's photograph on the windowsill. The minibus brings it back on its third trip, packed by someone else, and a Granit man carries it in and puts it down beside her bed and goes.
 
 At two they search her room.
 
@@ -164,7 +164,7 @@ Anna drinks the tea.
 
 "No," Anna says. "And I didn't ask."
 
-Leena looks at her for a long moment, and doesn't ask either, and then she gets up and takes the cloth off the bread and says, "Eat that. It's terrible. The cook's cried twice since yesterday," and goes.
+Leena doesn't ask either, and then she gets up and takes the cloth off the bread and says, "Eat that. It's terrible. The cook's cried twice since yesterday," and goes.
 
 Ben comes in the afternoon.
 
@@ -196,18 +196,20 @@ He doesn't answer for a long time. "Somebody's going to be in charge of what goe
 
 "I know," says Anna. "That's what Eva said to you. I can hear her saying it."
 
-He flinches, very slightly. Then he nods, as if she had told him the time, and says, "I'll come back tomorrow," and closes the door, and she hears him say something to the young man, and his steps going away down the corridor, quickly, like a man with somewhere he has to be.
+He flinches, very slightly. Then he nods, as if she had told him the time, and says, "I'll come back tomorrow," and closes the door, and she hears him say something to the young man, and his steps going away down the corridor, quickly.
 
-She sits on the bed for a long time after he's gone.
+She sits on the bed after he's gone.
 
 Then she gets her bag out from under it and takes out, from under her socks, where the woman in gray put it back, Antonov's notebook.
 
-She doesn't open it. She has never opened it, not properly, not in six years. She has carried it from Minsk to the Urals in the bottom of a bag, and told herself it was because it wasn't hers to read. She sits on the camp bed and holds it in her hands, the small black book with the cover gone soft, and thinks about the old man at the lectern in the lecture hall with the room laughing at him, and about how he went home afterward, and took out his notebook, and wrote. She knows he did, and has always known. He went on writing until he died, with nobody listening and nobody reading, in a flat in Minsk with his papers in boxes, and she had thought, when she thought about it at all, that it was a kind of madness, or vanity, or grief.
+She doesn't open it. She has never opened it, not properly, not in six years. She has carried it from Minsk to the Urals and put it down beside every bed she has slept in, and told herself it was because it wasn't hers to read. She sits on the camp bed and holds it in her hands, the small black book with the cover gone soft, and thinks about the old man at the lectern in the lecture hall with the room laughing at him, and about how he went home afterward, and took out his notebook, and wrote. She knows he did, and has always known. He went on writing until he died, with nobody listening and nobody reading, in a flat in Minsk with his papers in boxes, and she had thought, when she thought about it at all, that it was a kind of madness, or vanity, or grief.
 
 It wasn't any of those. She understands that now, sitting in a box with a rifle outside it. He wrote it down because it was true and somebody had to.
 
-She puts his notebook back in the bag.
+She doesn't put his notebook back in the bag. The woman in gray has been through it once already, and thanked her for it. Anna lays it on the blanket beside her.
 
-Then she takes the pile of Deka paper off the end of the bed, the notices and forms she never read, the canteen hours and the drive and the new phase, and turns the first one over to its blank side, and finds the pencil stub in the bottom of her coat pocket, and smooths the paper flat on the locker beside the cold tea.
+Then she takes the pile of Deka paper off the end of the bed, the notices and forms she never read, the canteen hours and the drive and the new phase, and folds the first one in half, and in half again, with the blank side in. She slips it inside the back cover of the black notebook, without looking at the page it lies against, and the cover closes over it.
+
+She takes it out again, and finds the pencil stub in the bottom of her coat pocket, and smooths the paper flat on the locker beside the cold tea.
 
 At the top she writes the date, and under it, *Day 1*. Then she sits for a moment with the pencil over the page, remembering, and begins, in small square letters, with the river.

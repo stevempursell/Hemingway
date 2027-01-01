@@ -34,3 +34,9 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **FMT2** Scene-break formatting: blank lines restored around `***` (lost again after the momentum edits). Wording unchanged.
+
+## In-place edits — reader test, round two (2026-12-24)
+- **R2-1** Pulse interval: Zamir gives the natural variation as a few seconds either way
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.

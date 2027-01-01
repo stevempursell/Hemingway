@@ -54,3 +54,6 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **RC2** Consistency: "Eva's men laid it this morning" changed to "Ben's crew laid it this morning" (Ch. 10: Ben's crew in a Deka pickup paid the wire out).
 - **RC3** Consistency: "the one Eva's people found in the boiler room" changed to "the one Dilya's crew found behind the boiler" (Ch. 10).
 - **RC4** Consistency: "He has spent two days looking at Ben's tape" changed to "a night and a day" (he took the sheets on the night of Day 13; this is dusk on Day 14).
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 12 comparison or stock-gesture cuts; no change of event or fact.

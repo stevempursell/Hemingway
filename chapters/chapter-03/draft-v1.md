@@ -14,7 +14,7 @@ He takes his glasses off and sits back on the folding stool.
 
 Below him, through the slot, the river goes by in the dark under the gauge house, fast and pale. In April, the morning after the boy called, the water had been the same color.
 
-He had driven into Ufa through the dawn and found the boy waiting outside the chemistry building, gray-faced, a cardboard box of notebooks and sample bottles clutched against his chest as if somebody might try to take it from him. He hadn't slept. He had written it all down, as he'd been told, and he gave Zamir the pages in the car and then sat looking out of the window while Zamir read them at the traffic lights. They drove the forestry road together and walked down to the broken fence. The flood had dropped by then. The channel was loud but lower, and the overhang with its rusted mesh was there, and the old tunnel with its stain, and the slab.
+He had driven into Ufa through the dawn and found the boy waiting outside the chemistry building, gray-faced, a cardboard box of notebooks and sample bottles clutched to him as if somebody might try to take it. He hadn't slept. He had written it all down, as he'd been told, and he gave Zamir the pages in the car and then sat looking out of the window while Zamir read them at the traffic lights. They drove the forestry road together and walked down to the broken fence. The flood had dropped by then. The channel was loud but lower, and the overhang with its rusted mesh was there, and the old tunnel with its stain, and the slab.
 
 The side flow came out from behind the slab into the current, and it was the color of everything else. It was gray, and it mixed, and there was no mist on it. Zamir had knelt on the ledge, his knees protesting, and put his bare hand into it, and it was cold the ordinary way, the way snowmelt is cold, and that was all. He had held it there a long time. Behind him the boy had said, unhappily, that it hadn't been like this, and Zamir had said that he believed him, which was true.
 
@@ -22,7 +22,7 @@ On one of the mesh bolts beside the gap, a short end of yellow cord was still kn
 
 He didn't tell Deka. When they came in the spring with their contracts and their maps, he signed what they put in front of him and took their money, because he's not a rich man and they were paying to be told about the ground, and the ground is what he knows. But nobody asked him about a chamber the size of a room behind a slab in a flood channel on the wrong side of the reserve. And if they had asked, he isn't sure what he'd have told them: that a student's numbers had come out wrong, that a bottle had tapped on a bench in the middle of the night, that the water was gray when he got there and somebody's cord had been cut. He doesn't know what that adds up to, only that it isn't nothing.
 
-He puts his glasses back on and rolls the strip of paper up carefully, from the four-o'clock end, and puts a rubber band around it. It goes in his jacket, inside, against his chest, with the others. At eight o'clock he has ten minutes in front of people who stopped listening to him in May, and he intends to use every one of them.
+He puts his glasses back on and rolls the strip of paper up carefully, from the four-o'clock end, and puts a rubber band around it. It goes inside his jacket, with the others. At eight o'clock he has ten minutes in front of people who stopped listening to him in May, and he intends to use every one of them.
 
 ***
 
@@ -76,7 +76,7 @@ That's the trouble with Ben, Zamir thinks. He means all of it.
 
 The hydrologist hasn't looked up from her writing. "The spacing," she says. "Eleven minutes. Does it drift through the year, or only vary around eleven?"
 
-Zamir looks at her properly for the first time this morning. "It varies around it. In spring the strings are longer, and closer together. The spacing inside them hardly changes."
+Zamir looks at her properly for the first time this morning. "It varies around it. In spring the strings are longer, and closer together. The spacing inside them hardly changes. A few seconds either way."
 
 "Does it follow the river level? Day to day?"
 

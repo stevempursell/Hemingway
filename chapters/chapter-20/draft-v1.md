@@ -4,7 +4,7 @@ The contract is long, and Ben reads all of it. He has kept them waiting eight da
 
 He reads it in Eva's office on Tuesday morning, at her desk, with Eva across from him and Brandt in his chair by the window with his briefcase on his knees, and nobody hurries him. Eva has brought coffee. Brandt has brought the contract, two copies, in blue folders with the Deka logo on the front, and a pen, which he has laid on the desk beside them, parallel to the edge, and not touched since.
 
-It's a good contract. He knew it would be. He has signed a few in his life and been on the wrong end of most of them, and he can tell the difference between one that's been written to trap you and one that's been written by people who want you to stay. This is the second kind. The money is near the front and he reads past it quickly, the way you'd walk past someone you know in the street when you don't want to stop. The confidentiality runs for pages, and he reads those slowly, twice, and understands that once he signs, he won't be able to tell his sister in Norfolk, Virginia, what he does for a living, and that this is normal, and that he has signed things like it before for the Navy, and that it feels different.
+It's a good contract. He knew it would be. He has signed a few in his life and been on the wrong end of most of them, and he can tell the difference between one that's been written to trap you and one that's been written by people who want you to stay. This is the second kind. The money is near the front and he reads past it quickly, the way you'd walk past someone you know in the street when you don't want to stop. The confidentiality runs for pages, and he reads those slowly, twice, and understands that once he signs, he won't be able to tell his brother in Duluth what he does for a living, and that this is normal, and that he has signed things like it before for the Navy, and that it feels different.
 
 Page twenty-two is the veto.
 
@@ -72,7 +72,7 @@ He doesn't say anything. He can't think of anything to say that isn't on the lis
 
 "I know," she says. "Ring me anyway."
 
-She goes past him to the door. Halfway there she stops by the Bathtub and looks at its side, at the little blue cartoon wave under the lacquer, and puts her hand on it for a moment, flat.
+She goes past him to the door. Halfway there she stops by the Bathtub and looks at its side, at the little blue cartoon wave under the lacquer, and puts her hand on it, flat.
 
 "I sent Pasha a photograph of it," she says. "He's put it on his wall at the hospital. The nurses think he's mad."
 
@@ -82,9 +82,11 @@ The helicopter starts up while he's still standing there.
 
 He goes to the door. It's the blue one with the white stripe, Brandt's, warming up on the white H beyond the cylinder racks, its rotors turning slowly and then faster, the grass beginning to lie down flat. There are two Granit men by the door of it in their gray, and Sokolov with his clipboard, and between them, with her coat buttoned and a bag over her shoulder, small, very upright, Anna Morozova.
 
-She's been debriefed; he knows that much. She sat for six hours last night in the canteen in front of the working group, Eva at the head of the table and three men from Ufa he's never met and a woman from the republic's ministry, and presented her four pages, and answered their questions. Eva told him it went well. Eva told him the group was very impressed with her and had thanked her formally for her contribution, and that Dr. Morozova had been offered every assistance with her return to Minsk, and that she had accepted it. He doesn't know what else she said. He's never going to know.
+She's been debriefed; he knows that much. She sat for six hours last night in the canteen in front of the working group, Eva at the head of the table and three men from Ufa he's never met and a woman from the republic's ministry, and presented her four pages, and answered their questions. Eva told him it went well, and that Dr. Morozova had been offered every assistance with her return to Minsk, and that she had accepted it. He doesn't know what else she said. He's never going to know.
 
 She's going home, he thinks, and that's the main thing. Nobody has hurt her, and she's going home.
+
+Sokolov holds out a hand for the bag, and she gives it to him, and he puts it on the step of the helicopter and goes through it himself while the Granit men watch the rotors. Near the bottom he stops, and takes out something small and black. A book, Ben thinks, a fat one for its size, though it's hard to tell from here. Sokolov stands with it in his hand for a while and doesn't open it. Then he puts it back where he found it, and closes the bag, and holds it out to her by the strap.
 
 At the door of the helicopter she stops, and turns, and looks back across the camp, the prefabs and the racks and the station building and the river going over the weir. For a moment he thinks she's looking at the hangar, and at him in its door. It's a long way and the light is behind her and he can't see her face.
 
@@ -95,6 +97,36 @@ Then she turns again and gets in, and Sokolov writes something on his clipboard,
 In the third week of October the first rig comes over the bridge.
 
 The bridge at Nurgali has been rebuilt for it. For two weeks there were cranes in the river and a barge moored under the arches, and men in hard hats who weren't from the district, and a temporary crossing of steel plates laid over the gravel downstream that the villagers used, at their own risk, according to a sign. Now there are two new piers of pale concrete where the old cracked one stood, and the deck is wider, and there's a gatehouse at the near end with a barrier and a man in gray. Ben has driven over it a dozen times. It doesn't move under the wheels at all.
+
+On the afternoon of the day it's due, he goes down to Nurgali with the tape measure in his pocket, because the trailer has to make the turn by the post office and he'd rather find out now than tonight. It goes. There's the width of his hand to spare.
+
+He's winding in the tape when he sees the paint. It's a single stroke, blue, about as long as a finger, on the post office wall beside the door, level with the windowsill. There's another on the gatepost of the next house, and another on the corner of the shed after that. He follows them along the street toward the mosque. The ground dips and rises and the marks don't. They're at his knee and then at his belt and then at his knee again, and when he crouches and sights back along them they're as level as a waterline on a hull.
+
+At the sixth gate a big young man is down on one knee with a tin and a brush. Behind him the cellar hatch stands open, and two women are handing sacks of potatoes up a ladder into the loft. An old man sits on the bench by the wall with his hands folded on an ash stick and watches Ben come.
+
+"Who told you where it goes?" Ben says, in his bad Russian.
+
+"Nobody," says the young man. "It's in a story."
+
+Ben looks back up the street. In August a man told a whole room of people about those windowsills, and Ben was in the room, and he knows whose story it is. There are pages in the blue folder about what he's supposed to do when he comes across something like this. He read them twice.
+
+"Do you know how long it takes to milk two cows?" the young man says.
+
+"No."
+
+"I didn't either. I thought it was only the way they talked. Then I timed my aunt, with the pail, as far as the kitchen door." He wipes his thumb on his trousers and takes out his phone and holds it up, with the stopwatch on it.
+
+"Ilgiz," says the old man.
+
+Eleven minutes, it says, and four seconds. Ben looks at it. He could ask to see the story. He puts the tape measure back in his pocket.
+
+"That's fence paint," he says. "It'll be gone by spring. I'll send you down some of ours. It's made for hulls."
+
+The old man considers him for some time.
+
+"Blue," he says.
+
+***
 
 He's in the gauge house when the call comes, at a little after ten at night.
 
@@ -108,7 +140,7 @@ The phone on the desk rings, and it's the gatehouse at the bridge, and the man t
 
 He doesn't go straight away. He sits for a moment longer in front of the screens.
 
-The middle screen shows the hum. He has had it set up that way on purpose, so that it's the first thing anyone sees: a long slow band of color scrolling from right to left, the way it scrolled on Maya's laptop in the first week, with the eleven-minute swell coming up through it at regular intervals like a slow tide coming in. The array hears it beautifully. Better than anything they had. He can see the shape of each rise, the long slow climb and fall, so clearly that some nights, when he's on late, he sits here and watches it the way he used to watch the sea from a bridge wing, not thinking about anything.
+The middle screen shows the hum. He has had it set up that way on purpose, so that it's the first thing anyone sees: a long slow band of color scrolling from right to left, the way it scrolled on Maya's laptop in the first week, with the eleven-minute swell coming up through it at regular intervals. The array hears it beautifully. Better than anything they had. He can see the shape of each rise, the long slow climb and fall, so clearly that some nights, when he's on late, he sits here and watches it the way he used to watch the sea from a bridge wing, not thinking about anything.
 
 The box is still on the ledge. He's seen it. A Bergen diver took a camera down on a pole on the first array dive, as far as the edge of the chamber and no further, and in the footage, small and gray at the foot of the wall, there's the coffee can on its hose clips, and behind it, faint, a green light, blinking. Kefir is gone from the ledge. Kefir's flake went to Frankfurt in a sealed case, recovered on a dive he authorized, in writing, on page twenty-two. Nobody cut anything to get it. There was no climb when the flake came off the ledge, and no pulse. It's in the log.
 
@@ -116,7 +148,7 @@ He looks at the swell on the screen.
 
 There's a number in the corner of the display, small, that the software puts there without being asked: the interval between the last two peaks, in minutes and seconds. It says *10:48*.
 
-He knows that number. It's been creeping for twelve days. He noticed it on the fourth, sitting here late, and went back through the logs, and found it had started on the first night the array was live, or near enough: ten fifty-nine, then lower, a second or so a day, never more, never back. It's nothing. He has checked the clocks. He has checked the array against itself. It's twelve seconds in eleven minutes, under two percent, the kind of drift you'd see in any natural rhythm in a system this big, with the water higher than it was in August and the gates open and the season turning. Nothing has climbed, and nothing has answered. He has not mentioned it to anyone, because there's nothing to mention, and because the people he'd have mentioned it to are in Minsk, and Ufa, and wherever Zamir is.
+He knows that number. It's been creeping for twelve days. He noticed it on the fourth, sitting here late, and went back through the logs, and found it had started on the first night the array was live, or near enough: ten fifty-nine, then lower, a second or so a day, never more, never back. It's nothing. He has checked the clocks. He has checked the array against itself. Zamir's strips used to wander too, a few seconds one way and a few seconds back. It's twelve seconds in eleven minutes, under two percent, the kind of drift you'd see in any natural rhythm in a system this big, with the water higher than it was in August and the gates open and the season turning. Nothing has climbed, and nothing has answered. He has not mentioned it to anyone, because there's nothing to mention, and because the people he'd have mentioned it to are in Minsk, and Ufa, and wherever Zamir is.
 
 He opens the log on the desk, the paper one, because he still keeps a paper one, and writes the date and the time and *Hum interval 10:48. Drift continuing, ~1 s/day. No climb.* He looks at it. Then, underneath, he writes *Within tolerance*, and underlines it, and closes the log.
 

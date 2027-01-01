@@ -65,3 +65,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **R7** Cut the justification for how Zamir knows the time.
 - **R8** Dogs (geography) and a simile.
 - **E1** Construction date: "fifty years ago" changed to "long ago" (era consistency).
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 3 comparison or stock-gesture cuts; no change of event or fact.

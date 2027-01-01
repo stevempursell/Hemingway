@@ -82,7 +82,7 @@ There's only the one pair of headphones on the line, and after a moment's wordle
 
 At first there's only hiss, and Anna's heart sinks. Then Dilya turns a knob on the box, and the hiss drops away, and through it, small and close and astonishingly clear, comes the Bell.
 
-She has never been there. She knows it from the green map on Ben's screens: a round bubble with a dot in it labeled PASHA. Now she can hear it. Water dripping somewhere into water, a slow, irregular plink, like a tap left running in an empty house. The pool slapping lazily against rock as it rises and falls. Under that, close, is the hum, deep and full and slow, much nearer than the faint thread at the river, rising and holding and falling away. And once, very faintly, in the middle of it all, a man coughing.
+She has never been there. She knows it from the green map on Ben's screens: a round bubble with a dot in it labeled PASHA. Now she can hear it. Water dripping somewhere into water, a slow, irregular plink. The pool slapping lazily against rock as it rises and falls. Under that, close, is the hum, deep and full and slow, much nearer than the faint thread at the river, rising and holding and falling away. And once, very faintly, in the middle of it all, a man coughing.
 
 Maya's hand finds Anna's wrist and grips it.
 
@@ -110,7 +110,7 @@ Nobody says anything until the water has stopped moving.
 
 "I heard it."
 
-Dilya is already reaching for the wires. Her hands are not quite steady. She takes the line off her logger and puts it back on the Kitchen phone, and screws it down, and cranks the handle, hard, three times, and holds out the receiver, and for a long moment there's nothing in it at all.
+Dilya is already reaching for the wires. Her hands are not quite steady. She takes the line off her logger and puts it back on the Kitchen phone, and screws it down, and cranks the handle, hard, three times, and holds out the receiver, and at first there's nothing in it at all.
 
 Then, small and hoarse and very close: "Did you get it?"
 
@@ -130,15 +130,13 @@ Anna has the shelf, and she has cleared Zamir's dead instrument off it, carefull
 
 She has been working since noon.
 
-It isn't hard, the idea of it. The pulse, as it comes out of the Bell, is a shape: a push, and then a smaller push, and then a smaller one again, each a copy of the last, as a bell rings after it's been struck. To cancel it you make the same shape upside down. Where it pushes, you pull. Where it pulls, you push. If the two meet at the same moment, in the same water, they flatten each other out.
-
-The difficulty is the doing. She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to work out how it would have looked a little further on, in the chamber, where it starts, and that's a guess, but it's a guess she can make better than anyone else here, because she knows how water carries things. She has to turn it upside down. She has to work out how loud the answer must be, and how long it has to last, and most of all when it has to start, because a cancellation that arrives a fraction late only adds a second pulse to the first.
+It isn't hard, the idea of it. The difficulty is the doing. She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to work out how it would have looked a little further on, in the chamber, where it starts, which is a guess, though a better one than anybody else here could make. She has to turn it upside down. She has to work out how loud the answer must be, and how long it has to last, and most of all when it has to start, because a cancellation that arrives a fraction late only adds a second pulse to the first.
 
 That last part frightens her, and she has been honest about it. The only warning they get is the hum rising, and it rises for a few minutes every time before the pulse comes. If the emitter is listening for that rise and starts its answer at the right point in it, it may work. If it starts at the wrong point, it'll make things worse.
 
 At four Leena comes in with a tray.
 
-She has brought soup in two enamel mugs, and bread, and a little dish of salt, and a sprig of her basil laid on top of the bread like a decoration on a cake. She puts it on the shelf beside Anna's papers, and gives a mug to Maya on her stool, and stands with her hands in the pockets of her lab coat looking at Anna's page.
+She has brought soup in two enamel mugs, and bread, and a little dish of salt, and a sprig of her basil laid on top of the bread. She puts it on the shelf beside Anna's papers, and gives a mug to Maya on her stool, and stands with her hands in the pockets of her lab coat looking at Anna's page.
 
 "I won't ask," she says. "I won't understand it."
 
@@ -156,9 +154,17 @@ Anna laughs, and it hurts her throat. "Thank you. I would."
 
 By early evening the light outside the gauge-house door has gone gold and long, and Anna has a column of numbers. It's the pulse turned upside down, as well as she can make it, written out in her own small square figures on two sheets of paper, with the timing worked out beside it in a second column, and a note at the bottom in capitals for Dilya: *START HERE. NOT BEFORE.* She has checked it more times than is useful.
 
-Dilya comes up from the hangar to collect it. She has been building the emitter all afternoon around what was in one of Maya's unopened black cases: a heavy underwater loudspeaker in a frame of steel tube, which Maya uses to test her hydrophones by playing known sounds at them. It's wired now to a bank of batteries and a box of Dilya's own that will listen for the hum and play Anna's numbers back into the water when the hum says to. She reads both sheets right through, standing in the doorway, and then folds them very carefully and puts them inside her overalls.
+Dilya comes up from the hangar to collect it. She has been building the emitter all afternoon around what was in one of Maya's unopened black cases: an underwater loudspeaker, which Maya uses to test her hydrophones by playing known sounds at them. It's wired now to a bank of batteries and a box of Dilya's own that will listen for the hum and play Anna's numbers back into the water when the hum says to. She reads both sheets right through, standing in the doorway, and then folds them very carefully and puts them inside her overalls.
 
-"Will it work?" she says.
+"It's the size of a coffee can," she says. "The speaker. I thought somebody should tell you."
+
+"It doesn't have to be as strong as the pulse. I don't think it does." Anna rubs her eyes. "The hum climbs for minutes first. I think it's pushing itself, every push on the back of the last one, like a child on a swing. You can't stop a swing by being stronger than it. But if you lean on it a little, at the right moment, it stops going higher."
+
+"And if it isn't a swing?"
+
+"Then we've put a coffee can in front of a train."
+
+Dilya thinks about it. "Will it work?"
 
 "I don't know," Anna says. "Nobody's ever done it. If it's in the right place, and it starts at the right time, I think it'll take most of it away. Near itself, at least. I can't tell you how near."
 

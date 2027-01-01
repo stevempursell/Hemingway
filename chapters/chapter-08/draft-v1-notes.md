@@ -57,3 +57,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Readability: "Tolstoy's stands where it stood, dripping, with the tag still on his nose" (cradle "it", machine "his") changed to "Tolstoy sits on his cradle where he sat, dripping, with the tag still on his nose."
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.

@@ -192,7 +192,7 @@ Ben looks at the sheets for a long time.
 
 Zamir doesn't answer straight away. He gathers the sheets together, squaring their edges on the bench, as a man puts away a hand of cards.
 
-"I need to think," he says. "Tonight. I need these, and your machines' maps, all of them, everything they drew before they were lost. And I need to look at some things of my own." He holds the sheets against his chest. "Will you give me these?"
+"I need to think," he says. "Tonight. I need these, and your machines' maps, all of them, everything they drew before they were lost. And I need to look at some things of my own." He holds on to the sheets. "Will you give me these?"
 
 It's the only record they've got.
 
@@ -206,4 +206,4 @@ Ben nods. There's nothing in the Deka binder about what to do next.
 
 "Take them," he says. "I'll get Dilya to dig out the maps. Take whatever you need."
 
-Zamir inclines his head, and puts the sheets inside his jacket against his chest, as Ben has seen him do before with other paper, and goes out into the dark. Ben stands for a while longer at the bench with his cold tea. Then he goes to wake Dilya.
+Zamir inclines his head, and puts the sheets inside his jacket, as Ben has seen him do before with other paper, and goes out into the dark. Ben stands for a while longer at the bench with his cold tea. Then he goes to wake Dilya.

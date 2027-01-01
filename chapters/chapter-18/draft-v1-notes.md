@@ -38,3 +38,6 @@
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Readability: "his father's titles on it, in the order of the shelf in Ufa" changed to "his father's titles on it, every one" (no shelf in Ufa exists on the page; the volumes are in Nurgali).
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 1 comparison or stock-gesture cut; no change of event or fact.

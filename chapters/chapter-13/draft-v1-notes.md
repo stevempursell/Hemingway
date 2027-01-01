@@ -49,3 +49,6 @@
 - **RV16** Review fix left from the first pass: corrective/echo run at the river sound.
 - **D1** Developmental step 6 (Ch. 11 review open item): the Bathtub's launch into the pool shown in one clause, in Maya's call.
 - **D2** Headcount: Dilya is already through the slab, so no fixed number on the ropes.
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 11 comparison or stock-gesture cuts; no change of event or fact.

@@ -62,7 +62,7 @@ Below the portal the hillside drops in a series of shallow steps to the stream. 
 
 He goes up to the steel door and puts his hand flat on it. It's cold and wet with dew, and rough with rust under his palm. He puts his ear against it.
 
-At first there's only his own blood. Then, behind the steel, faint and far off and unmistakable, he hears water: the sound water makes when it's standing in a closed space and being moved, a slow, heavy slap and gurgle, like a bath when someone shifts their weight in it. It comes and goes. He stands with his cheek against the rusted door for a long time, listening to it come and go.
+At first there's only his own blood. Then, behind the steel, faint and far off and unmistakable, he hears water: the sound water makes when it's standing in a closed space and being moved, a slow, heavy slap and gurgle. It comes and goes. He stands with his cheek against the rusted door for a long time, listening to it come and go.
 
 The wheel is the size of a tractor's steering wheel, iron, with a handle on the rim. It's set on a threaded shaft that goes down through the housing into the concrete. The shaft is brown with rust, and somebody, a long time ago, has painted an arrow on the housing and the word *OPEN* in white letters that have mostly flaked away.
 
@@ -122,9 +122,9 @@ Ben looks as if he wants to argue, and doesn't. Eva nods slowly, once, and turns
 
 "And you," she says. "Dr. Orlova tells me you think it can be switched off."
 
-Anna closes her notebook on her pencil. She tells them about the waves in the glass tank, and about the headphones that cancel engine noise, simply, in words anyone could follow. A wave and its mirror image, meeting, cancel each other out. If you can make the opposite of the pulse, at the right moment, in the right place, you can flatten it.
+Anna closes her notebook on her pencil. She tells them about the headphones that cancel engine noise. If you can make the opposite of the pulse, at the right moment, in the right place, you can flatten it.
 
-"But it has to be close," she says. "I can't do it from here. By the time it gets to the river it's been through so much rock that it's a different shape. You'd be cancelling the wrong thing. You'd have to make the opposite noise right where it starts." She hesitates. "And I'd need to hear it there first. Properly. I don't have that yet."
+"But it has to be close," she says. "I can't do it from here. By the time it gets to the river it's a different shape. You'd have to make the opposite noise right where it starts." She hesitates. "And I'd need to hear it there first. Properly. I don't have that yet."
 
 "Right where it starts," Ben says, "is the chamber."
 

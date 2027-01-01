@@ -12,7 +12,7 @@ At the bottom of the valley he lets the old man and the boy out at the bridge, w
 
 "When what's finished?"
 
-But the old man has already turned away, and is walking off across the bridge with the boy at his elbow, slowly, his wet coat hanging off him like a sack.
+But the old man has already turned away, and is walking off across the bridge with the boy at his elbow, slowly, his wet coat hanging off him.
 
 The gauge house has lost its window. It's still in the frame, but cracked from corner to corner in a long diagonal line like a river on a map, and somebody has stuck a strip of tape across it to hold it. Inside, Leena Vahter is asleep sitting up on the folding stool with her back against the wall and her hat over her eyes, and Anna is at the shelf with her notebook, writing. The floor has been swept. In the corner there's a little heap of broken china and, on top of it, as if somebody had picked it up and then not known where to put it, a wooden clothes peg.
 
@@ -48,7 +48,7 @@ She goes, in the end. Leena wakes up as she passes and takes her by the arm with
 
 At noon he's at the adit mouth with everybody else.
 
-They come up slowly. He hears them before he sees them, voices in the tunnel and the scrape of boots, and then the lights, and then Dilya, walking backward, holding one end of an orange stretcher, and Rustam at the other end, and between them on the stretcher, wrapped in a foil blanket and two Deka fleeces with a woolen hat on his head, a young man so thin and gray that for a moment Zamir doesn't recognize him. Ben walks beside the stretcher with one hand on its rail, the way he walked beside the sub. He looks a hundred years old.
+They come up slowly. He hears them before he sees them, voices in the tunnel and the scrape of boots, and then the lights, and then Dilya, walking backward, holding one end of an orange stretcher, and Rustam at the other end, and between them on the stretcher, wrapped in a foil blanket and two Deka fleeces with a woolen hat on his head, a young man so thin and gray that for a moment Zamir doesn't recognize him. Ben walks beside the stretcher with one hand on its rail. He looks a hundred years old.
 
 They come out of the tunnel into the light, and Pasha squeezes his eyes shut against it and turns his face toward it at the same time, like a plant.
 
@@ -60,15 +60,15 @@ Sokolov is at the barrier with his clipboard. He has been there, as far as Zamir
 
 He reaches the bottom of his list. There's one name there that he hasn't read. Zamir, standing close, can see it upside down: *ORLOVA M.*, and the time she went in, *04:12*, in Sokolov's neat hand.
 
-Sokolov looks at it for a moment. Then he writes something small beside it, and draws a line under the list, and folds the clipboard against his chest, and goes to find Eva.
+Sokolov looks at it. Then he writes something small beside it, and draws a line under the list, and tucks the clipboard under his arm, and goes to find Eva.
 
 ***
 
-By evening the dish on the mast is turning again. Somebody has got a second generator running and the camp has its lights back, the floodlights on their poles and the windows of the prefab units, and the satellite link, which Sokolov has had in his keeping for three days like a key on a string round his neck. Zamir sees people standing in a line outside the comms unit with their phones in their hands, waiting their turn. Dilya is near the front of it. Her face, when she comes out again, is wet, and she's laughing, and she walks past him without seeing him, saying *yes, Mama, yes, Mama* into a phone that isn't there anymore.
+By evening the dish on the mast is turning again. Somebody has got a second generator running and the camp has its lights back, the floodlights on their poles and the windows of the prefab units, and the satellite link, which Sokolov has had in his keeping for three days. Zamir sees people standing in a line outside the comms unit with their phones in their hands, waiting their turn. Dilya is near the front of it. Her face, when she comes out again, is wet, and she's laughing, and she walks past him without seeing him, saying *yes, Mama, yes, Mama* into a phone that isn't there anymore.
 
 He goes down to the weir.
 
-He has been going to the weir every evening since the spring, when there was nobody on this terrace but Deka's surveyors and a man with a theodolite who asked him to move. It's the oldest thing on the station that still works. The Soviet engineers poured it in a dry summer before the war with the river diverted round them in a wooden flume, and it has held the Shulgan in its place ever since, through the flood of 1957 and everything after. He walks out along the top of it, where the concrete is broad and flat and stained with old lichen, to the middle, where the water goes over the lip in a long smooth curve like a sheet of green glass, and he crouches and puts his palm flat on the concrete.
+He has been going to the weir every evening since the spring, when there was nobody on this terrace but Deka's surveyors and a man with a theodolite who asked him to move. It's the oldest thing on the station that still works. The Soviet engineers poured it in a dry summer before the war with the river diverted round them in a wooden flume, and it has held the Shulgan in its place ever since, through the flood of 1957 and everything after. He walks out along the top of it, where the concrete is broad and flat and stained with old lichen, to the middle, where the water goes over the lip in a long smooth curve, and he crouches and puts his palm flat on the concrete.
 
 It's there. He has never been able to feel it in the river, not truly, only on paper, on the long strips his old instrument used to draw before the pulse killed it. But he knows it's there now, because Maya once let him hear it through her headphones in the Kitchen, a little grudgingly, and because he spent the night in the mountain listening to the water. Every eleven minutes, the slow rise and fall. The same as in April. The same, for all he knows, as when his grandmother was a girl, and her grandmother.
 
@@ -88,13 +88,13 @@ There's nothing to say to that, and Zamir doesn't say anything.
 
 "Gone."
 
-"Closed up. Healed. There's a pale patch on the wall where it was, a bit raised, like new skin." He shakes his head. "Three days. I measured that cut on the footage. It was a hand across and two fingers deep. Nothing I know does that."
+"Closed up. Healed." He shakes his head. "In three days. It was a hand across. I measured it on the footage."
 
 Zamir is quiet for a while.
 
-What he feels, mostly, sitting there with the beer going warm in his hand, is a kind of weariness. He has been right. He sat at the long table in the old hall on the fifth day and told them, in the plainest words he could find, that the water down there was unstable and that when it was disturbed it would move, and they had listened to him the way people listen to the weather on the radio. He sat at his own kitchen table with his father's books and his grandmother's stories and Ben's pencil marks and worked out where the water would go when it had nowhere to go, and when, and how to give it somewhere. And it had gone there, and when he opened the doors it had gone out through them, exactly as he said.
+What he feels, mostly, sitting there with the beer going warm in his hand, is a kind of weariness. He has been right. He sat at the long table in the old hall on the fifth day and told them, in the plainest words he could find, that the water down there was unstable and that when it was disturbed it would move, and they had listened to him the way people listen to the weather on the radio. And when he opened the doors it had gone out through them, exactly as his father's books said it would.
 
-And that's all they are. That's all they say. They say where water goes. They don't say what made it move, or why it stopped, or what's sitting at the bottom of the chamber. He looks at the long smooth curve of the river going over the lip and thinks of Ben's box down there in the dark, armed and blinking. It answered once. The thing it answered is still there.
+But the books only say where water goes. They don't say what made it move, or why it stopped, or what's sitting at the bottom of the chamber. He looks at the long smooth curve of the river going over the lip and thinks of Ben's box down there in the dark, armed and blinking. It answered once. The thing it answered is still there.
 
 And it heals. That's what he keeps coming back to. He knows Ben, a little, by now, and he knows Eva, and he has watched people dig all his life. He knows what men do with a thing that grows back.
 
@@ -118,9 +118,9 @@ Ben doesn't say anything for a long time. Downstream, below the weir, the river 
 
 He doesn't sleep much. At five he gives up, and makes tea in the canteen with nobody about but the cook, who is asleep in a chair by the urn with his hat over his face, and drives up the side valley in the dark.
 
-The springs are running, and he knew they would be. He had heard them going all through the evening from the weir, the sound of the side valley carried down to the river on the still air. All the same he stops the Niva where the track crosses the first of them, and gets out, and stands in the cold with the engine ticking behind him and listens. In the headlights the water comes down out of the hollow above in a little falling sheet, over stones that were white and furred with old lime two days ago and are already darker, already slick. It's clear water. It has the color water has when it comes out of limestone: no color, a faint green in the deep places, the stones on the bottom sharp as if under glass. He puts his hand in it. It's very cold.
+The springs are running, and he knew they would be. He had heard them going all through the evening from the weir, the sound of the side valley carried down to the river on the still air. All the same he stops the Niva where the track crosses the first of them, and gets out, and stands in the cold with the engine ticking behind him and listens. In the headlights the water comes down out of the hollow above in a little falling sheet, over stones that were white and furred with old lime two days ago and are already darker, already slick. It's clear water. It has the color water has when it comes out of limestone: no color, a faint green in the deep places, the stones on the bottom sharp. He puts his hand in it. It's very cold.
 
-Down the valley, on the main road below the bridge, there are lights moving. He watches them for a while before he understands what they are. A column of trucks, orange and white, with their headlamps on and their roof lights turning slowly, coming over the bridge at Nurgali one at a time, slowly, the way you'd take a bridge with a cracked pier: the Ministry's cave-rescue team, arriving on the day they promised, which would have been a day too late. They'll go down into the Kitchen today with their divers and their lines and their good equipment, and look for Maya in the sump. He hopes they find her. He thinks it's unlikely, and that they know it, and that they'll go down anyway, and he finds he's grateful to them for it.
+Down the valley, on the main road below the bridge, there are lights moving. He watches them for a while before he understands what they are. A column of trucks, orange and white, with their headlamps on and their roof lights turning slowly, coming over the bridge at Nurgali one at a time, slowly: the Ministry's cave-rescue team, arriving on the day they promised, which would have been a day too late. They'll go down into the Kitchen today with their divers and their lines and their good equipment, and look for Maya in the sump. He hopes they find her. He thinks it's unlikely, and that they know it, and that they'll go down anyway, and he finds he's grateful to them for it.
 
 He drives on up to the portal.
 
@@ -142,7 +142,7 @@ He had expected Deka, sooner or later, and he has an answer ready for Deka. He h
 
 "Then your pier has a bad week." He nods at the hill. "If you shut these, the water doesn't stop. It stays in there, and it gets pushed, and it comes out where it likes. The last time it had nowhere to go, it chose the lower half of Nurgali. Your trucks are parked in the lower half of Nurgali."
 
-She looks at him for a long moment. Then she looks down the valley toward the bridge, where the lights are still turning, and back at the door.
+She looks at him, and then down the valley toward the bridge, where the lights are still turning, and back at the door.
 
 "Who says they stay open?" she says. "On whose authority?"
 
@@ -160,7 +160,7 @@ She almost smiles. She puts the pad under her arm and goes back to the UAZ, and 
 
 He has always written things down. It's the one habit of his father's he kept. He uncaps his pen and writes the date, and under it *the doors*, and then he sits there for a while with the pen above the paper.
 
-What he means to do is write down what the next time will need. That's how he has always thought about the mountain: that there will be a next time, because there always is, and that the only thing a man can usefully do between one time and the next is work out what it will need, and write it down, and leave it where somebody will find it.
+What he means to do is write down what the next time will need. There will be a next time, because there always is.
 
 He writes: *gates open, and kept open. Somebody local to see they are.*
 
@@ -168,10 +168,10 @@ He writes: *Ben's box, or something like it. Better than it. More than one.*
 
 He writes: *Anna's notebook. All of it. Copies.*
 
-He looks at that for a while, and then he writes: *nobody to cut.*
+He looks at that, and then he writes: *nobody to cut.*
 
-Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't a thing anyone can carry up a valley in a pickup truck. It isn't his to give. It isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run, and who will be reading Eva's report this morning, and who will be thinking, very sensibly, about a wall that grows back.
+Then he stops, because he can see where the list is going, and he doesn't like it. The gates are Deka's now, the whole hill is Deka's, it says so on the sign by the chain. The box belongs to Deka. Anna's notebook is a Deka document, written on Deka's time, in a Deka gauge house, about a Deka site. And the last line on the list isn't anybody's in this valley to give. It belongs to some people in a room in another country who have never heard the springs run.
 
 He sits on the cold step and looks at the four lines in his notebook. The sun is on the top of the hill now, and down below him the side valley is full of the sound of water.
 
-He closes the notebook and puts it inside his jacket, against his chest, where his father's plan was, and stays a while longer, listening.
+He closes the notebook and puts it inside his jacket, where his father's plan was, and stays a while longer, listening.

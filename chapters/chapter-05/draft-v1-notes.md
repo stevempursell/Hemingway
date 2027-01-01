@@ -35,3 +35,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **FMT2** Scene-break formatting: blank lines restored around `***` (lost again after the momentum edits). Wording unchanged.
 - **RC1** Consistency/readability: "The board sits a week on Monday" changed to "The board sits on Monday". Day 9 is a Tuesday, so "a week on Monday" points to Day 22, not the intended Day 15 (ledger, M1); the idiom is also opaque to US readers.
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 8 comparison or stock-gesture cuts; no change of event or fact.

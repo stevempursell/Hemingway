@@ -78,7 +78,7 @@ Kefir goes down the face of the wall with Babushka above him like a lamp held ov
 
 "Arm," Ben says.
 
-Dilya has the controls of the arm, a box with two small joysticks that she holds in her lap like a girl with a games console, and she unfolds it slowly, joint by joint, and the steel grab comes into the picture from the bottom of the screen with its fingers open. Zamir can see the silicone tubing she has split and fitted over them, red, like a child's mittens.
+Dilya has the controls of the arm, a box with two small joysticks that she holds in her lap, and she unfolds it slowly, joint by joint, and the steel grab comes into the picture from the bottom of the screen with its fingers open. Zamir can see the silicone tubing she has split and fitted over them, red, like a child's mittens.
 
 "Little one," Ben says. "On the right. That one's sitting loose."
 
@@ -178,7 +178,7 @@ A stretch of the old arches has come down, and Deka's mesh with it, and the roof
 
 "It's open," he says, back down the slope. "One at a time. Don't touch the arches, any of them, even if they look fine. Don't hurry."
 
-They come up one at a time. He takes each of them by the wrist at the top of the slope and helps them over, a young man from Ben's crew he doesn't know, and another, and a girl in a wetsuit with her teeth chattering. Maya comes up with the laptop held out in front of her in both hands, and he takes it from her while she climbs and gives it back on the other side, and she says *thank you* very formally, as if they'd met at a conference.
+They come up one at a time. He takes each of them by the wrist at the top of the slope and helps them over, a young man from Ben's crew he doesn't know, and another, and a girl in a wetsuit with her teeth chattering. Maya comes up with the laptop held out in front of her in both hands, and he takes it from her while she climbs and gives it back on the other side, and she says *thank you* very formally.
 
 "It started before," she says, on the other side of the fall, while they wait for Dilya. Her voice is perfectly steady and much too fast. "Before the cut was finished. Did you see that? It was in the gap. It should have been quiet and it wasn't. It came early."
 
@@ -188,7 +188,7 @@ They come up one at a time. He takes each of them by the wrist at the top of the
 
 "Then it's all right," he says.
 
-Ben comes over last, with the lamp in his teeth, and slides down the far side on his backside like a boy on a snow bank, and gets up, and doesn't look back.
+Ben comes over last, with the lamp in his teeth, and slides down the far side on his backside, and gets up, and doesn't look back.
 
 They come out of the adit into the light, and the light is ordinary: a gray afternoon with high cloud, warm, smelling of diesel and cut grass. After the tunnel it hurts. Zamir stands at the barrier blinking with his hand over his eyes and slowly understands that what's wrong with the day is the silence. The generators have stopped, and there are no engines anywhere. The radio that always plays in the canteen isn't playing. People are standing about in the yard in twos and threes with their phones in their hands, looking at the screens and shaking them and looking at them again, and somewhere down the valley a dog is barking and won't stop.
 

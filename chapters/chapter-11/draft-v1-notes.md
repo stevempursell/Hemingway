@@ -45,3 +45,22 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits — readability and consistency pass (2026-12-20)
 - **RC1** Consistency: "sits where Dilya sat this morning" changed to "sits where Dilya sat the morning Ben first tried the slab". Dilya held the line in Ch. 8 (Day 13); this is after midnight on Day 15.
+
+## In-place edits — reader-test plan (2026-12-24)
+- **RT1** Continuity: the Ostrander is the same ship as the hull, crane and tarp in Ch. 2 and 5
+- **RT2** Trim the cart move to the squeeze past the props
+- **RT3** Trim the watch; Anna's calls no longer give away the hurt hand and the man knocked down before Ch. 12
+
+## In-place edits — reader test, round two (2026-12-24)
+- **R2-1** Pulse interval: the pool's breathing slows, not the hum
+
+## In-place edits — author note (2026-12-28)
+- **AN1** Continuity: the builder's tape is screwed to the rock (Ch. 8, Ch. 10), so the pencil marks go on "the rock", not "the wood". Same slip in two places: the ladder of marks at the pool's edge, and Ben marking the level during the watch. Word count unchanged.
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR1** Author card ("Top three fixes"): the speaker's size now matches Ch. 10.
+- **CR-P** Author card ("Top three fixes"): 8 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — second reading (2027-01-01)
+- **SR1** Restored the comparison for Pasha's fading voice, cut in CR-P; 8 of 30 second-round readers missed it.
+- **SR2** "coffee-can bomb" is now "coffee can"; a reader took it for an explosive.
