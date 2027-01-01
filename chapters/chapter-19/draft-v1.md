@@ -30,7 +30,7 @@ Anna sits very still on her stool.
 
 "No."
 
-"I'm sorry. It's the right place for it. It's where it would have gone in any case." Eva looks at her for a moment longer, and then she looks at the window with its taped crack, and at the shelf with the loggers on it, and the place where the clothes peg used to be pinned to the map. "Dr. Morozova. There's going to be a great deal of change on the site over the next few days. Some of it will be unpleasant. I want you to know that I've asked for you to be treated with every courtesy."
+"I'm sorry. It's the right place for it. It's where it would have gone in any case." Eva looks at her, and then at the window with its taped crack, and at the shelf with the loggers on it, and the place where the clothes peg used to be pinned to the map. "Dr. Morozova. There's going to be a great deal of change on the site over the next few days. Some of it will be unpleasant. I want you to know that I've asked for you to be treated with every courtesy."
 
 She goes before Anna can answer, and Anna sits and looks at the river going over the weir, and it's some time before she can make her hands do anything.
 
@@ -66,13 +66,13 @@ He looks at it, and doesn't take it straight away.
 
 "They haven't yet. They will." She holds it out. "When they do, I won't have it. I don't know where it is. I lost it on the night of the go. I put it down somewhere in the gauge house when the window broke."
 
-Zamir takes it. He holds it in both hands for a moment and then opens his canvas jacket and takes out something of his own, a thin blue exercise book with squared paper, the kind you buy at the post office, and shows it to her. It's full of writing in a script she can't read.
+Zamir takes it. He holds it in both hands, and then opens his canvas jacket and takes out something of his own, a thin blue exercise book with squared paper, the kind you buy at the post office, and shows it to her. It's full of writing in a script she can't read.
 
 "Stories," he says. "My grandmother's. Bashkir."
 
 "What's in them?"
 
-"Stories," he says again, and something moves at the corner of his mouth that is nearly a smile. "Everything I know is in them. It doesn't look like anything. It looks like what it is." He puts her notebook inside his jacket against his chest, with the blue book, and buttons the jacket over both. "Yours will be among stories. Nobody reads stories."
+"Stories," he says again, and something moves at the corner of his mouth that is nearly a smile. "Everything I know is in them. It doesn't look like anything. It looks like what it is." He puts her notebook inside his jacket, with the blue book, and buttons the jacket over both. "Yours will be among stories. Nobody reads stories."
 
 She looks at the river.
 
@@ -164,7 +164,7 @@ Anna drinks the tea.
 
 "No," Anna says. "And I didn't ask."
 
-Leena looks at her for a long moment, and doesn't ask either, and then she gets up and takes the cloth off the bread and says, "Eat that. It's terrible. The cook's cried twice since yesterday," and goes.
+Leena doesn't ask either, and then she gets up and takes the cloth off the bread and says, "Eat that. It's terrible. The cook's cried twice since yesterday," and goes.
 
 Ben comes in the afternoon.
 
@@ -196,9 +196,9 @@ He doesn't answer for a long time. "Somebody's going to be in charge of what goe
 
 "I know," says Anna. "That's what Eva said to you. I can hear her saying it."
 
-He flinches, very slightly. Then he nods, as if she had told him the time, and says, "I'll come back tomorrow," and closes the door, and she hears him say something to the young man, and his steps going away down the corridor, quickly, like a man with somewhere he has to be.
+He flinches, very slightly. Then he nods, as if she had told him the time, and says, "I'll come back tomorrow," and closes the door, and she hears him say something to the young man, and his steps going away down the corridor, quickly.
 
-She sits on the bed for a long time after he's gone.
+She sits on the bed after he's gone.
 
 Then she gets her bag out from under it and takes out, from under her socks, where the woman in gray put it back, Antonov's notebook.
 

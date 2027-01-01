@@ -55,3 +55,6 @@
 
 ## In-place edits — reader test, round two (2026-12-24)
 - **R2-1** Her pages go inside Antonov's notebook: she keeps it out and tries the folded sheet under its cover before she writes
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 6 comparison or stock-gesture cuts; no change of event or fact.
