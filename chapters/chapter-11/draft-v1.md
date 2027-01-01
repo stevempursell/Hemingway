@@ -154,7 +154,7 @@ He gets up and goes to the table, where the green telephone sits on its plank, a
 
 "Pasha. It's me."
 
-"Ben." The voice is slower than it was this morning and has gone soft at the edges. "I'm lying down. The book says lie down. Less breathing." A pause. "I'm very good at it. I'm the best in the Bell."
+"Ben." The voice is slower than it was this morning and has gone soft at the edges, like a recording played on a machine whose batteries are running down. "I'm lying down. The book says lie down. Less breathing." A pause. "I'm very good at it. I'm the best in the Bell."
 
 "You're the only one in the Bell."
 
