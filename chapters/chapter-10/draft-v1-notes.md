@@ -69,3 +69,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Trim the wave explanation to what is new: the working, the timing and the risk
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR1** Author card ("Top three fixes"): the speaker is the size of a coffee can from the start, and Anna offers an untested reason a small push might be enough. It stays a guess; the why of the hum is untouched.

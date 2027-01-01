@@ -154,9 +154,17 @@ Anna laughs, and it hurts her throat. "Thank you. I would."
 
 By early evening the light outside the gauge-house door has gone gold and long, and Anna has a column of numbers. It's the pulse turned upside down, as well as she can make it, written out in her own small square figures on two sheets of paper, with the timing worked out beside it in a second column, and a note at the bottom in capitals for Dilya: *START HERE. NOT BEFORE.* She has checked it more times than is useful.
 
-Dilya comes up from the hangar to collect it. She has been building the emitter all afternoon around what was in one of Maya's unopened black cases: a heavy underwater loudspeaker in a frame of steel tube, which Maya uses to test her hydrophones by playing known sounds at them. It's wired now to a bank of batteries and a box of Dilya's own that will listen for the hum and play Anna's numbers back into the water when the hum says to. She reads both sheets right through, standing in the doorway, and then folds them very carefully and puts them inside her overalls.
+Dilya comes up from the hangar to collect it. She has been building the emitter all afternoon around what was in one of Maya's unopened black cases: an underwater loudspeaker, which Maya uses to test her hydrophones by playing known sounds at them. It's wired now to a bank of batteries and a box of Dilya's own that will listen for the hum and play Anna's numbers back into the water when the hum says to. She reads both sheets right through, standing in the doorway, and then folds them very carefully and puts them inside her overalls.
 
-"Will it work?" she says.
+"It's the size of a coffee can," she says. "The speaker. I thought somebody should tell you."
+
+"It doesn't have to be as strong as the pulse. I don't think it does." Anna rubs her eyes. "The hum climbs for minutes first. I think it's pushing itself, every push on the back of the last one, like a child on a swing. You can't stop a swing by being stronger than it. But if you lean on it a little, at the right moment, it stops going higher."
+
+"And if it isn't a swing?"
+
+"Then we've put a coffee can in front of a train."
+
+Dilya thinks about it. "Will it work?"
 
 "I don't know," Anna says. "Nobody's ever done it. If it's in the right place, and it starts at the right time, I think it'll take most of it away. Near itself, at least. I can't tell you how near."
 
