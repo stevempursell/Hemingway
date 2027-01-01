@@ -26,7 +26,7 @@ Seryozha slides his bar between two spokes and Timka does the same on the other 
 
 "It's not going anywhere fast," says Seryozha, and they lean.
 
-The wheel groans, and moves, and groans, and moves. Every quarter turn they stop and pull the bars out and set them again. Somewhere inside the housing a chain is taking up slack, link by link, and he can hear it, a slow rattle like somebody pulling a bucket up a well. The door doesn't move until, all at once, a shiver of rust down the face of the plate, and a sound from inside the hill like a big animal shifting its weight, and a line of black appears under the bottom edge of the steel, and thickens.
+The wheel groans, and moves, and groans, and moves. Every quarter turn they stop and pull the bars out and set them again. Somewhere inside the housing a chain is taking up slack, link by link, and he can hear it, a slow rattle. The door doesn't move until, all at once, a shiver of rust down the face of the plate, and a sound from inside the hill like a big animal shifting its weight, and a line of black appears under the bottom edge of the steel, and thickens.
 
 Water comes over the sill in a smooth black sheet no thicker than a finger, then two fingers, then a hand. Cold comes off it into his face. It pours over the lip of the sill and down the concrete apron in front of the portal and into the first of the dry hollows below, the old spring-bed, where it puddles among the stones and the nettles, and finds the way the water always used to go, and runs.
 
@@ -42,7 +42,7 @@ The boy doesn't, which is to his credit. He stays bent over with his hand flat o
 
 A hand's length from his fingers, half in the leaves, is an adder. It's lying in a loose coil, dark gray with the black zigzag down its back, as thick as a broom handle. It hasn't moved either. Its tongue goes in and out.
 
-"There's always been snakes here," Fanis says, in the same quiet voice. "When we were boys. The step's warm. They lie on it." He reaches past Zamir and takes the long stick he walked up with, an old ash stick with a fork at the end, and lays the fork across the snake's back, gently, the way you'd lay a hand on a dog, and lifts. The adder comes up out of the leaves in a slow, offended loop, hissing, and the old man swings it out over the apron and sets it down in the nettles, and it goes.
+"There's always been snakes here," Fanis says, in the same quiet voice. "When we were boys. The step's warm. They lie on it." He reaches past Zamir and takes the long stick he walked up with, an old ash stick with a fork at the end, and lays the fork across the snake's back, gently, and lifts. The adder comes up out of the leaves in a slow, offended loop, hissing, and the old man swings it out over the apron and sets it down in the nettles, and it goes.
 
 Ilgiz stands up, white in the face. "Grandad."
 
@@ -72,13 +72,13 @@ He takes the lamp off it at once. He's seen bats before. Every child in the dist
 
 "Neighbors."
 
-The second gate is forty meters past the colony, where the gallery forks. It's set in the left-hand branch, a steel door like the first but smaller, with its wheel on a pillar beside it in the water. Fanis, who has stopped and looked up at the roof and said nothing, comes and stands beside it and puts his palm on the wheel the way he would put it on a horse.
+The second gate is forty meters past the colony, where the gallery forks. It's set in the left-hand branch, a steel door like the first but smaller, with its wheel on a pillar beside it in the water. Fanis, who has stopped and looked up at the roof and said nothing, comes and stands beside it and puts his palm on the wheel.
 
 It doesn't turn. Seryozha and Timka put their bars in and lean, and it doesn't turn, and they lean harder, and Seryozha makes a sound between his teeth and the bar bends a little and the wheel doesn't turn. Zamir oils it, and they wait, and lean again, and nothing happens.
 
 "The shaft's seized in the bearing," says Timka. He's on his knees in the water with his lamp, looking at the pillar. "Not the wheel. We take the wheel off and put the bar straight on the shaft. More leverage."
 
-That takes half an hour. The nuts that hold the wheel on are rusted into a single lump with the threads, and Timka works on them with a spanner and a lump hammer and a great deal of patience, the hammer ringing on the steel in short clean blows that go away down the gallery and come back, and every time it rings Zamir looks up at the dark beyond the shaft and listens. He can hear the colony now, a high faint chittering on the edge of hearing, like a radio left on in another room.
+That takes half an hour. The nuts that hold the wheel on are rusted into a single lump with the threads, and Timka works on them with a spanner and a lump hammer and a great deal of patience, the hammer ringing on the steel in short clean blows that go away down the gallery and come back, and every time it rings Zamir looks up at the dark beyond the shaft and listens. He can hear the colony now, a high faint chittering on the edge of hearing.
 
 The last nut comes off, and then the wheel. Seryozha fits the end of his bar to the squared end of the shaft, and Timka fits his, and they look at each other.
 
@@ -86,13 +86,13 @@ The last nut comes off, and then the wheel. Seryozha fits the end of his bar to 
 
 The shaft goes on two. It goes all at once, with a shriek of dry steel on steel that's the loudest sound Zamir has ever heard underground, and the bar swings, and the ceiling comes down.
 
-It comes as a sound first, a dry rushing roar like a gale in a forest, and then as a dark wind. The bats come off the roof all together, and most of them go up the shaft the way they've always gone, in a single roaring column, but the shaft can't take them all at once, and the rest pour down the gallery toward the open door the men came in by, and the men are in the way. The air is full of them. They're in his face, in his hair, a dry soft battering of wings and the tiny hooks on the wings, and the squealing is everywhere, inside his head. Somebody's lamp goes into the water, and somebody is shouting, and Zamir gets down into the cold water on his knees and his elbows with his arms over his head and his face a hand above the surface, and stays there, and feels them go over him like a river going over a stone.
+It comes as a sound first, a dry rushing roar like a gale in a forest, and then as a dark wind. The bats come off the roof all together, and most of them go up the shaft the way they've always gone, in a single roaring column, but the shaft can't take them all at once, and the rest pour down the gallery toward the open door the men came in by, and the men are in the way. The air is full of them. They're in his face, in his hair, a dry soft battering of wings and the tiny hooks on the wings, and the squealing is everywhere, inside his head. Somebody's lamp goes into the water, and somebody is shouting, and Zamir gets down into the cold water on his knees and his elbows with his arms over his head and his face a hand above the surface, and stays there, and feels them go over him.
 
 It goes on for a long time. Then it thins, until there are only a few, flickering past singly through the beam of his lamp where it lies on the walkway, then none.
 
 He lifts his head.
 
-Fanis is crouched against the wall with his grandson over him like a roof, the big boy's arms round the old man's head. Timka is sitting in the water with his back against the pillar, swearing in a steady low voice that sounds almost like prayer. Seryozha is standing. He's holding his left hand in his right against his chest, and his face in Zamir's lamp is gray.
+Fanis is crouched against the wall with his grandson over him like a roof, the big boy's arms round the old man's head. Timka is sitting in the water with his back against the pillar, swearing in a steady low voice. Seryozha is standing. He's holding his left hand in his right against his chest, and his face in Zamir's lamp is gray.
 
 "The bar," he says. "When they came. I let go and it came round."
 
@@ -116,7 +116,7 @@ Zamir finds the field telephone on its strap round his neck, where it has been a
 
 "I'll tell Ben," she says. Then, after a moment, in a different voice: "Is everyone all right?"
 
-He looks round at them in his lamp: the old man and the boy, Timka on his knees over the bag of spanners, Seryozha with his hand wrapped against his chest.
+He looks round at them in his lamp: the old man and the boy, Timka on his knees over the bag of spanners, Seryozha with his hand wrapped.
 
 "Everyone's here," he says.
 
@@ -148,7 +148,7 @@ At eight minutes past two the telephone rings. It's Anna, and she says only, "Ma
 
 At ten past two the water in the channel goes still.
 
-It goes still the way the weir pool goes still, as though a sheet of glass had been laid over it, and Zamir sees it in the edge of his lamp and has time to say "Wait," and then the pulse comes through the hill. He feels it in his breastbone and in his teeth and in the concrete at his back. A shower of lime flakes comes off the roof like snow. The water in the channel stands up in ridges, crosswise, the same lines he saw on the weir pool on the first day, and holds them for the space of a breath, and lies down. Somewhere down the left-hand branch, through the door they opened, there's a long deep cough of water, like a drain clearing.
+It goes still the way the weir pool goes still, and Zamir sees it in the edge of his lamp and has time to say "Wait," and then the pulse comes through the hill. He feels it in his breastbone and in his teeth and in the concrete at his back. A shower of lime flakes comes off the roof. The water in the channel stands up in ridges, crosswise, the same lines he saw on the weir pool on the first day, and holds them for the space of a breath, and lies down. Somewhere down the left-hand branch, through the door they opened, there's a long deep cough of water, like a drain clearing.
 
 Then it's over. The lamps are still swinging.
 
@@ -170,9 +170,9 @@ The wheel turns. Timka and Ilgiz are on the bars and it turns, stiff and steady,
 
 And then the door is a hand's breadth up, and the roar comes through it.
 
-The water hits Fanis first, because he's nearest. It comes under the door like something fired from a gun, a white bar of it a hand high, and takes the old man's legs out from under him and puts him down in the channel, and he goes under. Zamir lets go of the plan, lets go of everything, and throws himself at the place where the old man went, and gets a fistful of coat, and Ilgiz has dropped his bar and has the other arm, and between them, with the water climbing their thighs and shoving at them like a crowd, they haul him up and back along the walkway, coughing, to where the floor is higher.
+The water hits Fanis first, because he's nearest. It comes under the door in a white bar a hand high, and takes the old man's legs out from under him and puts him down in the channel, and he goes under. Zamir lets go of the plan, lets go of everything, and throws himself at the place where the old man went, and gets a fistful of coat, and Ilgiz has dropped his bar and has the other arm, and between them, with the water climbing their thighs and shoving at them, they haul him up and back along the walkway, coughing, to where the floor is higher.
 
-Behind them Timka has wound the door all the way up on his own, his face bared like a dog's, and the roar becomes a river.
+Behind them Timka has wound the door all the way up on his own, his teeth bared, and the roar becomes a river.
 
 Fanis sits on the walkway with his grandson's arms round him and coughs up a lot of water. When he can talk he asks for his stick. It's gone.
 
