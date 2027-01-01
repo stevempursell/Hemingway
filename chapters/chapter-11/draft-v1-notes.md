@@ -63,3 +63,4 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits — second reading (2027-01-01)
 - **SR1** Restored the comparison for Pasha's fading voice, cut in CR-P; 8 of 30 second-round readers missed it.
+- **SR2** "coffee-can bomb" is now "coffee can"; a reader took it for an explosive.

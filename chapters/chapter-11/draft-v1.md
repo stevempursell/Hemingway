@@ -160,7 +160,7 @@ He gets up and goes to the table, where the green telephone sits on its plank, a
 
 "That's why I'm the best." He breathes. "You've got it out. I can hear it in your voice. What's it like?"
 
-Ben looks at the Bathtub on its cart at the edge of the brown water, white and stubby, with its little cartoon wave and the gray scar along its side, and Dilya's coffee-can bomb in its claw.
+Ben looks at the Bathtub on its cart at the edge of the brown water, white and stubby, with its little cartoon wave and the gray scar along its side, and Dilya's coffee can in its claw.
 
 "It looks like a bathtub," he says. "With a lid. It's got a wave painted on it, Pasha. A little blue cartoon wave, like on a box of washing powder."
 
