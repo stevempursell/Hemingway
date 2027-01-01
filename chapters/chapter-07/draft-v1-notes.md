@@ -59,3 +59,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** RT1: her bag and Antonov's notebook stay behind at the Yulaevs'
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.

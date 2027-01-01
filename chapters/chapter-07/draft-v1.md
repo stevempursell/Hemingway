@@ -122,7 +122,7 @@ Near midnight the field telephone on the post by the adit gives its double ring,
 
 "Maybe." Maya sits down with the laptop. "It's loud, close up. Out here, through all this?" She shrugs. "Maybe."
 
-She does. Ten minutes later, among the river's noise and under it, a line of tiny bright ticks begins to march across the screen, very faint, very regular, one every second or so, like a clock in another room. Ben's sonar, sweeping the black water in the Kitchen, deep inside the hill. It goes on for a few minutes and stops.
+She does. Ten minutes later, among the river's noise and under it, a line of tiny bright ticks begins to march across the screen, very faint, very regular, one every second or so. Ben's sonar, sweeping the black water in the Kitchen, deep inside the hill. It goes on for a few minutes and stops.
 
 For a while nothing happens, and Maya lets out her breath. Then the hum changes.
 
@@ -166,7 +166,7 @@ People pay a great deal of money for that. There are headphones that do it: a li
 
 The pulse is a wave. She has its shape now, or most of it, three times over, in Maya's recordings and in Gleb's strip and in the size of a ripple on a pool. If you knew it well enough, you could make its opposite. You could meet it with its mirror image and flatten it out.
 
-She writes that down, and then sits looking at it for a long time.
+She writes that down, and then sits looking at it.
 
 What they have is the pulse as it arrives here. It isn't good enough. By the time it reaches the gauge house it has come through more rock and water than she can guess at, and every meter of that has smeared it and blurred it and taken some of it away and added echoes of its own, as a voice changes when you hear it through a wall. To cancel it you'd need it as it is where it starts, or near there. You'd need to know what it is before the mountain has had its say.
 
