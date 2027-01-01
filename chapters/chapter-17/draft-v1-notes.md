@@ -45,3 +45,6 @@
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Pasha speaks about Maya at his farewell, through the chocolate bet from Ch. 11
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 1 comparison or stock-gesture cut; no change of event or fact.

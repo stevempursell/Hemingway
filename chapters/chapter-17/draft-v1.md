@@ -126,7 +126,7 @@ Brandt speaks for the first time. He has a soft voice and very good English. "Th
 
 It is. Ben knows the trace before he knows why he knows it: Kefir's heading, second by second, from the afternoon of the cut, the same flat line every Lampshell draws when it's holding station with its thrusters ticking over. Then the grab closes on the flake, and the line jumps. Kefir didn't turn. He remembers the picture on the screen, steady as a table. But the compass swung twenty degrees, as if somebody had walked past it with a magnet, and stayed there, wobbling, for as long as the arm had the flake in its fingers. Somebody has drawn a pencil bracket round that stretch, and beside it, in small neat handwriting, *field excluded from sample?? at 4°C??*
 
-He looks at the question marks for a while.
+He looks at the question marks.
 
 He has seen a thing push a magnetic field out of itself once before. It was on the survey ship, years ago: a magnetometer in the instrument room, the best in the world at the time, sitting in a steel flask of liquid helium the size of a beer keg, with a technician who wouldn't let anybody stand inside the yellow line. That's what it takes. Cold that's nearly the end of cold. Nobody has ever made anything that does it in water you could stand in for ten minutes.
 
