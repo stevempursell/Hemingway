@@ -24,7 +24,7 @@ Leena comes in at twenty past with a thermos and three tin mugs on a tray. She's
 
 "You keep saying thank you." Leena puts a mug in Anna's hands and folds her fingers round it. "Drink that. It's sugar. Your hands are shaking."
 
-They are, and she hadn't noticed. She drinks the tea, which is too sweet and very hot, and holds the mug against her chest, and watches the clothes peg not move.
+They are, and she hadn't noticed. She drinks the tea, which is too sweet and very hot, and keeps hold of the mug, and watches the clothes peg not move.
 
 At three thirty-four Rustam rings and says *one pull*, which means they're coming back, and Anna's stomach turns over, and then he rings again at three forty and says that they're back, and Ben wants the phone.
 
@@ -38,7 +38,7 @@ At three thirty-four Rustam rings and says *one pull*, which means they're comin
 
 "Still going down." She hears him breathe. "We're going back in."
 
-At four o'clock the VALLEY phone rings, and it's Zamir, a long way off, with a sound behind him like a great many small waters.
+At four o'clock the VALLEY phone rings, and it's Zamir, a long way off, with the sound of a great many small waters behind him.
 
 "The fourth one's open," he says. "That's all of them. We're outside. The springs are running."
 
@@ -50,7 +50,7 @@ She writes it down. She turns to tell Maya, and finds Maya with her headphones h
 
 "What?"
 
-"The river." Maya holds out one side of the headphones, and Anna leans in and puts her ear to it. It's the sound she has learned over two weeks to hear as silence, the deep rushing hiss of the Shulgan going over the weir, but louder now and rougher, a great churning roar like a road in the rain, and under it there's a kind of boom, irregular, like doors slamming far away in a big building.
+"The river." Maya holds out one side of the headphones, and Anna leans in and puts her ear to it. It's the sound she has learned over two weeks to hear as silence, the deep rushing hiss of the Shulgan going over the weir, but louder now and rougher, a great churning roar, and under it there's a kind of boom, irregular, like doors slamming far away in a big building.
 
 "That's the water from the gallery," Anna says. "It's coming down the side valley into the river."
 
@@ -68,7 +68,7 @@ Anna can think of a great many reasons, and the one that comes out is the stupid
 
 Maya looks at her. They have known each other for nine days. On the first of them Maya called Zamir's work folk acoustics and told Anna, without looking up from her list, that she'd heard about her. On the night of the pulse Maya sat down on this floor in the dark and said *it wasn't due*, in the voice of somebody whose instrument had lied to her. They have argued about sampling rates and drunk a great deal of bad coffee and never once talked about anything else.
 
-"You need me in the Kitchen," Maya says. "That's what you need. You just don't like it." She winds the cable of the spare hydrophone round her hand and elbow, quick and neat, the way a sailor coils a rope. "Leena can sit on this phone. She'll say *Maya* when it rings. She can manage that."
+"You need me in the Kitchen," Maya says. "That's what you need. You just don't like it." She winds the cable of the spare hydrophone round her hand and elbow, quick and neat. "Leena can sit on this phone. She'll say *Maya* when it rings. She can manage that."
 
 "I can manage that," Leena says.
 
@@ -92,7 +92,7 @@ At four twenty-six the HANGAR phone rings and Leena says "Maya," and hands it ov
 
 "I'm not going anywhere. Tell Ben."
 
-At four thirty-one the KITCHEN telephone gives a crackle, and a hiss, and then Ben's voice comes out of it, very near and very strange, the voice of a man speaking from inside a glass jar.
+At four thirty-one the KITCHEN telephone gives a crackle, and a hiss, and then Ben's voice comes out of it, very near and very strange.
 
 "Gauge house, Bathtub."
 
@@ -152,7 +152,7 @@ She moves the peg past the Bell. Past the Bell, Dilya's map turns from a road to
 
 "Then he did it." The thrusters whine. "Okay. Turning back south. I'm out of it."
 
-The low note is stronger now. It's on the line under his voice, a dull pulsing hum, slow and regular, that comes and goes and comes, as if someone a long way off were drawing a bow across a single deep string. At first she thinks it's the thrusters. Then she understands it's the hull. Ben's handset is in the bubble with him, and the bubble is sitting in water full of the hum, and the whole sub is ringing with it faintly, the way a glass rings when someone hums near it, and the microphone at his mouth is picking it up and sending it up the wire with his voice riding on top.
+The low note is stronger now. It's on the line under his voice, a dull pulsing hum, slow and regular, that comes and goes and comes, as if someone a long way off were drawing a bow across a single deep string. At first she thinks it's the thrusters. Then she understands it's the hull. Ben's handset is in the bubble with him, and the bubble is sitting in water full of the hum, and the whole sub is ringing with it faintly, and the microphone at his mouth is picking it up and sending it up the wire with his voice riding on top.
 
 "Ben, can you hear that?"
 
@@ -180,7 +180,7 @@ Anna writes down the time. She moves the peg. Ben has stopped saying much. He re
 
 He describes it to her. She doesn't ask him to. He does it the way he did that day on the hangar screens, only now it's his own eyes and his voice is very low, as though the chamber might hear him.
 
-The passage opens out and there's no roof in his lights, and no far wall. The water is so clear that the lights go out into it and don't come back. Below him, a long way down, there's a floor of pale silt with the wreck of a yellow machine lying on it on its side, one of its two shells open like a clam's. That's Babushka. Ahead of him, filling the bottom of his bubble as he comes up over a lip of rock, is the structure, and he says only, "There it is," and then nothing for a while.
+The passage opens out and there's no roof in his lights, and no far wall. The water is so clear that the lights go out into it and don't come back. Below him, a long way down, there's a floor of pale silt with the wreck of a yellow machine lying on it on its side, one of its two shells open. That's Babushka. Ahead of him, filling the bottom of his bubble as he comes up over a lip of rock, is the structure, and he says only, "There it is," and then nothing for a while.
 
 Anna has seen it on screens and in stills. She knows it the way you know a face from photographs. She has never heard it described by a man looking at it.
 
@@ -190,7 +190,7 @@ Anna has seen it on screens and in stills. She knows it the way you know a face 
 
 "I'm looking." The thrusters whine and stop and whine. "Got it. Got the seam. That's where we took it. I'm going to come in on it. Dilya wants the can as close to the seam as I can get it, and pointed in, and then I switch it on and the box does the rest when the hum comes up. Distance about fifteen meters. Closing."
 
-On the wire the hum is a long slow pulse now, under everything, the bow drawn and drawn, and Ben's voice comes and goes on top of it like a man talking on a ship's deck in a wind. Anna asks him to repeat his depth twice. She writes it down.
+On the wire the hum is a long slow pulse now, under everything, the bow drawn and drawn, and Ben's voice comes and goes on top of it. Anna asks him to repeat his depth twice. She writes it down.
 
 The HANGAR phone rings. Leena snatches it and says "Maya," and holds it out, and Anna takes it.
 
@@ -214,7 +214,7 @@ Leena picks it up and listens and her face changes and she holds it out to Anna,
 
 "What do you mean, stopped?"
 
-"All of them. At once. A minute ago. They were running and talking all down the valley and they stopped, every one, at the same moment, like a man holding his breath." He's speaking very carefully, the way he spoke at the meeting in the hangar, as if each word had to be set down where it would bear weight. "I have never seen this. I've seen the weir pool go still before a pulse. This is the same. But it's the whole hillside." He pauses. "It's a big one, Anna. Whatever it is. Tell him."
+"All of them. At once. A minute ago. They were running and talking all down the valley and they stopped, every one, at the same moment, like a man holding his breath." He's speaking very carefully, as if each word had to be set down where it would bear weight. "I have never seen this. I've seen the weir pool go still before a pulse. This is the same. But it's the whole hillside." He pauses. "It's a big one, Anna. Whatever it is. Tell him."
 
 She tells him. She takes the receiver away from her mouth and says into the KITCHEN phone, as flatly and clearly as she can, "Ben. Zamir says it's a big one. The springs have stopped," and on the wire she hears Ben say *copy* and something else that the hiss eats.
 
@@ -240,11 +240,11 @@ On the KITCHEN line Ben says something about the arm. On the wall the clothes pe
 
 The gauge house jumps.
 
-It jumps the way a table jumps when someone strikes it hard from below. Anna feels it in her breastbone and her teeth, a single enormous press, and the lamp swings on its hook and the window cracks across from corner to corner with a sound like ice, and the mugs go off the plank and break on the floor, and the clothes peg flies off the wall. On the KITCHEN line there's a wide flat roar, and the wire going white with hiss, and then nothing. On the HANGAR line there's a crack, and a sound like a wave breaking in a cave, and Rustam's voice, very far from the phone, shouting.
+It jumps the way a table jumps when someone strikes it hard from below. Anna feels it in her breastbone and her teeth, a single enormous press, and the lamp swings on its hook and the window cracks across from corner to corner, and the mugs go off the plank and break on the floor, and the clothes peg flies off the wall. On the KITCHEN line there's a wide flat roar, and the wire going white with hiss, and then nothing. On the HANGAR line there's a crack, and a sound like a wave breaking in a cave, and Rustam's voice, very far from the phone, shouting.
 
 Then the KITCHEN line is dead. There's no hiss on it now, and no hum. She says *Ben*, and *Bathtub, gauge house*, and *Ben*, and there's nothing in her ear at all, the perfect blank silence of a wire with nothing on the other end.
 
-On the HANGAR line, Rustam comes back to the phone. She can hear him breathing like a man who has been running uphill.
+On the HANGAR line, Rustam comes back to the phone. She can hear him breathing.
 
 "The pool," he says. "The pool came up. It came up over everything, over the table, I was on the wall, I held the stove. Then it went back. It went back down the hole very fast, like a bath, like when you pull the plug." He stops. His voice is shaking. "She was at the edge with her microphone. I had her by the coat. My coat, she was wearing it. I held on. It came off her."
 
