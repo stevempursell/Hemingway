@@ -55,3 +55,6 @@
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 3 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — second reading (2027-01-01)
+- **SR1** Continuity: Anna's first reading was from the wooden step downstream (Ch. 1), not the weir.
