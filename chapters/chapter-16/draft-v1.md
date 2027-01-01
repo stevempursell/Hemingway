@@ -4,7 +4,7 @@ The Ministry divers find her on the second day.
 
 Anna isn't there when it happens. She's in the gauge house with her loggers, because the river is still doing things she needs to write down, and Leena comes to the door at a little after two in the afternoon with her hat in her hands and says, "They've found her," and nothing else, and waits.
 
-They walk up to the adit together. Everybody is there, or seems to be: the contractors in their orange overalls standing in a loose crowd by the cylinder racks, the cook with his apron on, Galina with her binder held against her chest like a shield. Dilya is by the barrier with Pasha, who is in a wheelchair from the clinic in Beloretsk that he refuses to admit he needs, with a blanket over his knees and his face turned toward the tunnel. Ben and Zamir stand a little apart from everyone.
+They walk up to the adit together. Everybody is there, or seems to be: the contractors in their orange overalls standing in a loose crowd by the cylinder racks, the cook with his apron on, Galina with her binder. Dilya is by the barrier with Pasha, who is in a wheelchair from the clinic in Beloretsk that he refuses to admit he needs, with a blanket over his knees and his face turned toward the tunnel. Ben and Zamir stand a little apart from everyone.
 
 It takes a long time. The rescue team are careful people, very quiet, in black drysuits with the Ministry's crest on the shoulder, and they come up out of the tunnel slowly, four of them, with the stretcher between them in a gray bag. Anna has seen a body before. Her grandfather, in the front room in Pinsk, with the mirrors covered. This isn't like that; this is a shape, and the shape is too small.
 
@@ -32,7 +32,7 @@ Anna thinks about it. There's a thing people do at a time like this, she knows, 
 
 "It's what I can do," Anna says.
 
-Leena looks at her for a long moment, and then nods, as if that were an answer she'd expected, and puts her hat back on.
+Leena looks at her, and then nods, and puts her hat back on.
 
 "Come and eat something first," she says. "And then go and do it."
 
@@ -48,7 +48,7 @@ Dilya finds the frame. She has already found it, Anna can tell; she goes straigh
 
 Anna leans in.
 
-It's the same piece of wall. She doesn't need anybody to tell her that. The folds of the surface run the same way in both pictures, the same long lazy curves, like the grain in a plank, and the seam goes up the middle of both at the same angle, and at the foot of it, on the right, the same ledge with the same yellow shape lying on it, Kefir, holding his piece. On the left, at the foot of the seam, the notch. On the right, where the notch should be, a patch of the wall a shade paler than the rest. It's raised a little. It's the shape of the notch, exactly. If she half closes her eyes she can see the notch inside it, like the outline of a picture that has been taken down from a wall.
+It's the same piece of wall. She doesn't need anybody to tell her that. The folds of the surface run the same way in both pictures, the same long lazy curves, and the seam goes up the middle of both at the same angle, and at the foot of it, on the right, the same ledge with the same yellow shape lying on it, Kefir, holding his piece. On the left, at the foot of the seam, the notch. On the right, where the notch should be, a patch of the wall a shade paler than the rest. It's raised a little. It's the shape of the notch, exactly. If she half closes her eyes she can see the notch inside it, like the outline of a picture that has been taken down from a wall.
 
 "It's the same place," Dilya says. "I lined them up on the ledge."
 
