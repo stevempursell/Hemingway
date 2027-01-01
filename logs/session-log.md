@@ -125,3 +125,8 @@
 
 ## 2026-12-28 — Ch. 11 tape on rock
 - Author's note: the builder's tape is screwed to rock (Ch. 8, 10) but Ch. 11 marked "the wood". Changed to "the rock" in both places it occurred (AN1). Reader and EPUB (2026-12-28) rebuilt.
+
+## 2027-01-01 — Thirty cold reads and the top three fixes
+- Thirty AI reader profiles read the 2026-12-28 text; report linked in canon-decisions. Author's card: "Top three fixes".
+- Applied in place: new short scene in Ch. 20 (CR1), speaker size and Anna's guess in Ch. 10 and 11 (CR2), 90 cuts of comparisons and stock gestures across Ch. 2–20 (CR3). Prologue and Ch. 1 untouched. Reader and EPUB (2027-01-01) rebuilt.
+- Not applied: the report's other recommendations and its continuity list, including the speaker box (bolted to the sub in Ch. 11, left on the ledge in Ch. 14).

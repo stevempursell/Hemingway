@@ -126,3 +126,5 @@ Details in `editorial/arc-plan-ch11-20.md` and each chapter's `draft-v1-notes.md
 | Ben's family | One brother, in Duluth, sells boats. The sister in Norfolk is cut | proposed (2026-12-24) | Ch. 5, 20 |
 | Maya's bottle | Pasha means to pay the cook the bottle Maya lost on the chocolate bet | proposed (2026-12-24) | Ch. 17 |
 | Fetching from the village | A truck goes to Nurgali for people's things on the evening of Day 17; Anna has been wearing Leena's jumper since the pulse | proposed (2026-12-24) | Ch. 16 |
+| The painted flood line | Third week of October: Ilgiz paints blue strokes at the 1957 water level from the post office toward the mosque, working from Zamir's stories; a household moves its potatoes from cellar to loft. He has timed his aunt's milking at 11 min 4 s. Ben sees it, says nothing official and offers hull paint | proposed (2027-01-01) | Ch. 20 |
+| The speaker | About the size of a coffee can, from Maya's case; Anna's untested guess is that the hum climbs like a child on a swing | proposed (2027-01-01) | Ch. 10, 11 |

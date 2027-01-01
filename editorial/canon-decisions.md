@@ -112,3 +112,11 @@ Plan: `editorial/revision-plan-reader-test-2026-12-24.md`. Recorded as each card
 | ID | Decision | Source | Scope |
 |---|---|---|---|
 | RT8 | Ch. 16: Leena asks for Anna's first-week water, with no wording that points back to Timur's bottles; Anna's fear of the notebook no longer contradicts Ch. 19 | Author chat 2026-12-24 | Ch. 16 |
+
+**Thirty cold reads (2027-01-01).** Report: https://claude.ai/artifact/DX6XSxRa92Y4whLcHsZHfH. Card: "Top three fixes" (payoff beat near the end, speaker made believable, comparisons and gestures pruned).
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| CR1 | The resistance gets one visible result before the rig arrives (Ch. 20). The writer's version: the 1957 flood line painted through Nurgali from Zamir's stories, and Ben keeping quiet about it. **Proposed; awaiting his read** | Card above | Ch. 20 |
+| CR2 | The speaker is coffee-can size from Ch. 10 on. Anna offers a guess (a swing) for why a small push may be enough; it stays a guess | Card above | Ch. 10, 11 |
+| CR3 | Comparisons and stock gestures pruned across Ch. 2–20 | Card above | Ch. 2–20 |
