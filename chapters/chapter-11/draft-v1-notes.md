@@ -56,3 +56,6 @@ Over the 4,000 guide. S2 carries the chapter's beat (the sub, the hatch, the fea
 
 ## In-place edits — author note (2026-12-28)
 - **AN1** Continuity: the builder's tape is screwed to the rock (Ch. 8, Ch. 10), so the pencil marks go on "the rock", not "the wood". Same slip in two places: the ladder of marks at the pool's edge, and Ben marking the level during the watch. Word count unchanged.
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR1** Author card ("Top three fixes"): the speaker's size now matches Ch. 10.
