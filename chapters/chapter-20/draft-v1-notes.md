@@ -52,3 +52,4 @@
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR1** Author card ("Top three fixes"): new short scene before the rig arrives. Ben finds the 1957 flood line painted through Nurgali from Zamir's stories, and Ilgiz has timed the milking. Ben keeps quiet about it. New incidental facts are in the continuity ledger.
+- **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.

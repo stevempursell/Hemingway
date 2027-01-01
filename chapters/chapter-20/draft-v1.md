@@ -72,7 +72,7 @@ He doesn't say anything. He can't think of anything to say that isn't on the lis
 
 "I know," she says. "Ring me anyway."
 
-She goes past him to the door. Halfway there she stops by the Bathtub and looks at its side, at the little blue cartoon wave under the lacquer, and puts her hand on it for a moment, flat.
+She goes past him to the door. Halfway there she stops by the Bathtub and looks at its side, at the little blue cartoon wave under the lacquer, and puts her hand on it, flat.
 
 "I sent Pasha a photograph of it," she says. "He's put it on his wall at the hospital. The nurses think he's mad."
 
@@ -140,7 +140,7 @@ The phone on the desk rings, and it's the gatehouse at the bridge, and the man t
 
 He doesn't go straight away. He sits for a moment longer in front of the screens.
 
-The middle screen shows the hum. He has had it set up that way on purpose, so that it's the first thing anyone sees: a long slow band of color scrolling from right to left, the way it scrolled on Maya's laptop in the first week, with the eleven-minute swell coming up through it at regular intervals like a slow tide coming in. The array hears it beautifully. Better than anything they had. He can see the shape of each rise, the long slow climb and fall, so clearly that some nights, when he's on late, he sits here and watches it the way he used to watch the sea from a bridge wing, not thinking about anything.
+The middle screen shows the hum. He has had it set up that way on purpose, so that it's the first thing anyone sees: a long slow band of color scrolling from right to left, the way it scrolled on Maya's laptop in the first week, with the eleven-minute swell coming up through it at regular intervals. The array hears it beautifully. Better than anything they had. He can see the shape of each rise, the long slow climb and fall, so clearly that some nights, when he's on late, he sits here and watches it the way he used to watch the sea from a bridge wing, not thinking about anything.
 
 The box is still on the ledge. He's seen it. A Bergen diver took a camera down on a pole on the first array dive, as far as the edge of the chamber and no further, and in the footage, small and gray at the foot of the wall, there's the coffee can on its hose clips, and behind it, faint, a green light, blinking. Kefir is gone from the ledge. Kefir's flake went to Frankfurt in a sealed case, recovered on a dive he authorized, in writing, on page twenty-two. Nobody cut anything to get it. There was no climb when the flake came off the ledge, and no pulse. It's in the log.
 
