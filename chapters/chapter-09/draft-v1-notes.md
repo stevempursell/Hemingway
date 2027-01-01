@@ -67,3 +67,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — reader-test plan (2026-12-24)
 - **RT1** Cut the repeated explanation of wave cancelling (Ch. 7 keeps it)
+
+## In-place edits — thirty cold reads (2027-01-01)
+- **CR-P** Author card ("Top three fixes"): 1 comparison or stock-gesture cut; no change of event or fact.
