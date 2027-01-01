@@ -82,7 +82,7 @@ There's only the one pair of headphones on the line, and after a moment's wordle
 
 At first there's only hiss, and Anna's heart sinks. Then Dilya turns a knob on the box, and the hiss drops away, and through it, small and close and astonishingly clear, comes the Bell.
 
-She has never been there. She knows it from the green map on Ben's screens: a round bubble with a dot in it labeled PASHA. Now she can hear it. Water dripping somewhere into water, a slow, irregular plink, like a tap left running in an empty house. The pool slapping lazily against rock as it rises and falls. Under that, close, is the hum, deep and full and slow, much nearer than the faint thread at the river, rising and holding and falling away. And once, very faintly, in the middle of it all, a man coughing.
+She has never been there. She knows it from the green map on Ben's screens: a round bubble with a dot in it labeled PASHA. Now she can hear it. Water dripping somewhere into water, a slow, irregular plink. The pool slapping lazily against rock as it rises and falls. Under that, close, is the hum, deep and full and slow, much nearer than the faint thread at the river, rising and holding and falling away. And once, very faintly, in the middle of it all, a man coughing.
 
 Maya's hand finds Anna's wrist and grips it.
 
@@ -110,7 +110,7 @@ Nobody says anything until the water has stopped moving.
 
 "I heard it."
 
-Dilya is already reaching for the wires. Her hands are not quite steady. She takes the line off her logger and puts it back on the Kitchen phone, and screws it down, and cranks the handle, hard, three times, and holds out the receiver, and for a long moment there's nothing in it at all.
+Dilya is already reaching for the wires. Her hands are not quite steady. She takes the line off her logger and puts it back on the Kitchen phone, and screws it down, and cranks the handle, hard, three times, and holds out the receiver, and at first there's nothing in it at all.
 
 Then, small and hoarse and very close: "Did you get it?"
 
@@ -136,7 +136,7 @@ That last part frightens her, and she has been honest about it. The only warning
 
 At four Leena comes in with a tray.
 
-She has brought soup in two enamel mugs, and bread, and a little dish of salt, and a sprig of her basil laid on top of the bread like a decoration on a cake. She puts it on the shelf beside Anna's papers, and gives a mug to Maya on her stool, and stands with her hands in the pockets of her lab coat looking at Anna's page.
+She has brought soup in two enamel mugs, and bread, and a little dish of salt, and a sprig of her basil laid on top of the bread. She puts it on the shelf beside Anna's papers, and gives a mug to Maya on her stool, and stands with her hands in the pockets of her lab coat looking at Anna's page.
 
 "I won't ask," she says. "I won't understand it."
 
