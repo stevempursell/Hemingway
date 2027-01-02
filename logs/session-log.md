@@ -143,3 +143,7 @@
 
 ## 2027-01-02 (later) — Chapter 1
 - Author: "You can change Ch 1 now." Ch. 1 draft v2: 4,071 to 3,311 words, plus one short addition at intake (proposed). `approved-draft.md` untouched; both build tools now prefer a draft newer than the locked one. Book total 72,438 words. Reader and EPUB rebuilt.
+
+## 2027-01-02 (night) — New action scenes
+- Author: "I'm thinking total length. We might need more action". Four scenes proposed; he chose 1, 2 and 3 (AS1–AS3).
+- Drafted in place in Ch. 2, 14 and 19, with joins in Ch. 4 and 8. Independent review by a fresh reader; fixed the slab gap, dive gear, line trap, stalled car and timeline. 72,438 to 76,140 words. Reader and EPUB rebuilt.

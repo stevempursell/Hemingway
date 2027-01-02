@@ -127,3 +127,12 @@ Plan: `editorial/revision-plan-reader-test-2026-12-24.md`. Recorded as each card
 |---|---|---|---|
 | PC-L3 | **Ch. 1 may be changed.** Replaces the Ch. 1 restriction in L3. The Prologue stays locked | Author chat 2027-01-02: "You can change Ch 1 now" | Ch. 1 |
 | PC-CH1 | At intake Anna signs a form: every river measurement belongs to Deka, is entered the same day, and is kept nowhere else. Her napkin breaks it. **Proposed; awaiting his read** | Writer, draft v2 | Ch. 1; consistent with Ch. 4, 15, 18, 19 |
+
+## 2027-01-02: New action scenes
+Author: "I'm thinking total length. We might need more action". Card: "Scenes 1, 2 and 3". Proposal: https://claude.ai/artifact/6tpgZNSn9wKq2tGmuTjwmY. The events are approved; **the wording and details await his read.**
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| AS1 | Ben and Pasha dive to the Bell on Day 4; Ben is trapped on the way back and Pasha saves him | Card above | Ch. 2, 4, 8 |
+| AS2 | Pasha's rescue is on the page. Dilya leads (O6 stands); Ben helps at the slab | Card above | Ch. 14 |
+| AS3 | Zamir leaves the valley past a closed road, by the ford, with Anna's notebook. Where he goes stays unstated | Card above | Ch. 19 |

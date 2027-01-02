@@ -46,3 +46,8 @@
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 7 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — new action scenes (2027-01-02)
+Author's card: "Scenes 1, 2 and 3" (AS1–AS3). Independent review by a fresh reader; its fixes are applied.
+- **AS2** New closing scene: Dilya brings Pasha out through the slab, which has slipped since Ben's return; Ben helps. Nobody is listening for the hum. Pasha asks about Maya and isn't answered, so his line about the sun in Ch. 15 stands. The chapter no longer ends on Ben's hands over his face.
+- Word count: 3,177 to 4,438.

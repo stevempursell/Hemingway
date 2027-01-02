@@ -94,7 +94,7 @@ It's a squat iron box on legs with a flue pipe going up into a crack in the ceil
 
 At the far end of the chamber the floor tips down into water.
 
-The sump lies still in a slot in the rock about as wide as a garage door, with the flat, lightless black of water that has never had the sun on it. The guideline goes into it from a steel stake, and beside the guideline runs the field-telephone wire, orange and thin, down through the black for a hundred meters of flooded passage to the Bell, where Pasha's relay sits on a ledge in a pocket of air and keeps the Lampshells talking to the Kitchen through rock that radio can't get through. Ben has dived that passage more often than anyone else on site, which is to say a handful of times. As cave dives go it's an easy one, a straight run through a stone throat with the ceiling on your back, and he hasn't enjoyed it once.
+The sump lies still in a slot in the rock about as wide as a garage door, with the flat, lightless black of water that has never had the sun on it. The guideline goes into it from a steel stake, and beside the guideline runs the field-telephone wire, orange and thin, down through the black for a hundred meters of flooded passage to the Bell, where Pasha's relay sits on a ledge in a pocket of air and keeps the Lampshells talking to the Kitchen through rock that radio can't get through. Ben has dived that passage more often than anyone else on site, which is to say a handful of times. As cave dives go it's an easy one, a short run through a stone throat with one bend in it and the ceiling on your back, and he hasn't enjoyed it once.
 
 He's on his knees by the launch rack, checking the hinges on Babushka's shell, when Dilya says, "We have a visitor."
 
@@ -166,6 +166,74 @@ Dilya is already unpacking the logger. "She's right about Pasha," she says.
 
 ***
 
+The relay drops out a little after two.
+
+It has done it twice already this week, for a few seconds each time. This time Dilya counts a full minute before the line on her screen comes back, and then it goes again and stays gone. She looks at the orange wire where it slides into the sump, and then at Ben.
+
+"It's not my end," she says.
+
+"I didn't say it was."
+
+"You were about to."
+
+So it's the joint at the far end, the one Pasha made in June, and if it does that on Saturday there will be two machines on the wrong side of it with nobody to tell them which way is home. Ben looks at the black water for a moment. Then he goes to get his suit, and Pasha, who has been listening from the top of the slope, already has his half on.
+
+It goes well on the way in. Pasha leads, because he's faster and because he likes to, and Ben follows the two green smudges of his fins down the drop from the Kitchen and along the level stretch with the guideline running through his left hand. At the narrows, where the floor comes up and the walls come in, his cylinders tap the roof once, politely. Then the passage opens, and there's a ceiling over his head with air under it.
+
+The Bell is about the size of a garden shed, if the shed were made of wet rock and half full of water. There's a shelf with the relay on it, and the gray cache box, and a blanket in a plastic bag. Pasha hauls himself out and sits with his legs hanging and his mask pushed up, as pleased as a man on his own front porch.
+
+"I'd rent this," he says. "For the right price."
+
+The joint is green with corrosion. There isn't enough wire to cut it back and make a new one, so Ben braces his feet against the shelf and hauls on the line until a few meters of slack come up out of the water, wire and guideline together, clipped side by side as they've been since May. He holds the torch. Pasha strips and twists and tapes, and rings the Kitchen, and Dilya says that the relay's back and so, unfortunately, is Pasha.
+
+They leave the slack coiled on the shelf. Neither of them thinks about where it came from.
+
+Pasha goes first again, and that's the trouble with following anybody through a cave, that you swim home through what he kicked up. Ten meters from the Bell, Ben's light is a brown glow with nothing in it. It doesn't worry him. He shuts his eyes, because it's easier than looking at it, and makes a ring of his finger and thumb around the line, and lets it take him home.
+
+It takes him to the left. There's a bend just before the narrows, and he thinks he's in it, and keeps going. The floor comes up under his chest, which is the narrows, and that's right too. He's in as far as his hips when his cylinders hit the roof, hard this time, and stop him dead.
+
+He opens his eyes, and it makes no difference. There's the brown glow, right up against the glass, and nothing in it. He puts out his right hand to feel for the wall and the wall is at his elbow. He feels ahead. The line goes on, tight as a wire, into a crack he could just about get his fist in.
+
+He understands it all at once then. They pulled the slack through from this side, and the line went tight across the inside of the bend and slid in under the edge of the wall, where nothing bigger than a line can go, and he has followed it in like a dog on a lead. The passage is somewhere to his right, wide open, an arm's length away through solid rock.
+
+*Back up*, he thinks, and pushes, and a hose pulls tight across his shoulder and holds him.
+
+He pushes again, harder. It holds harder.
+
+His breath goes roaring past his ears in both directions, much too fast, and he knows what that's costing and can't read the gauge to see it. His arms are stretched out ahead of him and there's no room to bring them back. He tries to roll and his shoulders stop him. He hears himself make a noise into the regulator, a thin sort of hum, and it frightens him worse than the rock does.
+
+He makes himself stop moving. It's the hardest thing he has done in some years. He lies there, with the hill on his back, and tries to think about it as a job. There's a hose behind his head, and there's a spike of rock in the roof, and the one has gone over the other like a coat on a peg. Every time he backs up he hangs it tighter. Somebody needs to reach round and lift it off. He could do that in a second, if he had an arm.
+
+Something takes hold of his ankle.
+
+He very nearly kicks it. Then it squeezes, twice, and waits, and squeezes twice again, and it's a hand.
+
+He goes limp. The hand lets go and comes up his leg to his belt, and gets a grip there, and then it does the one thing he isn't ready for, which is to shove him forward, farther in. His mask grates on the rock. Everything he has wants to fight it. He shuts his teeth on the mouthpiece and lets himself be pushed, and behind his head fingers are working along the cylinders, and the hose goes slack, and something flicks it, and it's gone. Then the belt pulls. He goes backward over the floor of the crack on his belly with grit ticking along his mask, a little, and a little more, and his hips are out, and his elbows, and then he's hanging in open water with somebody's arm locked through his, being towed up a slope toward a smear of yellow light.
+
+In the Kitchen he gets his chest onto the stone and spits the regulator out and lies there. Beside him Pasha is sitting in the shallows with his hood back, blowing like a horse.
+
+"You weren't behind me," Pasha says, when he can. "I got out, I said something very funny, and you weren't there."
+
+Dilya is standing over both of them. She has one boot in the water. "I told him to wait while I got a fresh set on him," she says. "He went in on what he had left."
+
+"And back," says Pasha.
+
+"About."
+
+Ben rolls over and looks at the roof. It's a very good roof, a long way up. His legs are shaking, and he lets them do it where they are, under the water, where nobody has to see. "What was it?" he says. "The funny thing."
+
+Pasha thinks. "I've forgotten it now."
+
+"The line's gone under the wall. We did it. When we pulled the slack."
+
+"I know. I found it coming back for you. Going out I had the clean water, I never even looked at the line." Pasha wipes his nose on the back of his glove. "I should have looked. I'll go in tomorrow with a bolt and pin it back where it lives. You owe me a lunch."
+
+"Lunch is free."
+
+"Then two lunches," says Pasha.
+
+***
+
 The hangar is a white fabric shed on a steel frame at the end of the terrace, and in the evenings, with the work lights on inside, it glows on the hillside like a paper lantern. Ben likes it in there after dinner. It smells of epoxy and wet rope and the coffee he's not supposed to make on the soldering bench.
 
 He's at the go/no-go board with a marker. It's a whiteboard on wheels, covered in his handwriting and Dilya's corrections of his handwriting, with a column for each Lampshell and a row for every system that can kill a machine a long way from home. Most of the boxes are green now. Tolstoy's port thruster is red. He looks at the red box for a while, then puts his coffee down on the largest flat surface in the hangar, which happens to be a canvas tarp stretched over a one-person submersible that somebody at Deka headquarters bought from a brochure and that nobody on this site has any intention of getting into. It makes a good table. It's the right height.
@@ -178,7 +246,7 @@ He didn't hear her come in; people usually don't. She moves the way some officer
 
 "How is it?" She nods at the board.
 
-He tells her, more than she needs to know, because she asks good questions and listens to the answers, which is rare enough in a boss that it still surprises him. Tolstoy's thruster is in eleven pieces on the bench behind them, and there isn't a spare this side of Ufa. The hydrologist's sensor is on Babushka, plumbed in under the hinge, and Dilya intends to keep it when this is all over.
+He tells her, more than she needs to know, because she asks good questions and listens to the answers, which is rare enough in a boss that it still surprises him. Tolstoy's thruster is in eleven pieces on the bench behind them, and there isn't a spare this side of Ufa. The hydrologist's sensor is on Babushka, plumbed in under the hinge, and Dilya intends to keep it when this is all over. The relay has a new joint. He tells her that, and doesn't tell her how he came home from fixing it.
 
 "Dr. Morozova came down herself?"
 
@@ -195,6 +263,8 @@ He thinks about it honestly, because she means it honestly. "A better seal suppl
 "I'm not asking for a wish list." She turns from the board to look at him directly. She's a few inches shorter than he is and it never seems to matter. "I'm asking whether you'd tell me if we weren't good for Saturday. I can buy machines. What I can't buy is somebody who knows when not to send them down. I'd like to know I have that."
 
 It's a nice thing to say, and it works on him, and he knows it's working. Admirals have flattered him. The difference is that when Eva says it, he has the strong impression that she's said it because it's true and useful to her, and that she's watching to see whether he understands both halves of that.
+
+He thinks about the hand on his ankle. That was a diver, he tells himself. She's asking about the machines.
 
 "You'd know," he says.
 
