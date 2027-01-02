@@ -86,9 +86,51 @@ Then he walks back along the top of the weir in the dusk, slowly, with his hands
 
 ***
 
+There isn't much to take. Zamir puts his razor and a loaf in a bag, and buttons the two blue books from the dresser drawer inside his jacket, against hers and the one that was there already, and locks the door, and leaves the curtains as they are, because a house with its curtains drawn looks as if somebody has something to hide. It's past midnight. On the way down the lane he stops the Niva and walks back three houses, in his socks so as not to start the dog, and sets a jar of honey on Fanis's step. He said Sunday. It's Sunday by an hour or so.
+
+When he straightens up there's a face at the dark window. Neither of them waves.
+
+He drives without lamps. There's enough moon, and he has been driving this road since before it was paved. It follows the river down out of the valley, and there's no other, and at the last bend below the village he switches off and lets the car roll to a stop under the alders, because a small red light has come on in the middle of the road, and brightened, and dimmed. Somebody is smoking.
+
+The river is loud here, on his side of the road, and he's grateful to it. He gets out and goes forward along the verge, a tree at a time. A gray car is parked across both lanes. Two young men are leaning on it with rifles on their backs, sharing the cigarette, and one of them is complaining about his boots. Behind them the road runs straight for half a kilometer, and all the way down it, nose to tail and dark, there are trucks.
+
+They'd be polite. He's fairly sure of that. They'd ask an old man where he was going at one in the morning, and ask him to open his jacket. They would look at the blue books and see a language they couldn't read. But hers is in Russian, in pencil, with the times down the margin, and a child could see what it was.
+
+He goes back to the car.
+
+There was a ford here before there was a bridge. His grandfather took the carts over it, and it's still on his maps, or it was until he carried his maps up to Sokolov's office in a tube: a gap in the alders, a shelf of gravel, and on the other side a forestry track that goes up over the ridge. In a dry September it comes to a man's knee. He lets the Niva down the bank in neutral, on the handbrake, because the other one has lamps on it. Only when he's at the edge, with the noise of the river to cover it, does he start the engine, and then he sits and looks at the water, and sees that it's a good deal more than a man's knee.
+
+It would be. He opened the doors himself. Four gates, and every spring on that hillside is running down to this gravel in the dark, and he told a woman from the Ministry to her face that it was nothing, that it was only a big stream.
+
+First gear, he thinks. Don't stop.
+
+The river takes hold of the wheels at once. He keeps the nose a little upstream and his foot steady, and the gravel goes by under him, lurching, and the water comes up the door with a noise like somebody dragging a sack along it. It's over the sill. It's round his ankles, and it's so cold that he laughs. He's past the middle, he's watching the black gap in the trees on the far bank get bigger, when the front wheel drops into a hole that was never there in his grandfather's day, and the bonnet goes down, and a wave slaps up through the grille, and the engine coughs and stops.
+
+It's astonishing how loud the river is without it.
+
+The Niva leans. He feels the back end lift, and swing a hand's width downstream, and touch again. He has his fingers on the key when a light comes on among the alders behind him.
+
+It's a torch. It goes along the bank, slowly, and out over the water, and back. They've heard something, or one of them has walked down here on account of his boots. Zamir takes his hand off the key. He unbuttons his jacket, and gets the books out, hers first, and wedges them up behind the sun visor. The water is over his shins. It's only an old man's car, green, in a river, at night, with the lamps off. He thinks that if he were a stone he would look very much like this.
+
+The car shifts again, farther this time. There's a deep place below the ford where they used to swim the horses.
+
+The torch comes back along the water. It touches the tailgate, or he thinks it does.
+
+Then up on the road, one of the trucks starts. It coughs and catches and roars, some driver who has had enough of sitting in the cold and wants his heater, and a voice shouts at him, and another one starts up behind it. The torch swings round toward the noise.
+
+Zamir leaves it in first, and takes his foot off the clutch, and turns the key. His father taught him that too. The engine doesn't fire, but the starter takes hold of the wheels and drags the whole car forward, groaning, by the width of a hand. He does it again. He says a word to it that his grandmother used on goats. On the third try the front wheel finds the edge of the hole, and something under the bonnet coughs, and dies, and coughs, and catches.
+
+He doesn't wait to see who has heard. He puts his foot down and the wheel climbs, and slips, and climbs, and the whole car comes up out of the hole with the river pouring off it and goes at the bank like an old dog at a flight of stairs. Then there are branches against the glass and the track under him, tilting uphill. He goes on without lights until the trees have closed behind him and he can't hear the trucks.
+
+There he stops and opens both the doors, and lets the river out.
+
+It takes some time. He sits with his boots full and his teeth knocking together and takes the books down from behind the visor and feels them all over, the corners and the spines. Hers has a damp thumbprint on the cover. It's his. He dries it on the one part of his shirt that will do for the purpose, and buttons all four of them up again, and pulls the doors shut, and drives on up the hill.
+
+***
+
 The trucks come before dawn.
 
-She wakes in the dark in the little room in the prefab where she has slept since the pulse, with the walls trembling faintly and a grinding of heavy engines in low gear coming up the track from the bridge. Through the gap in the curtain she can see lights, a lot of them, moving in a line along the river and then turning in at the gate.
+Anna wakes in the dark in the little room in the prefab where she has slept since the pulse, with the walls trembling faintly and a grinding of heavy engines in low gear coming up the track from the bridge. Through the gap in the curtain she can see lights, a lot of them, moving in a line along the river and then turning in at the gate.
 
 There are eleven trucks. She counts them later, from the canteen window, when it's light. Gray, unmarked, with canvas backs, and a gray four-by-four at the front and another at the back, and they park in a row on the flat ground beyond the cylinder racks, beside the white H, and the men get down out of them and form up in the gray morning in a way she has only seen in films. They wear gray too, gray jackets and trousers and caps, with a small patch on the shoulder, a stylized mountain in white, and the word GRANIT under it in Latin letters, the patch the young man at the gate has worn all summer. They have rifles. The rifles are slung, muzzle down, and nobody points them at anything.
 
@@ -156,7 +198,7 @@ Anna drinks the tea.
 
 "And?"
 
-"It's empty. The door's locked and the curtains are open and there's nothing on the table. And his car's gone." Leena turns her mug in her hands. "The old man three houses down told her he left on Saturday night. Late. He didn't say where." She looks at Anna. "Did you know?"
+"It's locked up, and his car's gone." Leena turns her mug in her hands. "The old man three houses down told her he left on Saturday night. He didn't say where." She looks at Anna. "Did you know?"
 
 "He said he'd be gone for a while."
 

@@ -69,3 +69,8 @@
 - **PC4** Collecting the phones: the procedure halved, the people kept.
 - **PC5** The search of her room shortened up to the notebook.
 - Word count: 3,877 to 3,668.
+
+## In-place edits — new action scenes (2027-01-02)
+Author's card: "Scenes 1, 2 and 3" (AS1–AS3). Independent review by a fresh reader; its fixes are applied.
+- **AS3** New Zamir scene between the weir and the trucks: the road is closed, he takes the ford with the notebook. Breaks the chapter's single viewpoint, as the proposal said. "She wakes" is now "Anna wakes"; Leena's report of the empty house shortened.
+- Word count: 3,668 to 4,798.
