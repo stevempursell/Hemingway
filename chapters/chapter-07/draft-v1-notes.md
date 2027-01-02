@@ -68,3 +68,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC2** Description of the recording shortened; Ch. 6 showed it live.
 - **PC3** Second description of the gauge house cut (Ch. 3 has it).
 - **PC4** The wait between the second pulse and Ben's sonar shortened.
+- **PC5** Wave lesson trimmed.
