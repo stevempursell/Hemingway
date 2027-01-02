@@ -78,7 +78,7 @@ He lays it all out on the tarp over the submarine, because it's still the bigges
 
 He tells it as simply as he can. He has given a great many lectures to rooms that weren't listening, and he has learned that when people are listening, the less you say the better. He shows them the slow line climbing under the jumps on the tape. He lays Dilya's strip over his father's plan, so they can see where the cave swings close under the end of the gallery, and lets them read the one word there for themselves.
 
-"They built it to take the water away," he says. "When the water rose, it came through the rock there, into the gallery, and ran out into the side valley. And when they closed the station, they shut the gates." He puts his finger on the line in the gray book, the column of routine closures. "Nobody thought about it. Why would they? The station was empty. Since then the water has had no way out at that end. The springs in the side valley have been dry since the day those gates went down."
+"They built it to take the water away," he says. "When the water rose, it came through the rock there, into the gallery, and ran out into the side valley. And when they closed the station, they shut the gates." He puts his finger on the line in the gray book, the column of routine closures. "Nobody thought about it. Why would they? The springs in the side valley have been dry since the day those gates went down."
 
 "I've seen them," Anna says, quietly. She's looking at the plan. "On the station map. It's all hatched gray up there."
 

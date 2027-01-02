@@ -79,3 +79,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **PC5** Packing up shortened.
 - **PC6** The drive up the side valley shortened.
 - **PC7** Hangar meeting: Zamir no longer re-explains what the reader watched him work out.
+- **PC8** Hangar meeting: the same, continued.
