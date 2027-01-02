@@ -62,3 +62,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** Opening inventory of what works and what doesn't cut to one paragraph.
