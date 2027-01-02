@@ -78,3 +78,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **PC1** The walk down the adit cut.
 - **PC2** The wire splice: fewer steps, same scene.
 - **PC3** The telephones introduced in half the space.
+- **PC4** Anna's calculation shortened to what can go wrong.

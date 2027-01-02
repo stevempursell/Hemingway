@@ -130,9 +130,7 @@ Anna has the shelf, and she has cleared Zamir's dead instrument off it, carefull
 
 She has been working since noon.
 
-It isn't hard, the idea of it. The difficulty is the doing. She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to work out how it would have looked a little further on, in the chamber, where it starts, which is a guess, though a better one than anybody else here could make. She has to turn it upside down. She has to work out how loud the answer must be, and how long it has to last, and most of all when it has to start, because a cancellation that arrives a fraction late only adds a second pulse to the first.
-
-That last part frightens her, and she has been honest about it. The only warning they get is the hum rising, and it rises for a few minutes every time before the pulse comes. If the emitter is listening for that rise and starts its answer at the right point in it, it may work. If it starts at the wrong point, it'll make things worse.
+She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to turn it upside down. And she has to work out when it starts, because an answer that arrives a fraction late only adds a second pulse to the first. That last part frightens her. The only warning they get is the hum rising, for a few minutes, every time before the pulse comes. If the emitter starts its answer at the right point in that rise, it may work. If it starts at the wrong point, it'll make things worse.
 
 At four Leena comes in with a tray.
 
