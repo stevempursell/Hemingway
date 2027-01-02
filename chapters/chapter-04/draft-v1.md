@@ -40,7 +40,7 @@ At nine her phone buzzes on the bench, and it's a message from somebody called S
 
 ***
 
-She has never been inside a mountain. She has been under a great many things, bridges and weirs and the concrete aprons of dams, up to her chest in water that was going somewhere in a hurry, and once, in her second year of graduate school, trapped for an afternoon under an overturned rowboat in a flooded alder wood while a thunderstorm went over, which she still counts among the happiest afternoons of her life. But the marshes she grew up in lie flat, and their water is all on top. Nothing at home ever went down.
+She has never been inside a mountain. She has been under a great many things, bridges and weirs and the concrete aprons of dams, up to her chest in water that was going somewhere in a hurry. But the marshes she grew up in lie flat, and their water is all on top. Nothing at home ever went down.
 
 Adit 3 goes down. It goes in level at first, past the blue door with its keypad, under a ceiling of steel arches and new mesh, and then it bends and tips and starts to drop, and the air changes. It goes cool and still and smells of wet stone and old iron, and the sound of her own boots comes back at her from the walls a little late. She keeps one hand lightly on the mesh as she walks, because she wants to feel the rock. It's wet everywhere, a film of water moving so slowly over the limestone that it shines, and when she lifts her hand to her face her fingertips smell of chalk.
 
