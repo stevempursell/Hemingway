@@ -64,3 +64,4 @@
 
 ## In-place edits — slow stretches (2027-01-02)
 - **PC1** The comment on Sokolov's honesty cut so Eva's news arrives at once.
+- **PC2** The weir: what the notebook is worth said once.
