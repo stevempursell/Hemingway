@@ -48,3 +48,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — slow stretches (2027-01-02)
 - **PC1** The rowboat memory cut from the walk in.
+- **PC2** The walk down the adit cut to one paragraph; Ch. 2 has just shown the same tunnel.
