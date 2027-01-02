@@ -196,3 +196,10 @@ RECURRING: the voice profile flagged tricolons and doublets (C2) at setup, and t
 ## 2026-12-19: publisher review and "fun and active"
 - Author uploaded a publisher-level review (`editorial/external/publisher-review-2026-12-19.md`) and said: "It needs to just be still fun and active on its own two feet. We can't list audience attrition" (read as: can't risk losing readers).
 - Lesson (structural, strong): patience is not a defense for a slow opening. Book 1 must be entertaining on its own terms, chapter by chapter, not only as a series opener. Literary restraint applies to *explanation*, not to *momentum*.
+
+## 2027-01-02 — "The book is slow"
+> "I keep hearing the book is slow. Let's handle that."
+
+| Note | Class | In practice | When it doesn't apply |
+|---|---|---|---|
+| The book reads slow | Structural | Cut restatement before cutting scenes: a character does not explain what the reader just watched; a place is described in full once; a result is not reported in one chapter and dramatized in the next. Plan: `editorial/pacing-plan-2027-01-02.md` | Quiet scenes that show character stay; he has asked for routine, humor and room to breathe |
