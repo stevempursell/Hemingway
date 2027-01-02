@@ -1,8 +1,6 @@
 # CHAPTER SEVEN
 
-By late afternoon one of the generators is running again, and the camp has rearranged itself around it like people around a single stove. It's the oldest of them, a green diesel with a pull cord the size of a dog leash that Ben's crew took turns at for most of an hour, swearing, until it caught. The new ones, with their screens and their soft-start controllers, sit silent in their shed. Nobody can tell Anna why one came back and the others didn't, and after the second person tells her a different reason she stops asking.
-
-The canteen has power, and the hangar, and nothing else. Her lab is dark, and so are the instruments on her shelf, and some of them will not come back on whatever she does, and one, the oldest, an ion meter she bought secondhand in her first year in Minsk, turns on as if nothing had happened and asks her whether she'd like to calibrate. Her laptop and her phone are dead. Everyone's phone is dead, or alive and useless; the little mast Deka put up on the hill has no lights on it.
+By late afternoon one of the generators is running again, the oldest of them, a green diesel with a pull cord the size of a dog leash, and the camp has rearranged itself around it. The new ones, with their screens and their soft-start controllers, sit silent in their shed. Nobody can tell Anna why one came back and the others didn't, and after the second person tells her a different reason she stops asking. Her laptop and her phone are dead. Everyone's phone is dead, or alive and useless; the little mast Deka put up on the hill has no lights on it.
 
 She goes to the hangar, because there's power there, and because that's where everybody is.
 
@@ -10,7 +8,7 @@ Maya has taken over the end of a workbench. She has a laptop open in front of he
 
 "It's all there," Maya says, when Anna sits down. She doesn't say hello. She hasn't, Anna thinks, said hello to anybody since she came up out of the tunnel. "All of it. The baseline. The cut. Everything up to the instant the power went." She turns the screen so Anna can see. "Look at this."
 
-It's the picture of sound Anna saw in the Kitchen a week ago, the long band of colors scrolling right to left, but stopped now, and stretched out so that the last few minutes fill the whole width. On the left the slow pattern rises and falls in its green band, as it did in every recording before it. Then, in the middle, the quiet part fills in early and starts to climb, and the green turns to yellow and then to white, and the white widens, very fast, until at the right-hand edge the whole band from bottom to top is a single blaze. Then the recording simply ends, like a road at a cliff.
+It's the picture of sound Anna saw in the Kitchen a week ago, the long band of colors, but stopped now, and stretched out so that the last few minutes fill the whole width. On the left the slow pattern rises and falls in its green band. Then, in the middle, the quiet part fills in early and starts to climb, and the green turns to yellow and then to white, until at the right-hand edge the whole band is a single blaze. Then the recording simply ends, like a road at a cliff.
 
 "That's the pulse," Maya says. "Those last few hundredths of a second. That's all I've got of it. The machine died while it was still arriving." She runs her thumb along the edge of the bench. "It was loud. I don't mean loud like a jet. I mean my microphones were built to hear a whale a long way off, and it filled them right up, every one, and there was more where that came from. I don't know how much more."
 
@@ -90,7 +88,7 @@ Anna sits down on the floor beside her for a minute, because her legs want to, a
 
 Maya wants a hydrophone in the river. She has spares; some of the black cases she signed for so many times are still unopened, and she wants to hear what's in the water now, at the surface, with nothing between her and it except the water. Zamir, who has been sitting on an upturned crate at the edge of the hangar since the afternoon without anyone quite asking him to leave, listens to her say so and gets up and says that he has a better place than the riverbank, if she doesn't mind his company.
 
-The gauge house is a concrete room over the river with a slot in the floor, and the river running underneath it, loud and dark. Zamir unlocks it with a key from his pocket. Inside it smells of damp and paper, and there's a gray box bolted to the floor beside the slot, with a cable running from it to a battered laptop on a shelf, and both are dead. He looks at them for a moment without saying anything. Then he moves them aside to make room.
+Zamir unlocks the gauge house with a key from his pocket. The gray box bolted to the floor is dead, and so is the laptop on the shelf. He looks at them for a moment without saying anything. Then he moves them aside to make room.
 
 Maya lowers the hydrophone through the slot on its cable, hand over hand, until it's well down in the current, and ties the cable off to a pipe, and sits on Zamir's folding stool with the borrowed laptop on her knees. Anna sits on the floor with her back to the wall. Zamir stands in the doorway, looking out at the yard, where somebody has put work lights on stands around the adit mouth and men are going in and out of the tunnel carrying things.
 
@@ -112,7 +110,7 @@ From the doorway Zamir says, without turning round: "Six hours, a little more. S
 
 Anna writes it down.
 
-They sit up with it. Maya plays the second pulse over and over, slowed down, sped up, cut into pieces. It's the same shape as the scrap of the first one that survived, the same strong low line, the same tail ringing away afterward, only smaller. Anna has her notebook open on her knees and fills a page with numbers and then another, and Zamir brings tea from the canteen in a Thermos, and at some point Anna looks up and he has gone and come back with a blanket that he puts over Maya's shoulders without asking, and Maya lets him.
+They sit up with it. Maya plays the second pulse over and over, slowed down, sped up, cut into pieces. It's the same shape as the scrap of the first one that survived, only smaller. Anna fills a page with numbers and then another, and at some point she looks up and Zamir has gone and come back with a blanket that he puts over Maya's shoulders without asking, and Maya lets him.
 
 Near midnight the field telephone on the post by the adit gives its double ring, and a voice shouts across the yard for Dr. Orlova. Maya goes, and comes back at a run.
 
@@ -160,14 +158,14 @@ At first light she goes down to the weir.
 
 The generator is running again; she can hear it behind her up the hill, and somebody is hammering in the hangar. Nobody has slept much. The pool is ordinary in the gray light, sliding toward the lip and over it, with its long slow swirls, and a mist lying on it that the sun hasn't reached yet. She crouches at the edge with her notebook on her knee. She doesn't put her hand in.
 
-She thinks about the squares. Two sets of ripples crossing each other, and the current going through underneath without disturbing them. When she was a student she spent most of a winter in a basement lab making waves in a long glass tank, for a professor who wanted to know how they behaved when they met. Waves meeting is the oldest trick in the book. Where a high part meets a high part you get a higher one. Where a high part meets a low part, they cancel, and the water goes flat, as if neither of them had been there at all.
+She thinks about the squares. When she was a student she spent most of a winter in a basement lab making waves in a long glass tank, for a professor who wanted to know how they behaved when they met. Where a high part meets a high part you get a higher one. Where a high part meets a low part, they cancel, and the water goes flat, as if neither of them had been there at all.
 
 People pay a great deal of money for that. There are headphones that do it: a little microphone listens to the engine noise, and the headphones play back the exact opposite of it, high where it's low and low where it's high, and the two cancel in your ear, and the roar mostly goes away. It only works if you know the noise very well. If you get the opposite even a little wrong, you make more noise instead of less.
 
-The pulse is a wave. She has its shape now, or most of it, three times over, in Maya's recordings and in Gleb's strip and in the size of a ripple on a pool. If you knew it well enough, you could make its opposite. You could meet it with its mirror image and flatten it out.
+The pulse is a wave. If you knew its shape well enough, you could make its opposite. You could meet it with its mirror image and flatten it out.
 
 She writes that down, and then sits looking at it.
 
-What they have is the pulse as it arrives here. It isn't good enough. By the time it reaches the gauge house it has come through more rock and water than she can guess at, and every meter of that has smeared it and blurred it and taken some of it away and added echoes of its own, as a voice changes when you hear it through a wall. To cancel it you'd need it as it is where it starts, or near there. You'd need to know what it is before the mountain has had its say.
+What they have is the pulse as it arrives here. It isn't good enough. By the time it reaches the gauge house every meter of rock and water has smeared it and blurred it, as a voice changes when you hear it through a wall. You'd need to know what it is before the mountain has had its say.
 
 She turns to a clean page. At the top she writes *What I need to know*, and underlines it, and then, under it, begins a list.

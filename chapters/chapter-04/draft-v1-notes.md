@@ -45,3 +45,10 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 6 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** The rowboat memory cut from the walk in.
+- **PC2** The walk down the adit cut to one paragraph; Ch. 2 has just shown the same tunnel.
+- **PC3** The machines' departure and the screens shortened.
+- **PC4** The hours of waiting cut to two beats.
+- Word count: 3,819 to 3,514.

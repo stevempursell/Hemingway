@@ -61,3 +61,11 @@
 
 ## In-place edits — second reading (2027-01-01)
 - **SR1** Continuity: the boy's memory matches Ch. 1 (he asks if she is the water lady; he doesn't laugh).
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** The comment on Sokolov's honesty cut so Eva's news arrives at once.
+- **PC2** The weir: what the notebook is worth said once.
+- **PC3** The trucks arrive without the dream.
+- **PC4** Collecting the phones: the procedure halved, the people kept.
+- **PC5** The search of her room shortened up to the notebook.
+- Word count: 3,877 to 3,668.

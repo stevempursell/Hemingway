@@ -28,7 +28,7 @@ Anna looks at Dilya. Dilya has gone very still, as she does when she's thinking 
 
 Dilya looks at her for a moment and nods. "No phone," she says. "While we're listening, he can't talk to us, and we can't talk to him."
 
-They go down together, the three of them, in borrowed hard hats and lamps. The new falls in the adit have been cleared enough to walk through, crouching, and somebody has hung a string of battery lanterns along the worst of it like a garden party. In the Kitchen the brown pool is breathing as it was yesterday, slowly, up and down the tape measure screwed to the rock, and a boy from Ben's crew is sitting on a crate beside it with the clipboard on his knee. Ben is at the far end of the chamber with his sleeves rolled up, among a great many cases, and lifts a hand to them without coming over.
+They go down together, the three of them, in borrowed hard hats and lamps. In the Kitchen the brown pool is breathing as it was yesterday, slowly, up and down the tape measure screwed to the rock. Ben is at the far end of the chamber with his sleeves rolled up, among a great many cases, and lifts a hand to them without coming over.
 
 Maya talks to Pasha, and Anna stands beside her and listens to the small voice in the receiver. It stops to breathe in the middle of sentences. Maya, who has been talking to it for two days, closes her eyes for a moment the first time it happens.
 
@@ -54,7 +54,7 @@ They hear him working. It takes a long time. Twice he stops, and they hear him b
 
 "I see them."
 
-Maya talks him through it, step by step. Undo the screws. Take the line wires off the phone. Now the end of the hydrophone cable, where the plug was: there's a sheath, cut it back with the knife from the cache, there'll be a pair of wires inside, and maybe a bare one, ignore the bare one. Strip the ends, with your teeth if you have to. Twist each one to a line wire; it doesn't matter which. Wrap them in tape, there's tape in the cache, there's always tape in a cache.
+Maya talks him through it, step by step. Take the line wires off the phone. Cut the hydrophone cable back with the knife from the cache and strip the ends, with your teeth if you have to. Twist each one to a line wire; it doesn't matter which. Wrap them in tape, there's always tape in a cache.
 
 "With my teeth," Pasha says. "You're a hard woman, Maya Orlova."
 
@@ -122,7 +122,7 @@ Behind her she can hear Maya telling him that he did it right, that he did it pe
 
 By the middle of the afternoon the gauge house is no longer Zamir's.
 
-Dilya's crew found the field telephones in the station's basement, in a locked cage behind the boiler, under a tarpaulin and a quarter of a century of dust: a dozen of the old green sets in their steel cases, the same model as the ones in the Kitchen, with spare handsets wrapped in oiled paper. Some of them are now screwed to a plank on the gauge-house wall, side by side, each with a strip of tape above it and a word on the tape in Dilya's capitals: KITCHEN, VALLEY, HANGAR. From each one a pair of wires runs out through the door. The KITCHEN line goes up the hill to the adit and down to Ben. The VALLEY line was laid this morning off the back of a pickup, three kilometers of it along the track and up the side valley to the concrete door, and at the end of it, on a sentry box with no front, is Zamir.
+Dilya's crew found a dozen of the old green field telephones in a locked cage behind the station's boiler, and three of them are now screwed to a plank on the gauge-house wall, side by side, each with a strip of tape above it and a word on the tape in Dilya's capitals: KITCHEN, VALLEY, HANGAR. The KITCHEN line goes up the hill to the adit and down to Ben. The VALLEY line was laid this morning off the back of a pickup, three kilometers of it along the track and up the side valley to the concrete door, and at the end of it is Zamir.
 
 Maya has the folding stool by the slot in the floor, with her hydrophone back in the river and a laptop on her knees, listening. Every so often, without seeming to know it, she hums along under her breath, a low note somewhere beneath the river's. When Anna looks up she stops. "Choir," she says, not looking up from the screen. "Tuesdays, in a church off the Arbat that's freezing nine months of the year. Second alto. We get the notes nobody else wants." She settles the headphones again.
 
@@ -130,9 +130,7 @@ Anna has the shelf, and she has cleared Zamir's dead instrument off it, carefull
 
 She has been working since noon.
 
-It isn't hard, the idea of it. The difficulty is the doing. She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to work out how it would have looked a little further on, in the chamber, where it starts, which is a guess, though a better one than anybody else here could make. She has to turn it upside down. She has to work out how loud the answer must be, and how long it has to last, and most of all when it has to start, because a cancellation that arrives a fraction late only adds a second pulse to the first.
-
-That last part frightens her, and she has been honest about it. The only warning they get is the hum rising, and it rises for a few minutes every time before the pulse comes. If the emitter is listening for that rise and starts its answer at the right point in it, it may work. If it starts at the wrong point, it'll make things worse.
+She has to take the shape off Dilya's logger, number by number, and clean the Bell's drips and slaps and Pasha's cough out of it. She has to turn it upside down. And she has to work out when it starts, because an answer that arrives a fraction late only adds a second pulse to the first. That last part frightens her. The only warning they get is the hum rising, for a few minutes, every time before the pulse comes. If the emitter starts its answer at the right point in that rise, it may work. If it starts at the wrong point, it'll make things worse.
 
 At four Leena comes in with a tray.
 

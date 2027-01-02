@@ -4,7 +4,7 @@
 
 "Yes," he says. "All right."
 
-He puts the receiver back in its cradle in the old green case, which they've set on a flat stone at the foot of the portal, and stands for a moment with his hand on it. The wire runs away from it down the slope in the dusk, a thin black line through the nettles, past the parked Niva and the Deka pickup, all the way down the side valley and round the shoulder of the hill and across the river to the station. Ben's crew laid it this morning. He spent the afternoon on his knees in front of a wheel, with a can of oil and a rag.
+He puts the receiver back in its cradle in the old green case, which they've set on a flat stone at the foot of the portal, and stands for a moment with his hand on it.
 
 From the portal he can see, far down where the side valley meets the river, the lights of Nurgali, the few houses with their own generators, a scatter of yellow points along the bank. The lower half is the half that went under in 1957. His grandmother wouldn't let anyone paint over the mark on her stove wall, and nobody ever has. That was a mountain that couldn't get its water out fast enough. He has spent a night and a day looking at Ben's tape and thinking about what the same mountain will do if the shoving goes on and the water still has nowhere to go.
 
@@ -18,7 +18,7 @@ The men are sitting on the concrete sill of the portal, waiting for him. There a
 
 "He'd have had four."
 
-The portal is a slab of Soviet concrete set into the hillside, gray, stained black where the rain runs down it, with a date cast into the lintel that the lichen has nearly covered. In the middle is the door, a steel plate as tall as a man and wider than two, set in a steel frame, and rusted the color of liver. Beside it, in a concrete housing like a sentry box with no front, is the wheel: iron, waist-high, with six spokes, on a shaft that goes down into the housing and somewhere into the workings that lift the door. At dawn this morning he leaned on it alone and it moved a hand's breadth and stopped. Since then it has drunk two liters of oil.
+At dawn this morning he leaned on the wheel alone and it moved a hand's breadth and stopped. Since then it has drunk two liters of oil.
 
 Seryozha slides his bar between two spokes and Timka does the same on the other side.
 
@@ -78,7 +78,7 @@ It doesn't turn. Seryozha and Timka put their bars in and lean, and it doesn't t
 
 "The shaft's seized in the bearing," says Timka. He's on his knees in the water with his lamp, looking at the pillar. "Not the wheel. We take the wheel off and put the bar straight on the shaft. More leverage."
 
-That takes half an hour. The nuts that hold the wheel on are rusted into a single lump with the threads, and Timka works on them with a spanner and a lump hammer and a great deal of patience, the hammer ringing on the steel in short clean blows that go away down the gallery and come back, and every time it rings Zamir looks up at the dark beyond the shaft and listens. He can hear the colony now, a high faint chittering on the edge of hearing.
+That takes half an hour. Timka works on the nuts with a spanner and a lump hammer, and every time the hammer rings on the steel Zamir looks up at the dark beyond the shaft and listens. He can hear the colony now, a high faint chittering on the edge of hearing.
 
 The last nut comes off, and then the wheel. Seryozha fits the end of his bar to the squared end of the shaft, and Timka fits his, and they look at each other.
 

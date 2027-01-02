@@ -41,3 +41,10 @@
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 1 comparison or stock-gesture cut; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** Small talk before the letter shortened.
+- **PC2** Zamir's reasoning about the letter tightened (1 of 2).
+- **PC3** Zamir's reasoning about the letter tightened (2 of 2): the flood model is not explained again; the next paragraph states the threat.
+- **PC4** Loading the car shortened.
+- Word count: 3,057 to 2,746.

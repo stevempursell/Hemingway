@@ -62,3 +62,13 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** Opening inventory of what works and what doesn't cut to one paragraph.
+- **PC2** Description of the recording shortened; Ch. 6 showed it live.
+- **PC3** Second description of the gauge house cut (Ch. 3 has it).
+- **PC4** The wait between the second pulse and Ben's sonar shortened.
+- **PC5** Wave lesson trimmed.
+- **PC6** The sources of her data are not listed again.
+- **PC7** The closing reasoning trimmed so the chapter ends sooner on the list.
+- Word count: 3,758 to 3,486.

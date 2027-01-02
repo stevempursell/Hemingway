@@ -70,3 +70,15 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 1 comparison or stock-gesture cut; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** Map set-up shortened.
+- **PC2** Fitting the two maps together shortened; readers call this the slowest part of the chapter.
+- **PC3** A pause at the sink cut (the kettle stays; it pays off later in the scene).
+- **PC4** The list of flood years cut; the pattern is stated in the next paragraph.
+- **PC5** Packing up shortened.
+- **PC6** The drive up the side valley shortened.
+- **PC7** Hangar meeting: Zamir no longer re-explains what the reader watched him work out.
+- **PC8** Hangar meeting: the same, continued.
+- **PC9** Hangar meeting: the cancelling idea stated once, not explained again (Ch. 7 has it).
+- Word count: 3,566 to 3,236.

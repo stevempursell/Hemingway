@@ -73,3 +73,10 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR1** Author card ("Top three fixes"): the speaker is the size of a coffee can from the start, and Anna offers an untested reason a small push might be enough. It stays a guess; the why of the hum is untouched.
 - **CR-P** Author card ("Top three fixes"): 3 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** The walk down the adit cut.
+- **PC2** The wire splice: fewer steps, same scene.
+- **PC3** The telephones introduced in half the space.
+- **PC4** Anna's calculation shortened to what can go wrong.
+- Word count: 3,372 to 3,153.

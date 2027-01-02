@@ -120,3 +120,10 @@ Plan: `editorial/revision-plan-reader-test-2026-12-24.md`. Recorded as each card
 | CR1 | The resistance gets one visible result before the rig arrives (Ch. 20). The writer's version: the 1957 flood line painted through Nurgali from Zamir's stories, and Ben keeping quiet about it. **Proposed; awaiting his read** | Card above | Ch. 20 |
 | CR2 | The speaker is coffee-can size from Ch. 10 on. Anna offers a guess (a swing) for why a small push may be enough; it stays a guess | Card above | Ch. 10, 11 |
 | CR3 | Comparisons and stock gestures pruned across Ch. 2–20 | Card above | Ch. 2–20 |
+
+## 2027-01-02: Chapter 1 reopened
+
+| ID | Decision | Source | Scope |
+|---|---|---|---|
+| PC-L3 | **Ch. 1 may be changed.** Replaces the Ch. 1 restriction in L3. The Prologue stays locked | Author chat 2027-01-02: "You can change Ch 1 now" | Ch. 1 |
+| PC-CH1 | At intake Anna signs a form: every river measurement belongs to Deka, is entered the same day, and is kept nowhere else. Her napkin breaks it. **Proposed; awaiting his read** | Writer, draft v2 | Ch. 1; consistent with Ch. 4, 15, 18, 19 |

@@ -14,7 +14,7 @@ He takes off his shoes in the hall without being asked, which surprises Zamir, a
 
 "It's very fine."
 
-Zamir makes tea. Sokolov sits on the bench with his folder on his knees and accepts a cup and drinks some of it and says it's very good, which it is. They talk about the bridge, which the district engineer has now inspected and pronounced safe for vehicles under twelve tonnes, and about the Ministry team, who left yesterday, and about Pasha, who has been moved out of intensive care in Ufa and is reportedly very rude to the nurses. Sokolov has all of this exactly. He has a gift for it, Zamir thinks: he makes a list sound like conversation.
+Zamir makes tea. Sokolov sits on the bench with his folder on his knees and accepts a cup and drinks some of it and says it's very good, which it is. They talk about the bridge, and about Pasha, who is reportedly very rude to the nurses. Sokolov has a gift for it, Zamir thinks: he makes a list sound like conversation.
 
 Then he opens the folder.
 
@@ -52,13 +52,11 @@ It's a good letter. Somebody in an office in Frankfurt or Moscow has taken troub
 
 He puts the letter down and looks at the typed list of his father's books.
 
-He has always been slow. His teachers said so, and his professors, and the woman at the institute who signed his last contract and said she was sorry, it was a matter of priorities. He thinks slowly and he gets there. He sits at the table and lets it come.
+He has always been slow. He thinks slowly and he gets there. He sits at the table and lets it come.
 
-They don't need his models to dig. That's the first thing. Nothing in his models tells you how to get into the chamber, or how to cut, or how to sell what you cut. Ben's boxes will do more for Deka than thirty years of Zamir Khasanov's pencil marks. If all Deka wanted was to dig, they could thank him in the second paragraph and leave him his maps and his father's dull gray books and let him sit on the weir in the evenings for the rest of his life, talking to himself about river spirits, as the district has been content to let him do for as long as anyone can remember.
+They don't need his models to dig. Nothing in his models tells you how to get into the chamber, or how to cut, or how to sell what you cut. If all Deka wanted was to dig, they could leave him his maps and his father's dull gray books and let him sit on the weir in the evenings for the rest of his life, talking to himself about river spirits, as the district has been content to let him do for as long as anyone can remember.
 
-So it isn't the digging. It's the other thing.
-
-What his models say, if you lay them out on a table in the right order, is simple, and he has said it to Ben on the weir, and he could say it to a judge or a journalist or a man from the Ministry in a quarter of an hour with a map. The water under this hill is stopped up. When it's disturbed, it moves. When it moves and has nowhere to go, it comes out where it can, and it has done that before, in 1957, the night of his grandmother's stove mark, and further back, in the cellars and wells and the lower half of Nurgali. The gates are the only thing between the next time and the village, and the gates are Deka's. And the nearer you go to the chamber, the bigger the answer, and the bigger it is, the more water moves. He can show that. It's on Ben's tape and in Anna's notebook and on his own strips, and it agrees.
+So it isn't the digging.
 
 A geologist in the district who can say, with a map, *if you cut there, the river will come out here, in that street, in that house*, is not a consultant. He is a problem. He's a problem in a hearing, and a problem in a newspaper, and a problem in the head of every family that has a cellar below the old flood line, which is most of the families in Nurgali. Nobody needs his models. They need there to be no copy of them anywhere else.
 
@@ -86,7 +84,7 @@ He has filled two exercise books. He takes two more from the pack and copies the
 
 On Friday morning he loads the Niva.
 
-It takes him an hour. The gray books go in the back in four cardboard boxes from the shop, with the seats folded down: his father's whole shelf, every volume on the typed list, in the order of the list, so that whoever unpacks them won't have to look for anything. His own maps go on top in a plastic tube, the old topographic sheets soft as cloth along their folds, with his pencil circles and crosses and dates all over them. His tremor strips in a shoebox. His reports, in a binder. The hand-drawn copy he made of his father's plan, the night he laid it on the table and pinned the corner with a fork. Everything he produced under the contract, and a good deal he produced before it, because he can't tell anymore where one ends and the other begins, and he thinks Deka's lawyers can't either.
+The gray books go in the back in four cardboard boxes from the shop, with the seats folded down: his father's whole shelf, in the order of the typed list, so that whoever unpacks them won't have to look for anything. His own maps go on top in a plastic tube, with his pencil circles and crosses and dates all over them. His tremor strips in a shoebox. His reports, in a binder. Everything he produced under the contract, and a good deal he produced before it, because he can't tell anymore where one ends and the other begins, and he thinks Deka's lawyers can't either.
 
 Two of the four blue exercise books are in the drawer of the dresser. The other two are inside his jacket.
 

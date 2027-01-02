@@ -6,6 +6,7 @@
 #
 # Source per chapter folder (prologue, chapter-01 ... chapter-20), best available:
 #   approved.md  >  approved-draft.md  >  highest-numbered draft-vN.md
+#   (a draft newer than the one locked as approved-draft.md is used instead of it)
 # Chapter folders with none of these are skipped.
 #
 # Source files are only read, never modified. Non-prose (YAML front matter,
@@ -36,6 +37,14 @@ def pick(folder):
     for name in ("approved.md", "approved-draft.md"):
         p = os.path.join(folder, name)
         if os.path.isfile(p):
+            # A draft newer than the one locked as approved-draft supersedes it for reading copies.
+            meta = os.path.join(folder, "approved-draft.meta")
+            if name == "approved-draft.md" and os.path.isfile(meta):
+                locked = re.search(r"draft-v(\d+)\.md", open(meta).read())
+                newest = max([int(m.group(1)) for q in glob.glob(os.path.join(folder, "draft-v*.md"))
+                              if (m := re.fullmatch(r"draft-v(\d+)\.md", os.path.basename(q)))], default=0)
+                if locked and newest > int(locked.group(1)):
+                    break
             return p, name.replace(".md", "")
     drafts = []
     for p in glob.glob(os.path.join(folder, "draft-v*.md")):
