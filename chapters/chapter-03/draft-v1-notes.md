@@ -43,3 +43,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 
 ## In-place edits — slow stretches (2027-01-02)
 - **PC1** Gauge house: the set-up of the instrument and printout cut to what the scene uses.
+- **PC2** Gauge house: the ordinary noise on the trace is one line, so the swells arrive sooner.
