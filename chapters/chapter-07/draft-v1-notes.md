@@ -67,3 +67,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC1** Opening inventory of what works and what doesn't cut to one paragraph.
 - **PC2** Description of the recording shortened; Ch. 6 showed it live.
 - **PC3** Second description of the gauge house cut (Ch. 3 has it).
+- **PC4** The wait between the second pulse and Ben's sonar shortened.
