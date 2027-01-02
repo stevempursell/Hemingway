@@ -71,3 +71,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC5** Wave lesson trimmed.
 - **PC6** The sources of her data are not listed again.
 - **PC7** The closing reasoning trimmed so the chapter ends sooner on the list.
+- Word count: 3,758 to 3,486.

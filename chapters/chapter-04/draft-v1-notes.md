@@ -51,3 +51,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC2** The walk down the adit cut to one paragraph; Ch. 2 has just shown the same tunnel.
 - **PC3** The machines' departure and the screens shortened.
 - **PC4** The hours of waiting cut to two beats.
+- Word count: 3,819 to 3,514.

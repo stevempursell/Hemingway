@@ -47,3 +47,4 @@
 - **PC2** Zamir's reasoning about the letter tightened (1 of 2).
 - **PC3** Zamir's reasoning about the letter tightened (2 of 2): the flood model is not explained again; the next paragraph states the threat.
 - **PC4** Loading the car shortened.
+- Word count: 3,057 to 2,746.

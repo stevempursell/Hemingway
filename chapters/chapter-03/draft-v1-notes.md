@@ -46,3 +46,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC2** Gauge house: the ordinary noise on the trace is one line, so the swells arrive sooner.
 - **PC3** The recap of the Prologue's evidence cut; the reader has seen it.
 - **PC4** Meeting: the agenda items before Zamir's ten minutes cut.
+- Word count: 3,541 to 3,353.

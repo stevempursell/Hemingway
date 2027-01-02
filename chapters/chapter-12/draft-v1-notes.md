@@ -62,3 +62,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 - **PC1** Opening: the run of the telephone wire cut; Ch. 10 has just laid it.
 - **PC2** Second description of the portal, door and wheel cut (Ch. 9 has it).
 - **PC3** Taking the wheel off shortened; the threat of the bats stays.
+- Word count: 4,036 to 3,824.
