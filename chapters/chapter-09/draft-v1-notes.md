@@ -70,3 +70,6 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 1 comparison or stock-gesture cut; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** Map set-up shortened.
