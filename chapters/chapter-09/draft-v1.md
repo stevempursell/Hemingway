@@ -40,7 +40,7 @@ He doesn't believe in the vodyanoy, and never has. His grandmother didn't know a
 
 The kettle has boiled and gone cold again. He doesn't remember turning it off.
 
-He folds his father's plan, carefully, along its old creases, with Dilya's strip inside it, and puts the tape sheets on top, and his list on top of those, and puts the whole bundle inside his jacket. It's ten past four. If he goes now, he'll be in the side valley at first light.
+He folds his father's plan along its old creases, with Dilya's strip inside it, and puts the whole bundle inside his jacket. It's ten past four. If he goes now, he'll be in the side valley at first light.
 
 ***
 
