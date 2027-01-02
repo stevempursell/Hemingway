@@ -57,3 +57,6 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 12 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** Opening: the run of the telephone wire cut; Ch. 10 has just laid it.
