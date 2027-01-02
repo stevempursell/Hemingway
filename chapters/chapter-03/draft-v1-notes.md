@@ -45,3 +45,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC1** Gauge house: the set-up of the instrument and printout cut to what the scene uses.
 - **PC2** Gauge house: the ordinary noise on the trace is one line, so the swells arrive sooner.
 - **PC3** The recap of the Prologue's evidence cut; the reader has seen it.
+- **PC4** Meeting: the agenda items before Zamir's ten minutes cut.
