@@ -125,3 +125,75 @@ Then she lowers it, and it's Dilya. She looks at him through the water and the a
 Beside her, Pasha sits up in his foil blanket and looks at the sub, and points at its side, at the little blue wave, and Ben can see him laughing.
 
 Ben puts both hands over his face.
+
+***
+
+"I know we said noon," Dilya says. "But he's been on the new canister since half past four, and he's started telling me about his cousin. I think we go now. Put Maya on. I want to know how long we've got."
+
+It's ten to eleven. Ben is standing at the table in the Kitchen with the green receiver against his ear. The water has swept the table clean and turned it half round, and there's sand on it. Behind him Rustam is on the bench by the stove with a coat across his knees.
+
+He has rung the Bell twice since he got back, about the canister, and not said it either time.
+
+"She's not on," he says.
+
+The line hisses. He can hear water dripping in the Bell, and Pasha's voice in the background saying something about a motorcycle.
+
+"Okay," says Dilya. A moment later she says it again, more quietly, and then, in the voice she uses for reading out torque values, "Who's listening?"
+
+"Nobody's listening. The hydrophone's gone. Zamir's in the gauge house, he's watching the pool at the weir. If it goes still, he rings here and Rustam pulls."
+
+"How long does that give us?"
+
+"A minute. Maybe."
+
+"And the box?"
+
+"It was blinking when I left it."
+
+She thinks about that. They both know what's in between: a hundred meters of brown water, with a man in it who hasn't stood up in three days. "I'll bring him as far as the slab," she says. "You be on the other side with your hand on it. You take his head, I've got his feet, and once we're through he's mine again. You don't tow him. I tow him."
+
+"Your dive," Ben says.
+
+"Yes," says Dilya. "It is."
+
+He hangs up. Rustam has already folded the coat and put it down on the bench, squarely, and is holding out his hands for the line.
+
+The water has dropped since the night and it's as cold as ever. Ben goes down the slope by touch and along the level with his fingers on the rock, and he knows the slab before he gets to it, because the water around it is moving. It's on its side against the left-hand wall where they rolled it, but it isn't where he left it. At half past eight he brought the Bathtub through here with a hand's width to spare. Since then it has slid out from the wall at the bottom, and what's left is a slot not much wider than his shoulders, with the broken edge down one side of it. He puts his palm on it and waits. Every so often the slow push of the water comes through, no more than a breath now, and when it does he can feel the whole weight of the thing tick against the rock, once, and settle.
+
+He has no jacks with him, and no way to tell Dilya, who is already in the water. He gets his back against the opposite wall and his fins against the slab and holds it there, which is ridiculous, a man holding up a hill with his feet, and he goes on doing it.
+
+It's a long time before there's any light. It comes as a stain, then a smear, and then there's a shape in it, and a glove comes through the slot out of the brown and lands on his mask.
+
+He has to take his feet off the slab to make room. He waits for it to come down on them, and it doesn't. He finds the wrist behind it, and squeezes twice. After a second Pasha's hand turns over and squeezes back.
+
+There's nothing to him. Ben gets a fist in his harness and brings his head and shoulders into the gap, on the right, away from the edge, and it's like bringing in washing. He feels Pasha try to kick, to help, and feels it come to nothing. He draws him in to the waist. Then the body in his hands jerks, and jerks again, and he knows what it is, because he has been listening to it on a telephone for three days. Pasha is coughing.
+
+You can cough into a regulator. They teach you to do it, and it works, if you have the strength to keep your teeth shut. There's a burst of bubbles against Ben's chest, much too big, and then the mouthpiece swings past his hand on its hose, loose, breathing out air at nobody.
+
+He lets go of the harness and grabs for it and gets a handful of water.
+
+He grabs again. Pasha's hands are on his arms, on his neck, strong now, horribly strong. His mask bangs against Ben's. For an instant there's a face in the light with its eyes wide open and its lips pressed tight, shaking its head, *no, no*, and Ben gets his own regulator out of his mouth and is trying to find that face with it when an arm comes through the gap along Pasha's side, over his hip and up his chest, all the way to the shoulder. It can't see anything. It walks up him on its knuckles, buckle, strap, collar, chin, because there's something in its fist, and what's in its fist is the mouthpiece, hauled in by its hose from the other end. It finds his mouth and shoves, and a thumb comes down on the button that blows the water out, and then the hand turns over and lies flat across his face and stays there, holding it in.
+
+Bubbles come, and stop. They come again. Ben puts his own back between his teeth and breathes, and holds on to the two of them, and beside his knee the slab ticks and settles.
+
+Nobody moves until Dilya's hand does. It pats Pasha's cheek, twice, not gently. Then it points.
+
+Ben takes him through.
+
+On the far side she comes out of the gap with one shoulder scraped white and doesn't look at either of them. She takes hold of Pasha's harness, turns him on his back with her hand still over his mouth, and swims, and Ben goes behind with a palm under Pasha's heels, doing very little, all the way up the slope and into the light.
+
+They lay him on the stone by the stove. He's the color of candle wax, and he shakes, and water runs out of his nose, and for some time that's all he does. Rustam gets the foil round him, and a fleece, and another fleece. Dilya kneels with two fingers under his jaw and her eyes on her watch. When she's satisfied she sits back on her heels, and puts the hand in her lap, and holds it there with the other one.
+
+"You moved the slab," Pasha says at last. It's hardly a voice. "I liked it where it was."
+
+"Don't talk," says Dilya.
+
+"I did it right, though. I kept my eyes open." He turns his head. He looks at the swept table, and at the lamps, and at the pool lying brown and flat behind them, and then past Ben at the bench. "Did Maya get it? She'll want to know what it sounded like from our side. I listened the whole time. I've got it all in my head for her."
+
+Rustam bends down and begins to do something to the strap of the stretcher.
+
+"Ben?" says Pasha.
+
+"Let's get you up the hill," Ben says.
+
+Dilya gets up, and takes one end of the stretcher.
