@@ -84,7 +84,7 @@ He has filled two exercise books. He takes two more from the pack and copies the
 
 On Friday morning he loads the Niva.
 
-It takes him an hour. The gray books go in the back in four cardboard boxes from the shop, with the seats folded down: his father's whole shelf, every volume on the typed list, in the order of the list, so that whoever unpacks them won't have to look for anything. His own maps go on top in a plastic tube, the old topographic sheets soft as cloth along their folds, with his pencil circles and crosses and dates all over them. His tremor strips in a shoebox. His reports, in a binder. The hand-drawn copy he made of his father's plan, the night he laid it on the table and pinned the corner with a fork. Everything he produced under the contract, and a good deal he produced before it, because he can't tell anymore where one ends and the other begins, and he thinks Deka's lawyers can't either.
+The gray books go in the back in four cardboard boxes from the shop, with the seats folded down: his father's whole shelf, in the order of the typed list, so that whoever unpacks them won't have to look for anything. His own maps go on top in a plastic tube, with his pencil circles and crosses and dates all over them. His tremor strips in a shoebox. His reports, in a binder. Everything he produced under the contract, and a good deal he produced before it, because he can't tell anymore where one ends and the other begins, and he thinks Deka's lawyers can't either.
 
 Two of the four blue exercise books are in the drawer of the dresser. The other two are inside his jacket.
 
