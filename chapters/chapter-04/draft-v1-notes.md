@@ -52,3 +52,7 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC3** The machines' departure and the screens shortened.
 - **PC4** The hours of waiting cut to two beats.
 - Word count: 3,819 to 3,514.
+
+## In-place edits — new action scenes (2027-01-02)
+Author's card: "Scenes 1, 2 and 3" (AS1–AS3). Independent review by a fresh reader; its fixes are applied.
+- **AS1** Pasha's swim to the Bell takes minutes, not seconds, to agree with the Ch. 2 dive.

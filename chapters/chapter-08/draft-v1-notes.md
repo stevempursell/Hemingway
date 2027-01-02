@@ -60,3 +60,7 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — thirty cold reads (2027-01-01)
 - **CR-P** Author card ("Top three fixes"): 2 comparison or stock-gesture cuts; no change of event or fact.
+
+## In-place edits — new action scenes (2027-01-02)
+Author's card: "Scenes 1, 2 and 3" (AS1–AS3). Independent review by a fresh reader; its fixes are applied.
+- **AS1** Ben knows the passage from swimming it; one clause recalls Pasha coming back for him.
