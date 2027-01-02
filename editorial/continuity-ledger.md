@@ -128,3 +128,11 @@ Details in `editorial/arc-plan-ch11-20.md` and each chapter's `draft-v1-notes.md
 | Fetching from the village | A truck goes to Nurgali for people's things on the evening of Day 17; Anna has been wearing Leena's jumper since the pulse | proposed (2026-12-24) | Ch. 16 |
 | The painted flood line | Third week of October: Ilgiz paints blue strokes at the 1957 water level from the post office toward the mosque, working from Zamir's stories; a household moves its potatoes from cellar to loft. He has timed his aunt's milking at 11 min 4 s. Ben sees it, says nothing official and offers hull paint | proposed (2027-01-01) | Ch. 20 |
 | The speaker | About the size of a coffee can, from Maya's case; Anna's untested guess is that the hum climbs like a child on a swing | proposed (2027-01-01) | Ch. 10, 11 |
+
+## Proposed in the new action scenes (2027-01-02; details NOT approved)
+| Item | Fact | Status | Source |
+|---|---|---|---|
+| The sump | One bend just before the narrows; about six minutes' swim to the Bell. Two squeezes of the hand is Ben and Pasha's signal | proposed | Ch. 2, 4, 14 |
+| The slab, after the dive | Slides out from the wall at the bottom after 08:30 on Day 15, leaving a slot little wider than Ben's shoulders | proposed | Ch. 14 |
+| Zamir's departure | After midnight, Day 27–28. Carries all three remaining blue books and Anna's green notebook. Honey left on Fanis's step; someone at the window sees him | proposed | Ch. 19 |
+| The ford | Below Nurgali, older than the bridge; a forestry track on the far side goes over the ridge. Granit closes the valley road with the trucks waiting behind | proposed | Ch. 19 |
