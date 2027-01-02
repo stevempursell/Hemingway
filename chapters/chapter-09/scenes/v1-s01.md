@@ -18,9 +18,7 @@ Then he sits back and looks.
 
 The machines' cave runs southeast from the Kitchen, down and down, to the chamber. His father's galleries run north from the adits, under the hill. They don't meet. But there's a stretch, a little way past the Bell, where the green passage swings north before it turns back toward the chamber, and for a short way runs along underneath the end of one of the galleries, closer than he would have liked if he'd been the engineer, with nothing between them on paper but rock. And the gallery at that point is marked in his father's small upright hand with a symbol that, after a moment, he remembers. *Seepage.* The water came through the rock there, slowly, from the system below into the gallery, and ran away north.
 
-He gets up and fills the kettle and stands at the sink while it boils, looking at his own reflection in the black window.
-
-Then he goes to the ironing board.
+He fills the kettle and puts it on, and goes to the ironing board.
 
 His own maps are the work of thirty years and look it. They're old topographic sheets of the district, the paper soft as cloth along the folds, covered in his pencil marks, and the marks are all the same kind: a small circle for every place where somebody old told him they'd heard the mountain sing, and a small cross for every place where somebody was said to have been taken by the water. Beside each one, a date, or as near as the teller could remember: *her mother's time*, *the year of the big snow*, *before the war*, *the year the bridge went*. He knows them nearly by heart.
 

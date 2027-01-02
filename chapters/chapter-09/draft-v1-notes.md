@@ -74,3 +74,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 ## In-place edits — slow stretches (2027-01-02)
 - **PC1** Map set-up shortened.
 - **PC2** Fitting the two maps together shortened; readers call this the slowest part of the chapter.
+- **PC3** A pause at the sink cut (the kettle stays; it pays off later in the scene).
