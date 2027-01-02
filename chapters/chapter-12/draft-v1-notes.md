@@ -60,3 +60,4 @@ Over the 4,000 guide by about 5%. S3 carries two gates, the pulse in the gallery
 
 ## In-place edits — slow stretches (2027-01-02)
 - **PC1** Opening: the run of the telephone wire cut; Ch. 10 has just laid it.
+- **PC2** Second description of the portal, door and wheel cut (Ch. 9 has it).

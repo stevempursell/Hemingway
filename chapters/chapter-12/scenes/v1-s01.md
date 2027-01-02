@@ -18,7 +18,7 @@ The men are sitting on the concrete sill of the portal, waiting for him. There a
 
 "He'd have had four."
 
-The portal is a slab of Soviet concrete set into the hillside, gray, stained black where the rain runs down it, with a date cast into the lintel that the lichen has nearly covered. In the middle is the door, a steel plate as tall as a man and wider than two, set in a steel frame, and rusted the color of liver. Beside it, in a concrete housing like a sentry box with no front, is the wheel: iron, waist-high, with six spokes, on a shaft that goes down into the housing and somewhere into the workings that lift the door. At dawn this morning he leaned on it alone and it moved a hand's breadth and stopped. Since then it has drunk two liters of oil.
+At dawn this morning he leaned on the wheel alone and it moved a hand's breadth and stopped. Since then it has drunk two liters of oil.
 
 Seryozha slides his bar between two spokes and Timka does the same on the other side.
 
