@@ -14,7 +14,7 @@ He takes off his shoes in the hall without being asked, which surprises Zamir, a
 
 "It's very fine."
 
-Zamir makes tea. Sokolov sits on the bench with his folder on his knees and accepts a cup and drinks some of it and says it's very good, which it is. They talk about the bridge, which the district engineer has now inspected and pronounced safe for vehicles under twelve tonnes, and about the Ministry team, who left yesterday, and about Pasha, who has been moved out of intensive care in Ufa and is reportedly very rude to the nurses. Sokolov has all of this exactly. He has a gift for it, Zamir thinks: he makes a list sound like conversation.
+Zamir makes tea. Sokolov sits on the bench with his folder on his knees and accepts a cup and drinks some of it and says it's very good, which it is. They talk about the bridge, and about Pasha, who is reportedly very rude to the nurses. Sokolov has a gift for it, Zamir thinks: he makes a list sound like conversation.
 
 Then he opens the folder.
 
