@@ -114,9 +114,7 @@ Ben looks as if he wants to argue, and doesn't. Eva nods slowly, once, and turns
 
 "And you," she says. "Dr. Orlova tells me you think it can be switched off."
 
-Anna closes her notebook on her pencil. She tells them about the headphones that cancel engine noise. If you can make the opposite of the pulse, at the right moment, in the right place, you can flatten it.
-
-"But it has to be close," she says. "I can't do it from here. By the time it gets to the river it's a different shape. You'd have to make the opposite noise right where it starts." She hesitates. "And I'd need to hear it there first. Properly. I don't have that yet."
+Anna closes her notebook on her pencil. "If you make the opposite of it, at the right moment, you can flatten it," she says. "But not from here. By the time it gets to the river it's a different shape. You'd have to make the opposite noise right where it starts." She hesitates. "And I'd need to hear it there first. Properly. I don't have that yet."
 
 "Right where it starts," Ben says, "is the chamber."
 

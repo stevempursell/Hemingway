@@ -80,3 +80,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **PC6** The drive up the side valley shortened.
 - **PC7** Hangar meeting: Zamir no longer re-explains what the reader watched him work out.
 - **PC8** Hangar meeting: the same, continued.
+- **PC9** Hangar meeting: the cancelling idea stated once, not explained again (Ch. 7 has it).
