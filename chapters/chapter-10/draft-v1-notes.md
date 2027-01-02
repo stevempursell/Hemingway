@@ -76,3 +76,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 
 ## In-place edits — slow stretches (2027-01-02)
 - **PC1** The walk down the adit cut.
+- **PC2** The wire splice: fewer steps, same scene.

@@ -54,7 +54,7 @@ They hear him working. It takes a long time. Twice he stops, and they hear him b
 
 "I see them."
 
-Maya talks him through it, step by step. Undo the screws. Take the line wires off the phone. Now the end of the hydrophone cable, where the plug was: there's a sheath, cut it back with the knife from the cache, there'll be a pair of wires inside, and maybe a bare one, ignore the bare one. Strip the ends, with your teeth if you have to. Twist each one to a line wire; it doesn't matter which. Wrap them in tape, there's tape in the cache, there's always tape in a cache.
+Maya talks him through it, step by step. Take the line wires off the phone. Cut the hydrophone cable back with the knife from the cache and strip the ends, with your teeth if you have to. Twist each one to a line wire; it doesn't matter which. Wrap them in tape, there's always tape in a cache.
 
 "With my teeth," Pasha says. "You're a hard woman, Maya Orlova."
 
