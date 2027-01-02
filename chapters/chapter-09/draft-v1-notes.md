@@ -78,3 +78,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17):
 - **PC4** The list of flood years cut; the pattern is stated in the next paragraph.
 - **PC5** Packing up shortened.
 - **PC6** The drive up the side valley shortened.
+- **PC7** Hangar meeting: Zamir no longer re-explains what the reader watched him work out.
