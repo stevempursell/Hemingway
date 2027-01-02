@@ -140,3 +140,6 @@
 - Ch. 2, 11, 15, 16, 17 have a new draft v2; Ch. 3, 4, 7, 9, 10, 12, 18, 19 trimmed in place, one commit per edit. Cuts of restatement and repeated description; no event removed. Prologue and Ch. 1 untouched. 79,011 to 73,198 words.
 - Delta check by the same writer, not an independent reader: every changed passage read back, scene breaks, first mentions of names, and the battery, kettle and gate-timing callbacks.
 - `tools/build-reader.py` now takes each chapter's highest draft. Reader and EPUB (2027-01-02) rebuilt.
+
+## 2027-01-02 (later) — Chapter 1
+- Author: "You can change Ch 1 now." Ch. 1 draft v2: 4,071 to 3,311 words, plus one short addition at intake (proposed). `approved-draft.md` untouched; both build tools now prefer a draft newer than the locked one. Book total 72,438 words. Reader and EPUB rebuilt.

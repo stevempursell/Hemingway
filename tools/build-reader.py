@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build exports/reader/book.json for the annotation reader artifact.
-Sources: prologue + ch1 approved-draft, other chapters highest draft-vN (read only)."""
+Sources: approved-draft where it is current, other chapters highest draft-vN (read only)."""
 import json, re, html, subprocess, datetime, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAMES = ["One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen","Twenty"]
@@ -8,8 +8,11 @@ srcs = [("prologue","chapters/prologue/approved-draft.md","Prologue")]
 for i,n in enumerate(NAMES,1):
     ch=f"chapter-{i:02d}"
     f = f"chapters/{ch}/approved-draft.md"
-    if not (ROOT/f).exists():
-        n_max = max(int(m[1]) for p in (ROOT/"chapters"/ch).glob("draft-v*.md") if (m := re.fullmatch(r"draft-v(\d+)\.md", p.name)))
+    n_max = max(int(m[1]) for p in (ROOT/"chapters"/ch).glob("draft-v*.md") if (m := re.fullmatch(r"draft-v(\d+)\.md", p.name)))
+    meta = ROOT/f"chapters/{ch}/approved-draft.meta"
+    locked = int(re.search(r"draft-v(\d+)\.md", meta.read_text())[1]) if meta.exists() else 0
+    # a draft newer than the one locked as approved-draft is the current text
+    if not (ROOT/f).exists() or n_max > locked:
         f = f"chapters/{ch}/draft-v{n_max}.md"
     srcs.append((ch,f,f"Chapter {n}"))
 def inline(t):

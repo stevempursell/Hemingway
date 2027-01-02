@@ -53,7 +53,7 @@ Round-two reader fixes applied the same day (RT5–RT7): Ch. 3, 4, 11, 16, 19, 2
 Top three fixes from the thirty cold reads applied in place (CR1–CR3): new scene in Ch. 20, the speaker in Ch. 10–11, comparisons and gestures pruned in Ch. 2–20. Second reading by the same 30 profiles (2027-01-01): mean 3.95 to 4.08; one cut restored and three slips fixed in Ch. 11, 16, 19 (SR notes). Book total 79,011 words. Waiting: his read of the Ch. 20 scene.
 
 ## 2027-01-02
-Slow stretches cut (`editorial/pacing-plan-2027-01-02.md`). **Ch. 2, 11, 15, 16 and 17 are now at draft v2**; Ch. 3, 4, 7, 9, 10, 12, 18 and 19 trimmed in place (PC notes). Prologue and Ch. 1 untouched. Book total 73,198 words (was 79,011), below the "about 77k" in L1. Waiting: his read of the cuts.
+Slow stretches cut (`editorial/pacing-plan-2027-01-02.md`). **Ch. 2, 11, 15, 16 and 17 are now at draft v2**; Ch. 3, 4, 7, 9, 10, 12, 18 and 19 trimmed in place (PC notes). Ch. 1 reopened by the author ("You can change Ch 1 now") and cut to 3,311 words as draft v2, with one proposed addition (the intake form); `approved-draft.md` stays locked until he approves. Prologue untouched. Book total 72,438 words (was 79,011), below the "about 77k" in L1. Waiting: his read of the cuts.
 
 ## Next planned action
 Wait for the author's read of the full first draft (Ch. 2–20). Whole-book pass done 2026-12-19 (`editorial/whole-book-pass-2026-12-19.md`; total 77,119 words; L1 keeps the length). Then, on his word, the end-of-draft revision (R) chapter by chapter.

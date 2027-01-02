@@ -17,4 +17,4 @@ Mean engagement in the second thirty-profile reading (AI reader profiles, scale 
 - Cuts only, plus the joins they need. No event, decision, reveal or scene is removed.
 
 ## Limits kept
-Prologue and Ch. 1 untouched (L3). The Ch. 16 ruler scene, the Ch. 13 phone scene, the Ch. 18 tales, Dilya's answer in Ch. 20 and the grandmother passage in Ch. 9 are unchanged. The total falls below the "about 77k" in L1; reported to the author.
+Prologue untouched. Ch. 1 was held back under L3, then reopened the same day ("You can change Ch 1 now") and cut as draft v2. The Ch. 16 ruler scene, the Ch. 13 phone scene, the Ch. 18 tales, Dilya's answer in Ch. 20 and the grandmother passage in Ch. 9 are unchanged. The total falls below the "about 77k" in L1; reported to the author.
