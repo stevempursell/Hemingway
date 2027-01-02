@@ -166,6 +166,6 @@ The pulse is a wave. If you knew its shape well enough, you could make its oppos
 
 She writes that down, and then sits looking at it.
 
-What they have is the pulse as it arrives here. It isn't good enough. By the time it reaches the gauge house it has come through more rock and water than she can guess at, and every meter of that has smeared it and blurred it and taken some of it away and added echoes of its own, as a voice changes when you hear it through a wall. To cancel it you'd need it as it is where it starts, or near there. You'd need to know what it is before the mountain has had its say.
+What they have is the pulse as it arrives here. It isn't good enough. By the time it reaches the gauge house every meter of rock and water has smeared it and blurred it, as a voice changes when you hear it through a wall. You'd need to know what it is before the mountain has had its say.
 
 She turns to a clean page. At the top she writes *What I need to know*, and underlines it, and then, under it, begins a list.

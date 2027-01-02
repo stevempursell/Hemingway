@@ -70,3 +70,4 @@ From `editorial-review-v1.md` (independent review, 2026-12-17). One commit per f
 - **PC4** The wait between the second pulse and Ben's sonar shortened.
 - **PC5** Wave lesson trimmed.
 - **PC6** The sources of her data are not listed again.
+- **PC7** The closing reasoning trimmed so the chapter ends sooner on the list.
