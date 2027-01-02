@@ -1,6 +1,6 @@
 # STATUS
 
-**Updated:** 2027-01-01 · **Working branch:** `claude/project-thread-xymiks` (includes PRs #3 and #4)
+**Updated:** 2027-01-02 · **Working branch:** `claude/project-thread-yf1ldn` (built on PR #5, which includes PRs #3 and #4)
 
 - **Book stage:** First draft. Chapters are approved for **Draft** one at a time. Each chapter's deferred notes collect in `chapters/<ch>/notes/` for the end-of-draft revision (CM12).
 - **Draft-approved chapters:** **Prologue, "The White Vein"** (`chapters/prologue/approved-draft.md`, 5,117 words); **Chapter 1** (`chapters/chapter-01/approved-draft.md`, 4,071 words; locked 2026-12-18 after AL3, AL4 and item 10). First-draft manuscript: `manuscript/book1-draft-approved-20261218-052708.md` (9,188 words).
@@ -51,6 +51,9 @@ Round-two reader fixes applied the same day (RT5–RT7): Ch. 3, 4, 11, 16, 19, 2
 
 ## 2027-01-01
 Top three fixes from the thirty cold reads applied in place (CR1–CR3): new scene in Ch. 20, the speaker in Ch. 10–11, comparisons and gestures pruned in Ch. 2–20. Second reading by the same 30 profiles (2027-01-01): mean 3.95 to 4.08; one cut restored and three slips fixed in Ch. 11, 16, 19 (SR notes). Book total 79,011 words. Waiting: his read of the Ch. 20 scene.
+
+## 2027-01-02
+Slow stretches cut (`editorial/pacing-plan-2027-01-02.md`). **Ch. 2, 11, 15, 16 and 17 are now at draft v2**; Ch. 3, 4, 7, 9, 10, 12, 18 and 19 trimmed in place (PC notes). Prologue and Ch. 1 untouched. Book total 73,328 words (was 79,011), below the "about 77k" in L1. Waiting: his read of the cuts.
 
 ## Next planned action
 Wait for the author's read of the full first draft (Ch. 2–20). Whole-book pass done 2026-12-19 (`editorial/whole-book-pass-2026-12-19.md`; total 77,119 words; L1 keeps the length). Then, on his word, the end-of-draft revision (R) chapter by chapter.

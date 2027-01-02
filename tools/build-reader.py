@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build exports/reader/book.json for the annotation reader artifact.
-Sources: prologue + ch1 approved-draft, ch2-10 draft-v1 (read only)."""
+Sources: prologue + ch1 approved-draft, other chapters highest draft-vN (read only)."""
 import json, re, html, subprocess, datetime, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAMES = ["One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen","Twenty"]
@@ -8,7 +8,9 @@ srcs = [("prologue","chapters/prologue/approved-draft.md","Prologue")]
 for i,n in enumerate(NAMES,1):
     ch=f"chapter-{i:02d}"
     f = f"chapters/{ch}/approved-draft.md"
-    if not (ROOT/f).exists(): f=f"chapters/{ch}/draft-v1.md"
+    if not (ROOT/f).exists():
+        n_max = max(int(m[1]) for p in (ROOT/"chapters"/ch).glob("draft-v*.md") if (m := re.fullmatch(r"draft-v(\d+)\.md", p.name)))
+        f = f"chapters/{ch}/draft-v{n_max}.md"
     srcs.append((ch,f,f"Chapter {n}"))
 def inline(t):
     t = html.escape(t, quote=False)
@@ -31,7 +33,7 @@ for cid,f,label in srcs:
         if re.fullmatch(r"(\*\s*){3}|-{3,}|_{3,}", b): paras.append({"k":"br"}); continue
         paras.append({"k":"p","h":inline(" ".join(l.strip() for l in b.splitlines()))})
     words=len(re.findall(r"\S+", re.sub(r"<[^>]+>","",(" ".join(p.get("h","") for p in paras)))))
-    status = "approved for Draft" if "approved-draft" in f else "draft v1, unapproved"
+    status = "approved for Draft" if "approved-draft" in f else f"draft v{re.search(r'draft-v([0-9]+)', f)[1]}, unapproved"
     book["chapters"].append({"id":cid,"label":label,"sub":sub,"src":f,"status":status,"words":words,"paras":paras})
 out=ROOT/"exports/reader/book.json"
 out.write_text(json.dumps(book,ensure_ascii=False,separators=(",",":")),encoding="utf-8")

@@ -134,3 +134,9 @@
 ## 2027-01-01 (later) — Second reading of the revised draft
 - Author: "Send to the same readers to see if they feel the score has improved or dropped." Mean 3.95 to 4.08; Ch. 20 engagement 7.70 to 8.40; all 30 preferred the new passages side by side. Report: https://claude.ai/artifact/LKoZQq8NZWdTntnTJFNaAu
 - Applied in place, for his review in PR #5 (relayed go-ahead from the project chat, not his own words): Pasha's voice comparison restored and "coffee can" wording (Ch. 11), first reading taken from the step (Ch. 16), the boy matches Ch. 1 (Ch. 19). Reader and EPUB (2027-01-01) rebuilt. 79,011 words.
+
+## 2027-01-02 — The slow stretches
+- Author: "I keep hearing the book is slow. Let's handle that." Plan: `editorial/pacing-plan-2027-01-02.md`.
+- Ch. 2, 11, 15, 16, 17 have a new draft v2; Ch. 3, 4, 7, 9, 10, 12, 18, 19 trimmed in place, one commit per edit. Cuts of restatement and repeated description; no event removed. Prologue and Ch. 1 untouched. 79,011 to 73,328 words.
+- Delta check by the same writer, not an independent reader: every changed passage read back, scene breaks, first mentions of names, and the battery, kettle and gate-timing callbacks.
+- `tools/build-reader.py` now takes each chapter's highest draft. Reader and EPUB (2027-01-02) rebuilt.
