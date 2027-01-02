@@ -52,11 +52,11 @@ It's a good letter. Somebody in an office in Frankfurt or Moscow has taken troub
 
 He puts the letter down and looks at the typed list of his father's books.
 
-He has always been slow. His teachers said so, and his professors, and the woman at the institute who signed his last contract and said she was sorry, it was a matter of priorities. He thinks slowly and he gets there. He sits at the table and lets it come.
+He has always been slow. He thinks slowly and he gets there. He sits at the table and lets it come.
 
-They don't need his models to dig. That's the first thing. Nothing in his models tells you how to get into the chamber, or how to cut, or how to sell what you cut. Ben's boxes will do more for Deka than thirty years of Zamir Khasanov's pencil marks. If all Deka wanted was to dig, they could thank him in the second paragraph and leave him his maps and his father's dull gray books and let him sit on the weir in the evenings for the rest of his life, talking to himself about river spirits, as the district has been content to let him do for as long as anyone can remember.
+They don't need his models to dig. Nothing in his models tells you how to get into the chamber, or how to cut, or how to sell what you cut. If all Deka wanted was to dig, they could leave him his maps and his father's dull gray books and let him sit on the weir in the evenings for the rest of his life, talking to himself about river spirits, as the district has been content to let him do for as long as anyone can remember.
 
-So it isn't the digging. It's the other thing.
+So it isn't the digging.
 
 What his models say, if you lay them out on a table in the right order, is simple, and he has said it to Ben on the weir, and he could say it to a judge or a journalist or a man from the Ministry in a quarter of an hour with a map. The water under this hill is stopped up. When it's disturbed, it moves. When it moves and has nowhere to go, it comes out where it can, and it has done that before, in 1957, the night of his grandmother's stove mark, and further back, in the cellars and wells and the lower half of Nurgali. The gates are the only thing between the next time and the village, and the gates are Deka's. And the nearer you go to the chamber, the bigger the answer, and the bigger it is, the more water moves. He can show that. It's on Ben's tape and in Anna's notebook and on his own strips, and it agrees.
 

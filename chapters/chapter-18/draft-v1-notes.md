@@ -44,3 +44,4 @@
 
 ## In-place edits — slow stretches (2027-01-02)
 - **PC1** Small talk before the letter shortened.
+- **PC2** Zamir's reasoning about the letter tightened (1 of 2).
