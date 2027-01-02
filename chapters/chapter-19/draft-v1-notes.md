@@ -61,3 +61,6 @@
 
 ## In-place edits — second reading (2027-01-01)
 - **SR1** Continuity: the boy's memory matches Ch. 1 (he asks if she is the water lady; he doesn't laugh).
+
+## In-place edits — slow stretches (2027-01-02)
+- **PC1** The comment on Sokolov's honesty cut so Eva's news arrives at once.

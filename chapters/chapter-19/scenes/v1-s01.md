@@ -16,7 +16,7 @@ She hasn't. Or she has, and it's in the pile of Deka paper on her bed in the pre
 
 "It depends on the volume," Sokolov says. "It'll go."
 
-It goes. She believes that afterward, when she has had time to think about it: that Sokolov sent it, exactly as she wrote it, all four pages, to the address she gave him, because he said he would and she has never known him do anything else. At ten the next morning Eva comes to the gauge house, in her good coat, without coffee this time, and stands in the doorway and tells her so.
+It goes. At ten the next morning Eva comes to the gauge house, in her good coat, without coffee this time, and stands in the doorway and tells her so.
 
 "The inspectorate has acknowledged your report," Eva says. "I had a call from them an hour ago. They're grateful for it. They take it very seriously."
 
